@@ -215,8 +215,9 @@ Notion is required to charge sales or other transaction taxes on services provid
 
 |                      |                |
 | -------------------- | -------------- |
-| Alaska               | New York       |
-| Arizona              | Ohio           |
+| Alaska               | New Mexico     |
+| Arizona              | New York       |
+| California           | Ohio           |
 | Chicago, Illinois    | Pennsylvania   |
 | Colorado             | Puerto Rico    |
 | Connecticut          | Rhode Island   |
@@ -228,7 +229,6 @@ Notion is required to charge sales or other transaction taxes on services provid
 | Louisiana            | Vermont        |
 | Maryland             | Washington     |
 | Massachusetts        | West Virginia  |
-| New Mexico           |                |
 
 If you use Notion for business purposes and have a valid exemption certificate, you may submit a tax exemption request along with your certificate for the state(s) where you are located to email protected.
 

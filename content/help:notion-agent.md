@@ -33,6 +33,12 @@ Find the friendly face at the bottom of Notion to chat with your agent. When you
 
 ![hc: personal agent ui](https://images.ctfassets.net/spoqsaf9291f/5nzOWLKeT1C8AQpaoSSNYO/a38ddcd94fcb09e1aedfacb4daf6bd1f/Reference_Visuals_Group_166.png)
 
+## Run work on a repeating schedule with routines
+
+You can set up a routine so your Notion Agent runs the same work on a schedule, like a daily summary or a weekly cleanup. Ask your agent to "Create a routine" in chat, or create one from the Notion AI page, then describe the work you want and when it should run.
+
+Learn more about [routines for Notion Agent →](https://www.notion.com/help/set-a-routine-for-notion-agent)
+
 ## What your Notion Agent can do
 
 * Take multiple actions on your behalf, using the context of your workspace and connected apps. If you have a task you need to complete, your Notion Agent can do it for you — from searching for specific knowledge to using that information to create pages or databases that you and your team can action on.

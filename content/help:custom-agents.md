@@ -331,7 +331,7 @@ Results depend on how you set things up. The way you split the work, the models 
 
 Custom Agents can run on different large language models. This lets you balance speed, cost, and quality. You can adjust the model over time if your workflow changes or you see different performance needs.
 
-Supported models include Claude Fable 5 (Business and Enterprise plans only), Claude Sonnet 5, the newest GPT models, Gemini, and Grok. Auto is the recommended default. Your admin may also limit which models Custom Agents can use. Models your workspace owner has restricted appear under `Restricted models` in the model menu and can't be selected. Models from providers your workspace has turned off don't appear.
+Supported models include Claude Fable 5 (Business and Enterprise plans only), Claude Sonnet 5, the newest GPT models, Gemini, and Grok. Auto is the recommended default. Your admin may also limit which models Custom Agents can use. Models your workspace owner has restricted appear under `Restricted models` in the model menu and can't be selected. These model limits are an Enterprise feature. Paid Business workspaces that already set them up keep access. Models from providers your workspace has turned off don't appear.
 
 Claude Fable 5 works best for things like in-depth research, complex writing, and tasks that involve lots of steps. Before anyone in your workspace can use it, an owner needs to turn it on. This is because Anthropic handles data from this model a bit differently from other models (see below). If you'd like access, ask your workspace owner to turn it on for Custom Agents in `Settings` → `Notion AI` → `Controls`.
 
@@ -359,7 +359,7 @@ Claude Fable 5 is available for Business and Enterprise plans only. Once it's on
 
 ## Admins: Manage access to models for Custom Agents
 
-If you're a workspace owner on a Business or Enterprise Plan, you can choose which AI models Custom Agents in your workspace can use. This helps keep model usage consistent with your organization's needs.
+If you're a workspace owner on the Enterprise plan, you can choose which AI models Custom Agents in your workspace can use. Paid Business workspaces that already set up these controls keep them. Business workspaces that haven't set one up, along with Business trials, Plus, and Free, will see a prompt to upgrade to Enterprise.<!-- --> This helps keep model usage consistent with your organization's needs.
 
 To manage model access for Custom Agents:
 

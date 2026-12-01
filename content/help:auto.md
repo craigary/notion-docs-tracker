@@ -59,7 +59,7 @@ In [Custom Agent](https://www.notion.com/help/custom-agents#choose-a-model-for-y
 
 Once selected, the Custom Agent will use that model until you change it.
 
-Workspace owners control which models members can choose. Models from providers your workspace has turned off don't appear. Models your workspace has restricted appear under `Restricted models` and can't be selected. Learn how to [manage AI models and member credit spend](https://www.notion.com/help/manage-ai-models-and-member-credit-spend) →
+Workspace owners on the Enterprise plan control which models members can choose. Paid Business workspaces that already set up these controls keep access.<!-- --> Models from providers your workspace has turned off don't appear. Models your workspace has restricted appear under `Restricted models` and can't be selected. Learn how to [manage AI models and member credit spend](https://www.notion.com/help/manage-ai-models-and-member-credit-spend) →
 
 ## How Auto & AI credits work
 

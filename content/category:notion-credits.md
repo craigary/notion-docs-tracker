@@ -12,9 +12,9 @@ coverImage: "https://images.ctfassets.net/spoqsaf9291f/5xP7gHlhFbGP72MLcxD09X/27
 4 help:allocate-credits-to-each-workspace
 5 help:set-up-auto-adjust-for-notion-credits
 6 help:auto
-7 help:how-ai-credits-work-for-custom-agents
-8 help:review-requests-for-notion-credits
-9 help:standard-select-and-notion-credits-eligible-features
+7 help:review-requests-for-notion-credits
+8 help:standard-select-and-notion-credits-eligible-features
+9 help:how-ai-credits-work-for-custom-agents
 10 help:manage-your-ai-credits
 
 ## Guides

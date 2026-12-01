@@ -17,9 +17,11 @@ This article is for workspace owners. If you’re a member and a model you want 
 
 * You need to be a workspace owner to change model and provider settings.
 
-* Your workspace needs to be on the Business or Enterprise plan. Model controls aren't available during a Business trial.
+* To set up model controls, your workspace needs to be on the Enterprise plan. Model controls cover restricting models and providers, choosing a default model for agents, and requiring Auto. Paid Business workspaces that already saved one of these controls keep access to them. Business trials, Plus, and Free can't set up model controls.
 
 * Your workspace needs [Notion credits](https://www.notion.com/help/what-are-notion-credits) available to use high credit consumption models.
+
+**Note**: If your Business workspace already saved a model control, you keep the controls you set up. If you remove your last saved control, Notion asks you to confirm first, because you'd need to move to the Enterprise plan to turn the controls back on.
 
 ## Turn off a high credit consumption model for your workspace
 
@@ -48,6 +50,8 @@ Organizations on the Enterprise plan can use the Admin API to update high credit
 [Custom Agents](https://www.notion.com/help/category/custom-agents) have their own model controls and model picker, so turning a high credit consumption model on or off for Notion Agent doesn’t change which models your Custom Agents can use. Learn more about how owners can [manage access to models for Custom Agents](https://www.notion.com/help/custom-agents#admins-manage-access-to-models-for-custom-agents) →
 
 ## Restrict a model provider for your workspace
+
+Restricting a model provider is part of model controls, so it needs the Enterprise plan (or a Business workspace that already set these controls up).
 
 Choose which model providers your whole workspace can use. This ensures your team can only work with certain providers. Restricting a model provider applies to your whole workspace at once, and changes the quality and efficiency of Auto.
 
@@ -78,6 +82,8 @@ That provider setting used to have separate model switches for Notion AI and Cus
 One thing to watch: the new provider setting might show a provider as on, even if you turned it off before. Try not to turn that provider off and on again. Doing that clears your earlier choice and turns all of that provider's models back on. To check what's restricted, look at the models list instead of re-toggling the provider.
 
 ## Require Auto for Notion Agent
+
+Requiring Auto is part of model controls, so it needs the Enterprise plan. Paid Business workspaces that already set these controls up keep access.
 
 Workspace owners can require Auto for every Notion Agent chat in the workspace. While it's on, members can't pick a model for Notion Agent. The model picker shows `Auto` and explains that your workspace requires it. This setting covers Notion Agent only.
 
@@ -172,7 +178,7 @@ An owner<!-- --> can check these in `Settings` → `Notion AI`.
 
 ### Who can change these settings?
 
-Workspace owners on the Business and Enterprise plans.
+Workspace owners. Model controls (restricting models and providers, setting a default model, and requiring Auto) need the Enterprise plan, though paid Business workspaces that already set one up keep access. Credit limits and high credit consumption model settings are available to workspace owners on the Business and Enterprise plans.
 
 
 ### I used Claude Fable 5 before. What changed?
