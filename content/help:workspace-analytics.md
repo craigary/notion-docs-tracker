@@ -109,7 +109,7 @@ In the `Search` tab, you can understand what workspace members are searching for
 
 * `All Time`: Metrics that include "All Time" ranges will go back to your Enterprise Plan start date.
 
-* `AI action`: A user-initiated interaction with an AI feature, like sending a question to an Agent, asking an Agent to generate a page summary, or using AI meeting notes to transcribe a conversation.
+* `AI action`: A user-initiated interaction with an AI feature, like sending a question to an Agent, asking an Agent to generate a page summary, or using Notion Notetaker to transcribe a conversation.
 
 * `Active AI members`: Number of unique members with at least one AI action in a particular period.
 

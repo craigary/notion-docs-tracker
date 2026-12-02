@@ -23,7 +23,7 @@ At a glance, Notion AI can do the following. We’ll dive into its features in m
 
 * Searches your workspace and connected apps like Slack and Google Drive via [Enterprise Search](https://www.notion.com/help/notion-ai-faqs#enterprise-search) and Notion AI Connectors.
 
-* Transcribes, summarizes, and pulls insights from meetings via [AI Meeting Notes](https://www.notion.com/help/notion-ai-faqs#ai-meeting-notes-\(beta\)).
+* Transcribes, summarizes, and pulls insights from meetings via [Notion Notetaker](https://www.notion.com/help/notion-ai-faqs#ai-meeting-notes-\(beta\)).
 
 * Helps you improve your writing inline on a page, or generate custom outputs in a page via [AI blocks](https://www.notion.com/help/notion-ai-faqs#notion-ai-inline).
 
@@ -71,23 +71,15 @@ Notion AI is powerful because it’s able to find answers to your questions usin
 
 * [Find answers and generate reports with enterprise search](https://www.notion.com/help/guides/find-answers-and-generate-reports-with-enterprise-search)
 
-## AI Meeting Notes (beta)
+## Notion Notetaker (beta)
 
-[YouTube video player](https://www.youtube-nocookie.com/embed/f4ZYEZO3Sq0?enablejsapi=1\&autoplay=0\&mute=0\&playsinline=1\&controls=1\&loop=0\&modestbranding=1\&rel=0)Play
+Notion AI can transcribe your meetings and summarize your meeting notes. Notion Notetaker work with any client, keep all your ideas and decisions in one place, and are searchable with Notion AI.
 
-Uh-oh! It looks like your ad blocker is preventing the video from playing.
+**Learn more about Notion Notetaker**
 
-Please watch it on [YouTube](https://www.youtube.com/watch?v=f4ZYEZO3Sq0)
+* [Notion Notetaker (beta)](https://www.notion.com/help/ai-meeting-notes)
 
-![](https://www.notion.com/front-static/illustrated-icons/catLookingUp.png)
-
-Notion AI can transcribe your meetings and summarize your meeting notes. AI Meeting Notes work with any client, keep all your ideas and decisions in one place, and are searchable with Notion AI.
-
-**Learn more about AI Meeting Notes**
-
-* [AI Meeting Notes (beta)](https://www.notion.com/help/ai-meeting-notes)
-
-* [Preserve perfect meeting memory with AI Meeting Notes](https://www.notion.com/help/guides/preserve-perfect-meeting-memory-with-ai-meeting-notes)
+* [Preserve perfect meeting memory with Notion Notetaker](https://www.notion.com/help/guides/preserve-perfect-meeting-memory-with-ai-meeting-notes)
 
 ## Generate an image with Notion AI
 
@@ -169,7 +161,7 @@ Workspace owners on any Notion plan can go to `Settings` → `Notion AI` and adj
 
 * **Skills:** Set default skills for your workspace, choose whether to allow local skill downloads, and turn skills off for the whole workspace. Turning skills off for the whole workspace turns them off everywhere, including in connected agents. Learn more about [skills →](https://www.notion.com/help/create-and-manage-skills)
 
-* **AI Meeting Notes:** Turn on various settings for AI Meeting Notes, including audio storage, transcript deletion, and more. Learn more about [AI Meeting Notes →](https://www.notion.com/help/ai-meeting-notes)
+* **Notion Notetaker:** Turn on various settings for Notion Notetaker, including audio storage, transcript deletion, and more. Learn more about [Notion Notetaker →](https://www.notion.com/help/ai-meeting-notes)
 
 * **Model controls:** Choose which AI providers your workspace can use and which models members can pick for Notion Agent and Custom Agents. High credit consumption models stay off until a workspace owner turns them on. Learn how to [manage AI models and member credit spend →](https://www.notion.com/help/manage-ai-models-and-member-credit-spend)
 

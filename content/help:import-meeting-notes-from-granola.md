@@ -5,11 +5,11 @@ description: "Bring your past Granola meeting notes into Notion so your meeting 
 url: "https://www.notion.com/help/import-meeting-notes-from-granola"
 key: "help:import-meeting-notes-from-granola"
 coverImage: null
-category: "AI Meeting Notes"
-categoryKey: "category:ai-meeting-notes"
+category: "Notion Notetaker"
+categoryKey: "category:notion-notetaker"
 ---
 
-When you move your Granola meeting notes into Notion, each note becomes an [AI Meeting Note](https://www.notion.com/help/category/ai-meeting-notes) in a meetings database, with its title, date, people, summary, and transcript. Your meeting history ends up right next to your projects, tasks, and docs, so it’s easy to search and link.
+When you move your Granola meeting notes into Notion, each note becomes a [Notion Notetaker meeting note](https://www.notion.com/help/category/ai-meeting-notes) in a meetings database, with its title, date, people, summary, and transcript. Your meeting history ends up right next to your projects, tasks, and docs, so it’s easy to search and link.
 
 ## Before you start
 
@@ -37,7 +37,7 @@ When you move your Granola meeting notes into Notion, each note becomes an [AI M
 
 ## What imports & where it lands
 
-Each Granola note becomes one AI Meeting Note in your database. Here’s what carries over:
+Each Granola note becomes one meeting note in your database. Here’s what carries over:
 
 * Meeting title, date, people, and folder tags.
 

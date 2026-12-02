@@ -97,7 +97,7 @@ Open the `Conferencing` tab of your settings to [connect to your conferencing pr
 
 You’ll find each of your connected calendar accounts under the `Calendar accounts` section of the settings sidebar. For each connected calendar account, you can:
 
-* Choose a default Notion workspace for that account. This is the workspace you want Notion Calendar to search for event attachments, create AI Meeting Notes in, and more.
+* Choose a default Notion workspace for that account. This is the workspace you want Notion Calendar to search for event attachments, create meeting notes in, and more.
 
 * Choose default conferencing for that account. This is the conferencing tool you want to use when you add conferencing links to your events.
 
@@ -109,9 +109,9 @@ You can also select `Add calendar account` in the sidebar to connect another cal
 
 You’ll find each of your connected Notion workspaces under the `Notion workspaces` section of the settings sidebar. For each connected workspace, you can:
 
-* Choose a default database to store AI Meeting Notes.
+* Choose a default database to store meeting notes from Notion Notetaker.
 
-* Choose to automatically add AI Meeting Notes to new events.
+* Choose to automatically add Notion Notetaker to new events.
 
 * `Disconnect` the workspace.
 

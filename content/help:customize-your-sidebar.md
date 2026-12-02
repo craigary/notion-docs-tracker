@@ -13,7 +13,7 @@ categoryKey: "category:sidebar-navigation"
 
 Your sidebar is made of tabs. Each tab holds the following things:
 
-* **Shortcuts** that create or open something, like `New page`, `New chat`, `New AI meeting note`, `New database`, `New agent`, `My Tasks`, and `Library`.
+* **Shortcuts** that create or open something, like `New page`, `New chat`, `New Notion Notetaker`, `New database`, `New agent`, `My Tasks`, and `Library`.
 
 * **Sections** that list your content, like Chat history, Upcoming meetings, Recents, Favorites, Teamspaces, Shared, and Private.
 

@@ -67,7 +67,7 @@ For most everyday work in Notion, [Auto](https://www.notion.com/help/auto) can h
 | **Medium**    | - Track task progress - Write a work report - Find a document in your workspace - Triage customer support inquiries - Manage your inbox - Transcribe and summarize a one hour meeting\*        | 10                             | 85                                 |
 | **Complex**   | - Manage hiring and job applications - Create and configure databases - Draft a performance review - Refine a strategy document or quarterly plan - Maintain CRM contacts and sales follow-ups | 25                             | 150                                |
 
-\* <!-- -->Database Autofill and AI Meeting Notes do not currently reduce credit balance, but may in the future as functionality evolves.
+\* Database Autofill and Notion Notetaker do not currently reduce credit balance, but may in the future as functionality evolves.
 
 Credit use varies by scenario. For example, asking Notion Agent to polish an email in a long thread with complex info may use more credits. Even for tasks that typically use more credits, Auto produced results comparable to frontier models.
 
@@ -208,9 +208,9 @@ Learn more about how [AI credits work for Custom Agents →](https://www.notion.
 Running Notion Agent or a Custom Agent through a connected app or a Notion API uses Notion credits. Using connected apps or a Notion API without running Notion Agent or a Custom Agent does not itself use Standard, Select, or Notion credits, though rate limits may still apply.
 
 
-### Does AI Meeting Notes consume credits?
+### Does Notion Notetaker consume credits?
 
-AI Meeting Notes does not currently reduce credit balance, but may in the future as functionality evolves.
+Notion Notetaker does not currently reduce credit balance, but may in the future as functionality evolves.
 
 
 ### I pay through the App Store or Google Play. How do my credits work?

@@ -87,6 +87,10 @@ Workspace owners can choose who's allowed to create internal connections and per
 
 **Note**: This setting also controls who can be added as an owner of a connection. Existing workspaces start with Workspace owners only until an owner changes it.
 
+## Set connection tokens to expire and rotate
+
+To meet security rules that call for regular credential rotation, you can set an internal connection's API token to expire and have Notion rotate it on a schedule. This limits how long a token stays valid if it's ever exposed. Owners get a notice before a token expires, and if an owner can't be reached, workspace admins get it instead. Learn how to [set token expiration and rotation →](https://www.notion.com/help/create-integrations-with-the-notion-api)
+
 ## Disable webhook actions in a workspace
 
 Workspace owners on an Enterprise Plan can also disable the `Send webhook` action for your entire workspace. Learn more about webhook actions [here →](https://www.notion.com/help/webhook-actions)

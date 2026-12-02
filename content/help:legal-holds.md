@@ -114,4 +114,4 @@ Legal holds use the audit log feature to identify user actions (view, edit, crea
 
 ### How do existing deletion settings impact legal holds?
 
-Enterprise workspace owners have the option to set an automatic transcript deletion schedule for AI Meeting Notes, which you can learn more about [here](https://www.notion.com/help/custom-data-retention-settings). The automatic transcript deletion schedule will not delete transcripts in pages that are legally held.
+Enterprise workspace owners have the option to set an automatic transcript deletion schedule for Notion Notetaker, which you can learn more about [here](https://www.notion.com/help/custom-data-retention-settings). The automatic transcript deletion schedule will not delete transcripts in pages that are legally held.

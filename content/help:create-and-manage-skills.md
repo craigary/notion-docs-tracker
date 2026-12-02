@@ -148,7 +148,7 @@ Skills are available on text, headings (H1, H2, H3), quote, callout, bulleted li
 
 ## How to run a skill on your meeting notes
 
-Notion can suggest skills on your AI meeting notes, so you can act on a meeting in one click.
+Notion can suggest skills on your Notion Notetaker, so you can act on a meeting in one click.
 
 1. Open a meeting note that's being transcribed, or one with a finished summary.
 
@@ -158,7 +158,7 @@ Notion can suggest skills on your AI meeting notes, so you can act on a meeting 
 
 You'll see different suggestions during the meeting than after it ends. To choose which skills appear on meeting notes, go to `Library` → `Skills`, open the skill's settings menu, select `Show skill`, and turn on `During meetings`, `After meetings,` or both. Each list holds up to 12 skills.
 
-Learn more about [AI Meeting Notes →](https://www.notion.com/help/ai-meeting-notes)
+Learn more about [Notion Notetaker →](https://www.notion.com/help/ai-meeting-notes)
 
 ## Use skills in other agents
 
@@ -326,7 +326,7 @@ Workspace owners can choose skills to install for everyone, so the whole team st
 
 Default skills are installed for members automatically, including in their connected agents. Members can still turn off a default skill for themselves.
 
-The **Skills** section also has settings to turn off skills for the whole workspace, and to turn off local skill downloads. <!-- -->Turning off skills for the whole workspace turns them off everywhere, including in connected agents.
+The **Skills** section also has settings to turn off skills for the whole workspace, and to turn off local skill downloads. Turning off skills for the whole workspace turns them off everywhere, including in connected agents.
 
 ## Remove a skill
 

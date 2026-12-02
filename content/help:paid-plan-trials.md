@@ -9,7 +9,7 @@ category: "Plans & billing"
 categoryKey: "category:plans-billing-and-payment"
 ---
 
-We offer Business Plan trials to teams getting started on Notion.<!-- --> <!-- -->If you're new to Notion, you can start a Business Plan trial when you create your workspace.
+We offer Business Plan trials to teams getting started on Notion. If you're new to Notion, you can start a Business Plan trial when you create your workspace.
 
 When you start a trial from the Free Plan, you'll usually be asked to add a payment method. Most trials run for 14 or 30 days, depending on the offer. When your trial ends, your workspace moves to the paid Business Plan automatically unless you cancel before then. If there's no payment method on file when your trial ends, you'll be asked to confirm the upgrade instead. You can see how many days are left in your trial, and cancel it anytime, from `Settings` → `Billing`.
 
@@ -17,7 +17,7 @@ When you start a trial from the Free Plan, you'll usually be asked to add a paym
 
 During a Business Plan trial, you’ll have access to all features in the Business Plan, which include:
 
-* Notion AI, including AI Meeting Notes, Research Mode, Notion AI connectors, and more
+* Notion AI, including Notion Notetaker, Research Mode, Notion AI connectors, and more
 
 * Verified pages
 

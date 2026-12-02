@@ -13,7 +13,7 @@ categoryKey: "category:notion-calendar"
 
 You can integrate Notion Calendar with Notion to:
 
-* Add Notion pages and [AI Meeting Notes](https://www.notion.com/help/ai-meeting-notes) to your events.
+* Add Notion pages and [Notion Notetaker](https://www.notion.com/help/ai-meeting-notes) to your events.
 
 * View and manage Notion databases in your calendar, as long as the databases have a date property.
 
@@ -37,19 +37,19 @@ To connect your Notion workspaces to Notion Calendar:
 
 * Don’t worry — connecting Notion Calendar and Notion doesn’t mean your company will have access to your calendars.
 
-## Add AI Meeting Notes and pages to your Notion Calendar event
+## Add Notion Notetaker and pages to your Notion Calendar event
 
-When you create an event in Notion Calendar, you’ll see the field `Add AI meeting notes` in the event. This gives you a different options to create AI Meeting Notes for the event:
+When you create an event in Notion Calendar, you’ll see the field `Add Notion Notetaker `in the event. This gives you a different options to create meeting notes for the event:
 
-* Create new AI Meeting Note: This will open Notion and create a new meeting page with the event name, date, and time in the title.
+* Create new meeting with Notion Notetaker: This will open Notion and create a new meeting page with the event name, date, and time in the title.
 
 * `Add note to existing page`: Choose from different pages within the connected Notion workspace.
 
-* `Change workspace`: Select a workspace to choose a default database to store your AI Meeting Notes.
+* `Change workspace`: Select a workspace to choose a default database to store your Notion Notetaker.
 
 **Note:** You can set your default meetings database in Notion or Notion Calendar. This setting syncs between both apps.
 
-Learn more → [AI Meeting Notes](https://www.notion.com/help/ai-meeting-notes)
+Learn more → [Notion Notetaker](https://www.notion.com/help/ai-meeting-notes)
 
 ## Share meeting notes with workspace participants
 
@@ -57,7 +57,7 @@ By default, meeting notes you create are **private to you**. You can choose to a
 
 To do so, go to `Settings` → `Notion AI` and toggle on `Auto-share with internal calendar event participants`.
 
-You can always manually adjust sharing settings after creation. [Learn more about how to share AI meeting notes here](https://www.notion.com/help/ai-meeting-notes#control-who-can-access-your-meeting-notes).
+You can always manually adjust sharing settings after creation. [Learn more about how to share meeting notes here](https://www.notion.com/help/ai-meeting-notes#control-who-can-access-your-meeting-notes).
 
 ## Connect Notion database entries to Notion Calendar
 

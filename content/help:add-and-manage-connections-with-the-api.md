@@ -165,4 +165,6 @@ Some partner platforms require an API token in order to link to your workspace.
 
 * Paste this API token into the corresponding field on the partner platform's set up form.
 
+**Note**: An internal connection's API token can be set to expire, and Notion can rotate it for you on a schedule. If a token expires, the connection stops working until a new token is issued. Learn how to [set token expiration and rotation →](https://www.notion.com/help/create-integrations-with-the-notion-api)
+
 **Note:** Notion does not support troubleshooting for partner connections. Please direct any feedback and questions to the respective partner's support team.

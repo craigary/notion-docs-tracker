@@ -42,7 +42,7 @@ A checkmark means that credit type covers the feature.
 | High credit consumption models                                | ✗                    | ✗                  | ✓                                                        |
 | Workers (Beta)                                                | ✗                    | ✗                  | No credits used while in Beta                            |
 
-\* <!-- -->Database Autofill and AI Meeting Notes do not currently reduce credit balance, but may in the future as functionality evolves.
+\* Database Autofill and Notion Notetaker do not currently reduce credit balance, but may in the future as functionality evolves.
 
 ## Who pays for a Custom Agent
 

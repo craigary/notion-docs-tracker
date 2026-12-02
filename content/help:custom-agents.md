@@ -157,7 +157,7 @@ Notion triggers run your agent based on events in your workspace. You can trigge
 
 * A page is removed from a database.
 
-* An AI Meeting Note is finished.
+* A Notion Notetaker meeting is finished.
 
 Some Notion triggers let you add filters, like matching specific property values or limiting runs to pages in a particular database view.
 
@@ -359,7 +359,7 @@ Claude Fable 5 is available for Business and Enterprise plans only. Once it's on
 
 ## Admins: Manage access to models for Custom Agents
 
-If you're a workspace owner on the Enterprise plan, you can choose which AI models Custom Agents in your workspace can use. Paid Business workspaces that already set up these controls keep them. Business workspaces that haven't set one up, along with Business trials, Plus, and Free, will see a prompt to upgrade to Enterprise.<!-- --> This helps keep model usage consistent with your organization's needs.
+If you're a workspace owner on the Enterprise plan, you can choose which AI models Custom Agents in your workspace can use. Paid Business workspaces that already set up these controls keep them. Business workspaces that haven't set one up, along with Business trials, Plus, and Free, will see a prompt to upgrade to Enterprise. This helps keep model usage consistent with your organization's needs.
 
 To manage model access for Custom Agents:
 

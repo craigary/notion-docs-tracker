@@ -179,11 +179,11 @@ Events are split into the following categories:
 
 * **Page unlocked:** That a user or an integration unlocked a page.
 
-* **Downloaded audio recording from AI Meeting Notes block in {page name}**: That a user downloaded audio recording from an AI Meeting Notes block.
+* **Downloaded audio recording from Notion Notetaker block in {page name}**: That a user downloaded audio recording from a Notion Notetaker block.
 
-* **Started initial transcription for AI Meeting Notes block**: That a user has started an AI Meeting Notes transcription.
+* **Started initial transcription for Notion Notetaker block**: That a user has started a Notion Notetaker transcription.
 
-* **Deleted transcription from transcription block in {page name}**: That a transcript for AI Meeting Notes has been permanently deleted based on workspace settings.
+* **Deleted transcription from transcription block in {page name}**: That a transcript for Notion Notetaker has been permanently deleted based on workspace settings.
 
 ### Page event audience
 

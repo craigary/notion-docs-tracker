@@ -139,7 +139,7 @@ The report includes one row for each current workspace member and AI product the
 
 ### Which AI products are included?
 
-Notion Agent (`agent`), connectors (`connectors`), AI meeting notes (`meeting_notes`), and Custom Agents (`custom_agent`).
+Notion Agent (`agent`), connectors (`connectors`), Notion Notetaker (`meeting_notes`), and Custom Agents (`custom_agent`).
 
 
 ### What time periods can I choose?

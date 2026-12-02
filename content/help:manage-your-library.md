@@ -47,7 +47,7 @@ At the top of Library, you’ll find tabs that help you browse different parts o
 
 * **Private&#x20;**— Find your personal pages.
 
-* **AI Meeting Notes** — Find notes from meetings you attended, organized here for easy follow-up.
+* **Notion Notetaker** — Find notes from meetings you attended, organized here for easy follow-up.
 
 * **Agents&#x20;**— Create a new Custom Agent, and view existing agents.
 

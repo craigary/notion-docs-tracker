@@ -95,7 +95,7 @@ To require Auto for Notion Agent:
 
 3. Turn it on.
 
-4. Read the confirmation, then confirm. It explains that any chat already using another model switches to Auto, and that Custom Agents, AI Meeting Notes, and Translate aren't affected.
+4. Read the confirmation, then confirm. It explains that any chat already using another model switches to Auto, and that Custom Agents, Notion Notetaker, and Translate aren't affected.
 
 Requiring Auto doesn't change which models Auto can use. Auto still draws from the providers your workspace allows. The list of models members can choose isn't the same as the models Auto picks from.
 

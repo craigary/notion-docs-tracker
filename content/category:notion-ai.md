@@ -7,28 +7,28 @@ coverImage: "https://images.ctfassets.net/spoqsaf9291f/7j6zHBFAMtPgTdqjZQq46w/c7
 ---
 
 1 help:notion-ai-faqs
-2 help:autofill
-3 help:notion-agent
+2 help:notion-agent
+3 help:autofill
 4 help:enterprise-search
 5 help:notion-mcp
-6 help:turn-on-web-browser-for-notion-agent
-7 help:choose-how-notion-agent-asks-for-your-approval
-8 help:create-and-manage-skills
+6 help:connect-atlassian-to-notion-ai
+7 help:turn-on-web-browser-for-notion-agent
+8 help:choose-how-notion-agent-asks-for-your-approval
 9 help:create-and-edit-images-with-notion-ai
 10 help:instructions-for-notion-agent
 11 help:view-your-notion-agent-memories
 12 help:connect-mcp-servers-to-your-notion-agent
 13 help:connect-your-agents-to-google-drive
 14 help:slack-enterprise-grid-ai-connector
-15 help:set-up-enterprise-managed-connections-for-notion-mcp
-16 help:set-up-the-snowflake-mcp-for-notion
-17 help:manage-your-inbox-with-notion-agent
-18 help:use-your-chatgpt-plan-with-notion-agent
+15 help:set-up-the-snowflake-mcp-for-notion
+16 help:manage-your-inbox-with-notion-agent
+17 help:use-your-chatgpt-plan-with-notion-agent
+18 help:manage-ai-models-and-member-credit-spend
 19 help:use-notion-pages-in-chatgpt
-20 help:set-a-routine-for-notion-agent
-21 help:notion-ai-settings-overview
-22 help:manage-ai-models-and-member-credit-spend
-23 help:connect-atlassian-to-notion-ai
+20 help:set-up-enterprise-managed-connections-for-notion-mcp
+21 help:create-and-manage-skills
+22 help:set-a-routine-for-notion-agent
+23 help:notion-ai-settings-overview
 
 ## Video
 
@@ -40,7 +40,7 @@ https://www.youtube.com/watch?v=kXPLgh-TLnE
 
 - [How to scale skills across your Notion workspace](https://www.notion.com/help/guides/how-to-scale-skills-across-your-notion-workspace)
 
-- [Preserve perfect meeting memory with AI Meeting Notes](https://www.notion.com/help/guides/preserve-perfect-meeting-memory-with-ai-meeting-notes)
+- [Preserve perfect meeting memory with Notion Notetaker](https://www.notion.com/help/guides/preserve-perfect-meeting-memory-with-notion-notetaker)
 
 - [Get started with your Notion Agent](https://www.notion.com/help/guides/get-started-with-your-personal-agent-in-notion)
 

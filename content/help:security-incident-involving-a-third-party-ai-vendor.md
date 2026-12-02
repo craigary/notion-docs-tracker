@@ -51,7 +51,7 @@ The assistant’s **tool use (3)** was not part of the affected data for the vas
 
 The full text of **AI assistant output (4)** was included in the affected data. This could potentially include fragments of referenced pages or artifacts. For example, if the assistant read a page or database to answer your question, text it used from that source may appear in the output.
 
-Data from AI Meeting Notes, including audio, transcripts, or summaries, was not affected unless it was typed in the user’s chat message **(2)**, or referenced by the AI assistant in the full text output **(4)**.
+Data from Notion Notetaker, including audio, transcripts, or summaries, was not affected unless it was typed in the user’s chat message **(2)**, or referenced by the AI assistant in the full text output **(4)**.
 
 What's in each chat depends on how you used Notion AI, so the affected data will look different for every workspace. To protect yourself, we recommend reviewing it for anything that could be traced back to you or your organization.
 
@@ -156,7 +156,7 @@ Customers in the [Learning and Early Access Program](https://www.notion.com/help
 
 Any input to or output from the model that was written to the chat is included in that chat transcript. We highly encourage you to look at and analyze the data yourself to understand the impact.
 
-Data from AI Meeting Notes, including audio, transcripts, or summaries, was not affected unless it was used as an input in a chat transcript with Notion AI.
+Data from Notion Notetaker, including audio, transcripts, or summaries, was not affected unless it was used as an input in a chat transcript with Notion AI.
 
 
 ### Did the chat transcripts contain any additional metadata that can be attributed back to the user, workspace or company?

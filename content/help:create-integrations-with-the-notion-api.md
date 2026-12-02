@@ -71,6 +71,46 @@ Please note the following about connection owners:
 
 You can share ownership on Plus, Business, and Enterprise plans, using Notion in your browser or the desktop app.
 
+## Set when a connection's API token expires
+
+You can set an internal connection's API token to expire after a set time, so it doesn't stay valid forever. You can also have Notion swap it for a fresh token on a schedule, so you don't have to do it by hand.
+
+**Note**: This applies to internal connections only. It's separate from Notion scanning for leaked keys, and from the token Notion uses for MCP.
+
+To set or change when a token expires:
+
+1. Open the Developer Portal and select your connection.
+
+2. Open the token settings. A button shows the current setting, for example, `New token expiration: 7 days`.
+
+3. Choose how long the token should last: from 7 days up to 1 year, or never (not recommended).
+
+4. Confirm your choice to save it. If you changed the expiration, you can also apply it to the current API token.
+
+**Important**: Setting a token to never expire isn't recommended. A token that never expires is a bigger risk if it's ever exposed.
+
+### Turn on automatic rotation
+
+In the same settings, you can turn on automatic rotation for new and existing tokens. When it's on, Notion replaces the token with a fresh one on a schedule, so you don't have to swap it by hand. You can't turn on automatic rotation when expiration is set to `Never`.
+
+The token settings show both dates together, for example, `Expires Dec 19, 2026 - Rotates Dec 12, 2026`, so you can see when the current token ends and when the next one takes over. The token will rotate 7 days before it expires.
+
+### Get a heads-up before a token expires
+
+Notion tells a connection's owners before a token expires, so things don't stop working by surprise. If an owner can't be reached, workspace admins get the notice instead. For most tokens, you'll get a notice 7 days and 1 day before they expire. For a 7-day token, you'll just get the 1-day notice.
+
+If a token expires and no new one is issued, the connection stops working until someone issues a new token and manually refreshes the portal.
+
+### Swap tokens with your own code
+
+If you want to rotate tokens automatically with your own code, you can:
+
+1. Register a public signing key for the connection in the Developer Portal. Learn more about [signing keys →](https://developers.notion.com/guides/connections-and-tokens/token-rotation#signing-keys-and-client-assertions)
+
+2. Use the token rotation API to trade the current token for a new one. Learn more about how to [refresh token rotation →](https://developers.notion.com/guides/connections-and-tokens/rotate-internal-connection-tokens)
+
+The old token stops working as soon as the new one is first used, including a test call.
+
 ## Create a public connection
 
 All newly added connections are internal initially. If you're a developer working on a public connection, first use the above instructions to create an internal connection.

@@ -159,7 +159,7 @@ Your Notion Agent can't:
 
 * Share pages or change page permission levels.
 
-* Start AI Meeting Notes.
+* Start Notion Notetaker.
 
 * Create reminders.
 

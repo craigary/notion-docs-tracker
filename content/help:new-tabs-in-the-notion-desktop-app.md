@@ -63,7 +63,7 @@ A few things to keep in mind:
 
 * New tabs work in the Mac and Windows desktop app. Notion on the web and on your phone stay the same.
 
-* AI Meeting Notes on desktop can have trouble with the recording indicator, with pop-up and floating windows, and with ending a recording cleanly if the app restarts.
+* Notion Notetaker on desktop can have trouble with the recording indicator, with pop-up and floating windows, and with ending a recording cleanly if the app restarts.
 
 * Some full-screen views may hide the tab bar.
 
