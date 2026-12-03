@@ -39,7 +39,7 @@ You can turn these notifications on or off from `Settings` → `Notifications
 
 You can interact with notifications in your inbox in several ways.
 
-* Select any notifications in your inbox to jump to the part of the page where the mention or edit was made. When you click on a comment, you’ll go directly to that thread on the page.
+* Select any notifications in your inbox to jump to the part of the page where the mention or edit was made. When you click on a comment, you’ll go directly to that thread on the page. If the thread has been resolved, clicking its notification opens that thread, instead of a page with nothing shown.
 
 * Filter your notifications by `Unread and read`, `Unread only`, `Archived`, or `All workspace updates`.
 

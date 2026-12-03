@@ -45,7 +45,7 @@ In your sidebar, you'll see several features and menu options. Here's an overvie
 
 * **Inbox**: Click the inbox icon in the top-right corner of your sidebar to see all your notifications in one place. This menu combines revisions that were made on pages you have created, new mentions of you across your workspace, and new work assignments. A red notification badge will appear here when you have unread notifications. The Inbox always stays in this corner, so you can't hide it or move it. [Learn more about inbox notifications →](https://www.notion.com/help/updates-and-notifications)
 
-* **New item menu**: Next to the Inbox in the top-right corner, use this menu to start something new, like a page, a chat with Notion AI, or an AI meeting note.
+* **New item menu**: Next to the Inbox in the top-right corner, use this menu to start something new, like a page, a chat with Notion AI, or a meeting note with Notion Notetaker.
 
 * **Library:&#x20;**&#x43;lick to browse and manage all content across your workspace. [Learn more about Library here →](https://www.notion.com/help/manage-your-library)
 
@@ -123,7 +123,7 @@ Open the search modal to search content inside your workspace.
 
 ### Quick entry points
 
-Each tab has buttons for the things you make most often, like a new page, a chat with Notion AI, an AI meeting note, a database, or an agent. You can also add buttons that take you somewhere, like `My Tasks` or `Library`. Show, hide, and reorder these buttons so the ones you use are the ones you see. [Learn how to customize your sidebar →](https://www.notion.com/help/customize-your-sidebar)
+Each tab has buttons for the things you make most often, like a new page, a chat with Notion AI, a meeting note with Notion Notetaker, a database, or an agent. You can also add buttons that take you somewhere, like `My Tasks` or `Library`. Show, hide, and reorder these buttons so the ones you use are the ones you see. [Learn how to customize your sidebar →](https://www.notion.com/help/customize-your-sidebar)
 
 ## Sidebar sections
 

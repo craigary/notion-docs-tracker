@@ -171,6 +171,8 @@ If you're a workspace owner, a full export includes every teamspace, even privat
 
 Other people's private pages aren't included by default.
 
+If you're the only active person in your workspace, you'll see an `Include private pages` option when you export. It starts turned off, so your own private pages stay out of the export unless you turn it on. Guests don't count as members here, so you'll still see this option even if the only other people in your workspace are guests.
+
 You can't leave one teamspace out of a full workspace export. A teamspace's `Disable page exports` setting only blocks exports of single pages. It doesn't remove that teamspace from a full export. If you only need some pages, you can export them from the page's `•••` menu instead.
 
 On the Enterprise Plan, you can also use the admin API to export specific teamspaces.
@@ -183,7 +185,9 @@ To export your workspace content:
 
 3. Find and select `Export all workspace content`.
 
-4. You'll receive an email from Notion with a link to download your files. This link will expire after 7 days.
+4. If you're the only active person in your workspace, turn on `Include private pages` if you want your own private pages in the export. Leave it off to keep them out.
+
+5. You'll receive an email from Notion with a link to download your files. This link will expire after 7 days.
 
    * Exports can take up to 30 hours to process, depending on the size of the workspace.
 

@@ -41,6 +41,8 @@ Try Notion Notetaker for free
 
 Take meetings without missing a beat. Notion's Notetaker captures, summarizes, and organizes your notes so you can stay present and leave with clarity.
 
+[Get started](http://app.notion.com/signup?feature_intent=meeting_notes)
+
 Notion Notetaker is available on the Notion app and browser. The Notion app provides the best experience, especially for video calls, because it captures all sides of the conversation using your system audio and mic. The browser is best suited for in-person conversations since it can only pick up audio from your microphone. You can also use Notion Notetaker on the Notion mobile app, which records through your phone's microphone.
 
 If you're using this feature on your browser, a few things to note:
