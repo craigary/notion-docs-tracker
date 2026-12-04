@@ -7,28 +7,28 @@ coverImage: "https://images.ctfassets.net/spoqsaf9291f/7j6zHBFAMtPgTdqjZQq46w/c7
 ---
 
 1 help:notion-ai-faqs
-2 help:notion-agent
-3 help:autofill
+2 help:autofill
+3 help:notion-agent
 4 help:enterprise-search
 5 help:notion-mcp
-6 help:choose-how-notion-agent-asks-for-your-approval
-7 help:create-and-manage-skills
-8 help:create-and-edit-images-with-notion-ai
-9 help:instructions-for-notion-agent
-10 help:connect-your-agents-to-google-drive
-11 help:manage-ai-models-and-member-credit-spend
-12 help:slack-enterprise-grid-ai-connector
-13 help:set-up-enterprise-managed-connections-for-notion-mcp
+6 help:connect-mcp-servers-to-your-notion-agent
+7 help:connect-atlassian-to-notion-ai
+8 help:choose-how-notion-agent-asks-for-your-approval
+9 help:create-and-manage-skills
+10 help:create-and-edit-images-with-notion-ai
+11 help:instructions-for-notion-agent
+12 help:connect-your-agents-to-google-drive
+13 help:slack-enterprise-grid-ai-connector
 14 help:set-up-the-snowflake-mcp-for-notion
 15 help:manage-your-inbox-with-notion-agent
 16 help:use-your-chatgpt-plan-with-notion-agent
 17 help:view-your-notion-agent-memories
-18 help:notion-ai-settings-overview
+18 help:set-a-routine-for-notion-agent
 19 help:use-notion-pages-in-chatgpt
-20 help:turn-on-web-browser-for-notion-agent
-21 help:connect-mcp-servers-to-your-notion-agent
-22 help:connect-atlassian-to-notion-ai
-23 help:set-a-routine-for-notion-agent
+20 help:notion-ai-settings-overview
+21 help:manage-ai-models-and-member-credit-spend
+22 help:set-up-enterprise-managed-connections-for-notion-mcp
+23 help:turn-on-web-browser-for-notion-agent
 
 ## Video
 

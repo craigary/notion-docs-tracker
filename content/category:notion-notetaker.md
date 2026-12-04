@@ -6,13 +6,13 @@ key: "category:notion-notetaker"
 coverImage: "https://images.ctfassets.net/spoqsaf9291f/7G4JNRFJJ1vUWQMQqZmeuf/1584829208433bb0b0275a222cfd2ad9/Image_Thumbnail__17_.png"
 ---
 
-1 help:install-the-notion-notetaker-add-on
-2 help:import-meeting-notes-from-granola
-3 help:set-up-notion-notetaker-for-zoom
-4 help:set-up-the-notion-notetaker-add-on-for-google-meet
-5 help:notion-notetaker-security-and-privacy
-6 help:set-up-notion-notetaker-for-google-meet-and-zoom
-7 help:set-up-notion-notetaker
+1 help:how-to-use-notion-notetaker
+2 help:set-up-notion-notetaker
+3 help:set-up-the-notion-notetaker-add-on-for-google-meet
+4 help:import-meeting-notes-from-granola
+5 help:set-up-notion-notetaker-for-zoom
+6 help:notion-notetaker-security-and-privacy
+7 help:set-up-notion-notetaker-for-google-meet-and-zoom
 
 ## Video
 

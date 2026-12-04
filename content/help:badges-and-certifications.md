@@ -13,7 +13,7 @@ Notion badges and certifications can be earned through [Notion Academy.](https:/
 
 Once you’ve become a Notion expert through badges and certifications, you can also become a Notion Solution partner.
 
-![hc: badges and certifications](https://images.ctfassets.net/spoqsaf9291f/3a6ZL7dDXO98qh8KipoHdt/6ac1dd71e8b06e7cf4d489556035a8d5/Badge_cert_pathway.png)
+![hc: badges and certifications](https://images.ctfassets.net/spoqsaf9291f/3a6ZL7dDXO98qh8KipoHdt/6a1695b57d5efe25e64595411394aaf5/Updated_Badge___Academy_cert_image.png)
 
 ## What badges can I earn?
 
@@ -24,6 +24,8 @@ When you complete specific learning paths in Notion Academy and pass a knowledge
 * **Workflows:** Collaborative workspace skills.
 
 * **Advanced:** Expert-level capabilities.
+
+* **Notion AI:** Skills for adopting and scaling AI.
 
 ## What certifications are available?
 
@@ -49,6 +51,8 @@ To be eligible for the Administrator Certification, you’ll need to pass the fo
 
 * Advanced
 
+* Notion AI
+
 When you purchase your certification exam, you will also have access to the Certified Admin learning path and courses. To pass our certification exams, you will need an exam score of 80% or higher.
 
 To be eligible for our partner certifications, you will need to have an approved Solution Partner application. For more details on how to apply, please visit our [Solution Partner](https://www.notion.com/partners/solutions-partner-program) page.
@@ -61,7 +65,7 @@ To be eligible for our partner certifications, you will need to have an approved
 
 ## How do I access my certification exams?
 
-Academy badges and the Admin Certification are available on Notion Academy for anyone to take — learn more [here](https://academy.notion.com/page/become-a-notion-certified-admin). The Essentials Badge, Workflows Badge, Advanced Badge, and Admin Certification are available to all users and required for partners to pass in order to unlock the Solution Partner Certification.
+Academy badges and the Admin Certification are available on Notion Academy for anyone to take — learn more [here](https://academy.notion.com/page/become-a-notion-certified-admin). The Essentials Badge, Workflows Badge, Advanced Badge, Notion AI badge and Admin Certification are available to all users and required for partners to pass in order to unlock the Solution Partner Certification.
 
 If you’re ready to earn a badge or begin a certification path, you’ll be prompted to log in with your **Notion account email address**. If you don’t have a Notion account, you’ll be prompted to create one during the login flow.
 
