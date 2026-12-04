@@ -1,7 +1,7 @@
 ---
 title: "Enterprise connection settings"
 emoji: null
-description: "Enterprise connection settings empower workspace owners with granular control. Manage member access, approve connections, and streamline your Notion workspace's integration ecosystem — all from one centralized dashboard."
+description: "Workspace owners can review connections and manage workspace settings in one place. Business and Enterprise owners can see connected members, disconnect individual users, and control who can create certain connections and tokens."
 url: "https://www.notion.com/help/enterprise-connection-settings"
 key: "help:enterprise-connection-settings"
 coverImage: null
@@ -9,87 +9,79 @@ category: "Administer your workspace"
 categoryKey: "category:enterprise-admin"
 ---
 
-**Note:** This feature is only available to users on the Enterprise Plan. Domain verification is not required to enable this feature.
+Enterprise owners can set a workspace access policy and allow or block supported connections. Business workspaces cannot restrict connection access through these controls. Domain verification is not required to use Enterprise connection settings.
 
-Workspace owners on the Enterprise Plan have access to additional settings for managing connections within the workspace.
+## Set a workspace access policy
 
-## Restrict members from installing connections
+Workspace owners on Enterprise can choose which connections are available to the workspace. Go to `Settings` → `Connections` → Manage workspace connections and choose a workspace policy:
 
-1. If you’re a workspace owner, go to `Settings` → `Connections.`
+* `No restrictions by default`: Connections are allowed unless an owner blocks them.
 
-2. Select the `Manage `tab.
+* `Workspace aApproved or Notion verified`: Approved or Notion-verified connections are allowed.
 
-3. Click the dropdown next to **Limit which connections members can install&#x20;**&#x74;o access options:
+* `Workspace aApproved only`: Only approved connections are allowed.
 
-* `No restrictions`: All workspace members can install any connection in the workspace.
+When you switch to a stricter policy, Notion shows connections in use that would lose access and lets you keep selected connections allowed. Other affected connections may be disconnected. Workspace owners are also subject to blocks.
 
-* `Approved & recommended`: Workspace members can install approved connections and connections recommended by Notion.
+For supported connections, owners can allow or block a third party app or an individual connection type within an app in the workspace connections list. These explicit choices remain in place if the workspace policy changes. Select `Reset to workspace policy` to remove an override.
 
-* `Approved only`: Workspace members can only install connections pre-approved by a workspace owner. If a workspace owner installs an integration that isn't already on the approved list, it'll automatically be added to the approved list afterwards.
+When you switch to a stricter policy, Notion asks you to confirm the change and lists connections in use that would lose access.
 
-These settings are separate from any limit the developer set on their own connection. A developer can build a connection that only certain workspaces are allowed to install. For someone in your workspace to install a connection, both have to allow it. Your workspace has to be on the developer's list, and your approval settings have to allow the connection.
+Workspace policies<!-- --> are separate from any limit the developer set on their own connection. A developer can build a connection that only certain workspaces are allowed to install. For someone in your workspace to install a connection, both have to allow it. Your workspace has to be on the developer's list, and your approval settings have to allow the connection.
 
 ![Integration - Enterprise menu](https://images.ctfassets.net/spoqsaf9291f/5hClC5SVCaqs0It9asEcEr/59d3a712c45bd39b71a2d4a45c8368be/Integration_-_Enterprise_menu.png)
 
-### Auto-approve connections built by Notion
-
-* If `From approved list` is selected, workspace owners will see an additional option to auto-approve connections that are built by Notion. [See the full list of these connections here →](https://www.notion.com/integrations/all?collection=made-by-notion)
-
 ![Integration - Auto-approve](https://images.ctfassets.net/spoqsaf9291f/gyWbkRiuR2zBqjRU6ArGb/2ad5adfa347fee5bab390f991dcac8dd/Integration_-_Auto-approve.png)
 
-### Approved connections list
+### Review workspace connections
 
-1. Click the `+ Add approved connection` button to approve additional connections for members in your workspace.
+Go to `Settings` → `Connections` → `Manage workspace connections` → `Workspace connections`. The list brings together connections across types, including integrations, AI connectors, MCP servers and database syncs. You can search, filter and sort the list, expand a provider to see its connection types, or select a connection to open its management page.
 
-   **Note:&#x20;**&#x42;efore you can approve a connection for the rest of your workspace, you or another admin will have to install it first! Only connections already installed in the workspace will show up in the `+ Approved connection` dropdown.
+The list helps you understand each connection:
 
-   Instructions for installing connections are specified [below](https://www.notion.com/help/add-and-manage-connections-with-the-api#install-public-integrations-from-developers).
+* **Access** shows whether a connection is allowed or blocked, not whether it is set up.
 
-2. Under the `Approved connections` heading, workspace owners will see a full list of connections that have been approved and installed in the workspace.
+* **Policy set by** shows whether the workspace policy or a specific person set its access.
 
-3. To the right of each connection's name, the name(s) of the users who have installed the connection in the workspace are listed.
+* **Connected members** shows which members are connected.
 
-4. Click the `•••` menu to:
+* **Badges** identify connection types or who built them, such as Built by Notion, Verified, Internal, Private or Custom.
 
-   * Filter by user.
+### View and disconnect connected members
 
-   * Revoke specific users' access to a connection.
+Workspace owners can use the `Connected members` column or open a connection's management page to see who is connected. Owners can disconnect individual members from supported connections.
 
-   * Disconnect all users.
-
-   * Remove the connection from the approved list.
-
-![Integration - Options](https://images.ctfassets.net/spoqsaf9291f/501dZyRoaYclqaXOwQVV1u/269b881a7bbcb1f56bcfd8a43b069b7e/Integration_-_Options.png)
-
-### View members with connections
-
-In the `Manage` tab, select any connection to see which workspace members have it installed. You can disconnect individual members or all members at once.
+For an internal integration, `All members` indicates workspace-wide token access. It does not mean every member has signed in.
 
 ## Choose who can create connections and tokens
 
-Workspace owners can choose who's allowed to create internal connections and personal access tokens.
+Business and Enterprise workspace owners can control who can create internal connections, personal access tokens and custom MCP servers. Go to `Settings` → `Connections` → `Manage workspace connections` and choose the relevant creation permission.
 
-1. Go to `Settings` → `Connections`.
+* **Any member**: All workspace members can create connections and tokens.
 
-2. Select the `Manage` tab.
+* **Workspace owners only**: Only workspace owners can create them.
 
-3. Find the setting for who can create internal connections and open the dropdown.
+* **Workspace owners and selected groups**: Workspace owners and members of the groups you pick can create them.
 
-4. Choose one:
+Depending on the setting, owners can choose all members, workspace owners only, or workspace owners and selected groups. For internal connections and tokens, the setting also controls who can be added as an owner of a connection.
 
-   * **Any member**: All workspace members can create connections and tokens.
-
-   * **Workspace owners only**: Only workspace owners can create them.
-
-   * **Workspace owners and selected groups**: Workspace owners and members of the groups you pick can create them.
-
-5. If you pick **Workspace owners and selected groups**, choose the groups that should have access.
-
-**Note**: This setting also controls who can be added as an owner of a connection. Existing workspaces start with Workspace owners only until an owner changes it.
+For custom MCP servers, workspaces that explicitly enabled the previous custom MCP toggle retain all-member creation. New workspaces and those where the toggle was disabled or unset default to workspace owners only. Creation permissions determine who can add a server; workspace access policy separately determines whether it can be used.
 
 ## Set connection tokens to expire and rotate
 
 To meet security rules that call for regular credential rotation, you can set an internal connection's API token to expire and have Notion rotate it on a schedule. This limits how long a token stays valid if it's ever exposed. Owners get a notice before a token expires, and if an owner can't be reached, workspace admins get it instead. Learn how to [set token expiration and rotation →](https://www.notion.com/help/create-integrations-with-the-notion-api)
+
+## Share a custom MCP with your workspace
+
+Workspace owners can save a custom MCP server as a workspace connection. It appears in Browse as a tile, and members sign in with their own accounts. Owners can configure an exact URL.
+
+Removing a workspace MCP configuration requires confirmation and disconnects the members using it, which can affect agents. Existing URL approvals remain in the workspace connections list, but new approvals use workspace MCP configurations.
+
+## Connection type limitations
+
+Allow and block controls are available only for supported connection types. AI connectors and workspace MCP configurations don't have allow/block controls in the workspace connections list. Mail, Calendar, Personal Agent messaging channels and the GitHub Agent connector can't be blocked in the current experience.
+
+Blocking a database sync provider pauses its syncs without deleting existing data. After access is restored, members need to resume their syncs.
 
 ## Disable webhook actions in a workspace
 
@@ -104,3 +96,15 @@ To turn off webhook actions for your workspace:
 3. Toggle off `Allow webhooks in automations`.
 
 Once you’ve turned this feature off, members of your workspace won’t be able to select `Send webhook` as an action for any automations they set up.
+
+## Calendar connection restrictions
+
+Provider-level blocking for Calendar connections is not yet available in workspace connection settings. When available, this control is planned to let Enterprise workspace owners block Google, Outlook or iCloud individually for a workspace.
+
+A workspace-level provider block is intended to stop that provider's calendar data from reaching the workspace, including through Notion Calendar. The block does not disconnect the person's provider account or revoke its authorization. People can continue to connect and use that account in the standalone Notion Calendar app, and allowed providers continue to work in the workspace.
+
+Calendar data already in the workspace, including existing notes and linked events, stays in place but stops refreshing while the provider is blocked. Removing the block is intended to restore access without requiring the person to reconnect.
+
+A workspace block does not prevent someone from connecting the same account to another workspace or using it in Notion Calendar. To prevent your organization from connecting a provider to Notion altogether, manage that restriction with your calendar provider. To disable the Notion Calendar connection for a workspace as a whole, contact Notion support.
+
+This differs from disconnecting your own account in Mail & Calendar settings, which affects your account connection across Notion and Notion Calendar.

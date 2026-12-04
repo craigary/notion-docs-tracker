@@ -9,19 +9,27 @@ category: "Connections"
 categoryKey: "category:connections"
 ---
 
-**Note:&#x20;**&#x4F;n Enterprise Plans, the following can be restricted to workspace owners:
+**Note:&#x20;**&#x4F;n Enterprise plans, workspace owners can:
 
-* The ability to [add connections](https://www.notion.com/help/add-and-manage-connections-with-the-api#add-connections-in-your-workspace) and decide who can connect or disconnect them at the page level.
+* Allow or block specific providers and [connection types](https://www.notion.com/help/add-and-manage-connections-with-the-api#add-connections-in-your-workspace) across the workspace.
+
+* Disconnect individual users from a connection.
 
 * The ability to [install workspace-wide security and compliance connections](https://www.notion.com/help/add-security-and-compliance-integrations).
 
+* Configure workspace-wide [MCP connections](https://www.notion.com/help/mcp-connections-for-custom-agents).
+
 ## Add connections in your workspace
 
-Both Members and Workspace owners can add connections to a workspace in `Settings` → `Connections`.
+Both Members and Workspace owners can add connections to a workspace in `Settings` → `Browse connections`.
 
 You can also open connection tools from the developer section in your sidebar after you turn on [Developer Mode](https://www.notion.com/help/turn-on-developer-mode-to-use-developer-tools-in-notion).
 
-Use the search bar or category filters to find the connection you're looking for. Connections are grouped by app, so products with multiple capabilities appear as one entry. Once a connection is added, you can add it to individual pages and databases in the `•••` menu under `Connections`.
+Use the search bar or category filters to find the connection you're looking for. Connections are grouped by third party app, so products with multiple capabilities appear as one entry. Depending on the connection, admins may need to complete workspace setup, end users may need to sign in, or you may need to add it to specific pages and databases.
+
+A connection's setup state is separate from its workspace access. A connection can be allowed by your workspace but still require you to sign in or complete setup. If your workspace owner blocks a connection, you'll see a lock and won't be able to use it.
+
+If an allowed connection requires workspace setup, you may see an option to request setup. Workspace admins can see your request.
 
 **Note**: On Enterprise plans, workspace owners can restrict which connections members are allowed to install. If a connection you're looking for isn't available, contact your workspace owner.
 
@@ -61,27 +69,25 @@ Workspace owners on the Enterprise Plan can decide what pages a connection can a
 
 If you choose to allow only connection owners to manage access, that means only they will be able to connect or disconnect this particular connection from a page. Members won’t be able to take this action.
 
-## Manage connections in your workspace
+## Manage your connections
 
-**Note:** Each connection has one or more owners, and every owner can manage the connection and get its API token. Who can create a connection depends on your plan and your workspace's settings. Learn more about [enterprise connection settings →](https://www.notion.com/help/enterprise-connection-settings)
+Go to `Settings` → `Connections` to browse connections or manage the accounts you've connected. Select a connection to review its details, manage your personal settings or disconnect your account.
 
-* Go to `Settings` → `Connections`. Here, you'll see the full connections catalog of all connections grouped by app, with search and category filters.
+The connections you can use depend on your workspace's settings. An allowed connection may still require you to sign in or request workspace setup. If a connection is blocked, you'll see a lock and won't be able to use it.
 
-* Select a connection to review or update it. You can edit settings, change permissions, or disconnect.
+For API connections, you may also need to grant access to specific pages. See Add connections to pages above. To retrieve an internal API token, see Connect via API token below.
 
-* Use the `Manage` tab to view admin controls including approval settings and connected-member visibility.
+## Manage workspace connections
 
-![Add & manage connections - connection menu](https://images.ctfassets.net/spoqsaf9291f/4o8nQj3zUQeC4cAw0idh0v/e068d8fbb27c219490085ec64d859b00/Integration_-_Share_3.png)
+Workspace owners can go to `Settings` → `Connections` → `Manage workspace connections` → `Workspace connections` to review connections across the workspace, manage supported settings and see or disconnect connected members.
 
-* Click the `•••` next to an connection to see additional options:
+Enterprise workspace owners can also set a workspace access policy and allow or block supported connections. For details on workspace policies, creation permissions and other admin controls, see [Enterprise connection settings](https://www.notion.com/help/enterprise-connection-settings).
 
-  * Retrieve an internal API token
+## Control who can create custom MCP connections
 
-  * Visit the developer's website or contact their support
+Workspace owners can control who can add custom MCP connections for Notion Agent and Custom Agents. On Business plans, this setting is an on/off toggle that controls whether members can create custom MCP connections. Workspace owners can always create them.
 
-  * View users with access to the connection
-
-  * Disconnect the connection
+On Enterprise plans, workspace owners can instead choose to allow all members, workspace owners only, or workspace owners and selected groups to create custom MCP connections. This setting controls who can create a connection, while workspace access policy controls whether the connection can be used.
 
 Looking for a way to monitor and respond to real-time changes in your Notion workspaces? Try [connection webhooks](https://www.notion.com/help/create-integrations-with-the-notion-api#integration-webhooks)!
 
@@ -105,7 +111,7 @@ You'll see all available connections grouped by app. Use the search bar or filte
 
 3. Follow the setup steps to authorize and connect your account.
 
-Once installed, you can add the connection to specific pages or databases from the `•••` menu on any page.
+For API connections that need page access, add the connection to specific pages or databases from the `•••` menu on each page.
 
 **Note:** On Enterprise plans, workspace owners can limit which connections members are allowed to install. If a connection isn't available to you, contact your workspace owner.
 

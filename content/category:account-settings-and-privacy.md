@@ -13,8 +13,8 @@ coverImage: "https://images.ctfassets.net/spoqsaf9291f/fB3bs1S6denCTSAnrUsYx/f05
 5 help:data-access-consent
 6 help:delete-your-account
 7 help:passkeys
-8 help:log-in-and-out
-9 help:change-your-language
-10 help:notion-faces
-11 help:secondary-emails
-12 help:manage-email-and-calendar-settings
+8 help:change-your-language
+9 help:secondary-emails
+10 help:manage-email-and-calendar-settings
+11 help:notion-faces
+12 help:log-in-and-out

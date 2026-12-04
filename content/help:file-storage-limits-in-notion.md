@@ -60,13 +60,9 @@ If the same file is used twice in one workspace, it only counts once.
 
 ## Where to check your usage
 
-There are two places to look:
+Open the workspace switcher at the bottom left. Once you've used 80% or more of your storage, a storage meter shows up there. Below 80%, the meter stays hidden.
 
-* Open the workspace switcher at the bottom left. Once you've used 80% or more of your storage, a storage meter shows up there. Below 80%, the meter stays hidden.
-
-* Go to `Settings` → `Usage`. Your usage is listed on this page.
-
-Notion adds up your storage once a day, so both spots show your usage from the most recent daily check, not from this exact second.
+Notion adds up your storage once a day, so this meter shows your usage from the most recent daily check, not from this exact second.
 
 ## Warnings before uploads pause
 

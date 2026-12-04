@@ -124,11 +124,15 @@ Link mentions are another way to incorporate links into your Notion page. They a
 
 ## Connect other apps
 
-**Note:&#x20;**&#x4F;n Enterprise Plans, the following can be restricted to workspace owners:
+**Note:&#x20;**&#x4F;n Enterprise plans, workspace owners can:
 
-* The ability to [add connections](https://www.notion.com/help/add-and-manage-connections-with-the-api#add-connections-in-your-workspace) and decide who can connect or disconnect them at the page level.
+* Allow or block specific providers and [connection types](https://www.notion.com/help/add-and-manage-connections-with-the-api#add-connections-in-your-workspace) across the workspace.
+
+* Disconnect individual users from a connection.
 
 * The ability to [install workspace-wide security and compliance connections](https://www.notion.com/help/add-security-and-compliance-integrations).
+
+* Configure workspace-wide [MCP connections](https://www.notion.com/help/mcp-connections-for-custom-agents).
 
 ### Integrate with Zoom
 
