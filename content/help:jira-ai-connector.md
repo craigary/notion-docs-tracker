@@ -13,7 +13,7 @@ categoryKey: "category:notion-ai-connectors"
 
 The Atlassian MCP server lets Notion AI search Jira using Jira Query Language, create and update issues, and with Confluence and other Atlassian products.
 
-To keep using Jira with Notion AI, **connect your own Atlassian account by January 18, 2027,** when the Jira connector Forge app will be decommissioned by Atlassian.
+To keep using Jira with Notion AI, **connect your own Atlassian account by January 18, 2027,** when the Jira connector will be decommissioned by Atlassian.
 
 Each person connects their own Atlassian account. If your Notion workspace limits which connections members can add, an admin needs to approve Atlassian first. Jira database sync and Jira link previews aren't affected and keep working as they do today.
 

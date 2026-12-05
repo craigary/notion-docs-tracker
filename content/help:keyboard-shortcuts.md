@@ -45,6 +45,14 @@ If you're not a born shortcutter, we get it. You can still work like a Notion po
 
 * Use `cmd/ctrl` + `shift` + `T` to reopen the last closed tab.
 
+* Use `ctrl` + `shift` + a number on Mac, or `alt` + `shift` + a number on Windows and Linux, to jump to a workspace by its spot in the workspace switcher. The numbers match the order shown in the switcher, so they skip any workspace that's hidden from the menu.
+
+* Use `ctrl` + `shift` + `[` on Mac, or `alt` + `shift` + `[` on Windows and Linux, to switch to the previous workspace.
+
+* Use `ctrl` + `shift` + `]` on Mac, or `alt` + `shift` + `]` on Windows and Linux, to switch to the next workspace. These loop around, so going to the next workspace from your last one brings you back to the first.
+
+**Note**: The workspace switcher shows each workspace's shortcut next to its name, so you can see them at a glance.
+
 **Tip:** You can add any emoji in-line on a Notion page by typing `:` followed by the name of the emoji, like `:apple` for 🍎 or `:clapping` for 👏.
 
 You can also bring up your computer's emoji picker with the shortcut `ctrl` + `cmd` + `space` on Mac and `windows key` + `.`or `windows key` + `;` on Windows.

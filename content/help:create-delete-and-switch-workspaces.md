@@ -47,7 +47,11 @@ Throughout the day, you might need to hop between different workspaces to get th
 
 You can also access `Settings` from the workspace switcher.
 
-**Tip:** On desktop, you can use the shortcut `ctrl` + `shift` + `#` to switch workspaces, in which `#` corresponds to the placement of each workspace in the dropdown workspace switcher menu.
+**Tip:** On desktop, <!-- -->you can switch workspaces with your keyboard:
+
+\- Jump to a workspace by its spot in the switcher: `ctrl` + `shift` + a number on Mac, or `alt` + `shift` + a number on Windows and Linux. The numbers match the order shown in the switcher, so they skip any workspace that's hidden from the menu. - Go to the previous or next workspace: `ctrl` + `shift` + `[` or `]` on Mac, or `alt` + `shift` + `[` or `]` on Windows and Linux. These loop around, so going past your last workspace brings you back to the first.
+
+The switcher also shows each workspace's shortcut next to its name, so you can see them at a glance.
 
 ## Leave a workspace
 

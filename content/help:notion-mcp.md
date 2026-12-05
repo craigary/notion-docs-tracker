@@ -127,11 +127,35 @@ Workspace owners on the Enterprise plan can choose which external AI apps member
 
 6. Once an MCP client is approved, any member in the workspace can connect it. Members find it in `Settings` → `Notion MCP` and select `Enable`. MCP clients that aren't approved show `Disabled by admin` instead.
 
+## Feedback from MCP connections
+
+MCP feedback sharing is available to workspaces in Notion's AI early access program (LEAP). A workspace owner decides whether the AI apps you connect can send this feedback, and Notion uses it to improve Notion MCP. For example, if apps keep picking the wrong tool, we can write clearer instructions for that tool. Sharing is off by default, and your team can keep using Notion MCP with sharing turned off.
+
+### What your AI app can send
+
+When your app uses a Notion tool, it can add one or both of the following to its request. The app decides whether to send feedback and what to say.
+
+* **A description of the task.** The app can write one sentence, up to 300 characters, about what it's trying to do and why it picked the tool. For example, "I used search to find the project plan before adding a deadline."
+
+* **A category for an earlier tool call.** The app can flag a bug, unclear instructions, a missing feature, a task that took too many steps, or work that a Notion tool could have handled. The category comes from a fixed list, and the app picks the one it thinks fits.
+
+We ask apps to leave out names, page content, the values they pass to a tool, and secrets. The app writes the sentence in its own words, so it can still include those details. For example, it might name a private project or repeat a line from a plan it was asked to find.
+
+Because the app writes the text, feedback may include names or text from your pages. Turn this on only if that's okay for your workspace.
+
+### Who controls sharing
+
+A workspace owner controls this setting, and it applies to everyone who uses Notion MCP in the workspace. Joining the early access program keeps sharing off until an owner turns it on.
+
+To find the setting, a workspace owner can search `Settings` for “feedback,” or open `Privacy` in `Settings` → `Notion AI`. An owner can turn sharing off in the same place.
+
+Turning the setting off stops new feedback right away.
+
 ## Popular AI apps
 
 Notion MCP works with leading AI platforms:
 
-* [Anthropic Claude](https://claude.ai): Connect Claude Desktop or [Claude.ai](http://Claude.ai) to your Notion workspace. <!-- -->You can also [open Notion pages alongside your chat](https://www.notion.com/help/use-notion-pages-in-chatgpt) and edit them live.
+* [Anthropic Claude](https://claude.ai): Connect Claude Desktop or [Claude.ai](http://Claude.ai) to your Notion workspace. You can also [open Notion pages alongside your chat](https://www.notion.com/help/use-notion-pages-in-chatgpt) and edit them live.
 
 * [Cursor](https://cursor.sh): The AI-powered code editor with seamless Notion integration.
 
@@ -216,3 +240,8 @@ Notion also logs name change events in the audit log, and you can still search a
 ### Can AI apps connected through Notion MCP see my connected sources?
 
 Yes, on Business and Enterprise plans with Notion AI. When a workspace has AI Connectors set up, an AI app connected through Notion MCP can search your connected sources, such as Slack, Google Drive, and GitHub. <!-- -->It can also open a result to read the full item.<!-- --> It only sees what your own connection can already see, the same as Notion AI. The content goes to the AI app you connected, such as Claude or ChatGPT, and that app's own terms apply to it.
+
+
+### What is "Feedback from MCP connections"?
+
+It's a workspace-owner setting that lets the AI apps you connect through Notion MCP tell Notion why they used a tool and flag problems with earlier tool calls. It's off by default, and your team can keep using Notion MCP with it off. See Feedback from MCP connections above for what apps can send and who controls it.
