@@ -23,9 +23,9 @@ coverImage: "https://images.ctfassets.net/spoqsaf9291f/7j6zHBFAMtPgTdqjZQq46w/c7
 15 help:manage-your-inbox-with-notion-agent
 16 help:use-your-chatgpt-plan-with-notion-agent
 17 help:view-your-notion-agent-memories
-18 help:set-a-routine-for-notion-agent
+18 help:notion-ai-settings-overview
 19 help:use-notion-pages-in-chatgpt
-20 help:notion-ai-settings-overview
+20 help:set-a-routine-for-notion-agent
 21 help:manage-ai-models-and-member-credit-spend
 22 help:set-up-enterprise-managed-connections-for-notion-mcp
 23 help:turn-on-web-browser-for-notion-agent

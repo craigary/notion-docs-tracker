@@ -1,10 +1,10 @@
 ---
 title: "Notion AI settings overview"
 emoji: null
-description: "Learn how workspace owners use the AI Command Center in Notion AI Settings to manage AI access, controls, credits, and usage."
+description: "Learn how workspace owners use the AI Command Center in Notion AI settings to manage AI access, controls, credits, and usage."
 url: "https://www.notion.com/help/notion-ai-settings-overview"
 key: "help:notion-ai-settings-overview"
-coverImage: null
+coverImage: "https://img.youtube.com/vi/1253451516/maxresdefault.jpg"
 category: "Notion AI"
 categoryKey: "category:notion-ai"
 ---
@@ -43,7 +43,7 @@ Choose which model providers and models people can use with [Notion Agent](https
 
 ### Credits
 
-See each credit type's balance, reset date, and expiration date. Buy more Notion credits, and set default or custom credit limits for members, groups, and agents. You can also choose `Unlimited` to remove an individual limit, and choose members to help manage and review credit requests.
+See each credit type's balance, reset date, and expiration date. Buy more Notion credits, and set default or custom credit limits for members, groups, and agents. You can also choose `No limit` to remove an individual limit, and choose members to help manage and review credit requests.
 
 ### Usage
 

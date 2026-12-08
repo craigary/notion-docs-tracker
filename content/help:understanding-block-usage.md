@@ -15,13 +15,7 @@ In Notion, the pages you create can contain much more than plain text. Every pag
 
 ## Block usage
 
-Block usage limits apply to workspaces on the Free Plan. How many blocks you can add depends on how many people are in the workspace. A workspace with just one person can add up to 5,000 blocks. A workspace with two or more people can add up to 1,000 blocks. Paid plans include blocks, so these limits don't apply.
-
-| **Plan**                   | **Workspace size**                 | **Block usage**                                                                                                                          |
-| -------------------------- | ---------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Free                       | Just you (one person)              | Up to 5,000 blocks. After that, you can still view and edit your content, but you'll need to upgrade to a paid plan to add new content.  |
-| Free                       | Two or more people\*               | 1,000 blocks per workspace. After this, your workspace will need to upgrade to a paid Notion plan in order to continue creating content. |
-| Plus, Business, Enterprise | 1+ workspace owners and/or members | Included                                                                                                                                 |
+Free workspaces have a limited number of blocks. To get more blocks, upgrade to a paid plan.
 
 \*People added to workspaces on a Free Plan can only join as workspace owners.
 
@@ -38,7 +32,7 @@ If you're getting close to your workspace's block limit, it might be worth upgra
 
 ### Can I delete blocks to avoid these restrictions?
 
-No, deleting content does not reduce your block count or free up additional blocks. Once your workspace has reached its block limit, it will experience restrictions — regardless of subsequent deletions.
+We count blocks based on the amount of content created in your workspace since signing up. Once you’ve reached your block limit, deleting blocks or emptying the trash will not reduce your block count or free up additional blocks.
 
 
 ### If I’m subject to these restrictions, what happens to my existing content?
@@ -53,12 +47,7 @@ You can see how many blocks you’ve used by going to `Settings` → `Upgrade pl
 
 ### I'm the only person in my workspace. Do block limits apply to me?
 
-Yes. A Free workspace with just one person can add up to 5,000 blocks. You can still view, edit, move, export, and delete everything you've already made. To get unlimited blocks, upgrade to a paid plan.
-
-
-### How can I check if I have other members or workspace owners in my workspace?
-
-You can confirm if your workspace has multiple workspace owners by going to `Settings` → `People`. The number of people in your workspace sets which limit applies: up to 5,000 blocks for one person, or 1,000 blocks for two or more.
+Yes. Free workspaces have a limited number of blocks. To get more, upgrade to a paid plan.
 
 
 ### Can I archive my teamspaces to avoid block usage restrictions?
@@ -68,18 +57,11 @@ No. Teamspaces are not considered blocks, so they don’t count towards block us
 
 ### What if I need more time to figure out if I want to or can upgrade to a paid plan?
 
-Don't worry! When your workspace reaches its block limit (5,000 blocks for one person, or 1,000 for two or more) we automatically give you a three-day grace period.
+Don't worry! When your workspace reaches its block limit, we automatically give you a three-day grace period.
 
 
 ### What are my options if I don't want to upgrade to a paid plan?
 
-Every Free workspace has a block limit, so removing people won't give you unlimited blocks. If you prefer not to upgrade right now, you can keep viewing, editing, and organizing the content you already have. To get unlimited blocks, upgrade to a paid plan. You can also add collaborators as guests to keep working with them in a more limited way.
+If you prefer not to upgrade right now, you can keep viewing, editing, and organizing your existing content, even after you reach your block limit. You just won't be able to add new blocks. Deleting blocks or emptying the trash won't reduce your block count.
 
-
-### What happens if I add a second member to a one-person workspace, or vice versa?
-
-Your block limit depends on how many people are in your Free workspace.
-
-If you add a second person to a one-person workspace, the limit changes from 5,000 blocks to 1,000 blocks. You can still view and edit your existing content, but you can’t add new blocks after reaching the limit.
-
-If you remove people until only one person remains, the limit changes from 1,000 blocks to 5,000 blocks. You can add blocks until you reach the new limit.
+You can also export your workspace at any time to keep a copy of your content.
