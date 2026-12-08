@@ -29,7 +29,7 @@ Read on to learn more about each type of user.
 
 ## Members
 
-Members are individuals **in your company or organization**. These could be colleagues at the same organization or people who read, edit, and comment on a lot of the same pages in a workspace.
+Members are individual&#x73;**&#x20;in your company or organization**. These could be colleagues at the same organization or people who read, edit, and comment on a lot of the same pages in a workspace.
 
 Members can be added to workspaces on the Free Plan at no charge. A Free Plan workspace with two or more people can use up to 1,000 blocks. A Free Plan workspace with just one person can use up to 5,000 blocks. Removing people won't give you unlimited blocks. To get unlimited blocks, upgrade to a paid plan. You can still add collaborators as guests. Learn more about [block usage →](https://www.notion.com/help/understanding-block-usage)
 
@@ -37,7 +37,7 @@ On paid plans, you’ll pay for each member that’s added to the workspace.
 
 ## Restricted members
 
-Domain verification is not required to enable this feature.
+Domain verification is not required to turn on this feature.
 
 Restricted members share many capabilities with regular workspace members. They can create private pages, use Notion AI (respecting restricted members’ permissions), log in with SSO, be added to permission groups, and more. **They also affect your billing in the same way as adding a workspace member.**
 
@@ -143,7 +143,7 @@ To change a member or guest’s role in a workspace, a workspace owner or a memb
 
 3. Open the dropdown next to the member’s role or the guest’s pages.
 
-4. Select `Workspace owner`, `Membership admin`, or `Member`. If you’re turning a guest into a member, select `Convert to member`.
+4. Select `Workspace owner`, `Membership admin`, or `Member`. If you're turning a guest into a member, select `Convert to member`.
 
 If you’re looking to make someone an organization owner, you need to be an organization owner yourself. You’ll need to do the following:
 

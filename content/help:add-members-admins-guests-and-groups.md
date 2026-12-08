@@ -1,7 +1,7 @@
 ---
 title: "Manage members & guests"
 emoji: null
-description: "It's easy to work with others in Notion. Add members to collaborate with you in your workspace, or invite guests to view, comment on, or edit specific pages."
+description: "Subtitle: It's easy to work with others in Notion. Add members to collaborate with you in your workspace, or invite guests to view, comment on, or edit specific pages."
 url: "https://www.notion.com/help/add-members-admins-guests-and-groups"
 key: "help:add-members-admins-guests-and-groups"
 coverImage: "https://img.youtube.com/vi/2DNoq4dmmh8/maxresdefault.jpg"
@@ -33,7 +33,7 @@ To add a member using their email:
 
 3. Select `Add members` and type the email address of the person you want to add. If you don't have invite access, you will instead have the option to request to add a member.
 
-4. Select whether to add them as a `Workspace owner`, `Membership admin`, or `Member` from the dropdown, then press `Invite`.
+4. Select whether to add them as a `Workspace owner`, `Membership admin`, or `Member` from the dropdown, then press `Invite`.
 
 5. They'll receive an email with a link to sign in and join your workspace.
 
@@ -53,13 +53,11 @@ To add a member via a link:
 
 ### With an allowed domain
 
-If you're using Notion at your company, you can make it easy for anyone to automatically join your workspace as a member when they sign in with their work email.
-
 Steps to set this up:
 
 1. Navigate to the Notion workspace you'd like to update.
 
-2. Select your workspace name in the workspace switcher, select `Settings`., then select `General`.
+2. Select your workspace name in the workspace switcher, select `Settings`, then select `General`.
 
 3. Under `Allowed email domains`, enter any email domain that you want to grant access to automatically, like your company's email domain. You can add multiple allowed domains in this field, but you'll only be able to add domains that workspace members' accounts are under.
 
@@ -73,7 +71,7 @@ To change a member's role in the workspace:
 
 2. Go to the `Members` tab.
 
-3. Select the dropdown for a member’s role, then select `Workspace owner`, `Membership admin`, or `Member`.
+3. Select the dropdown for a member’s role, then select `Workspace owner`, `Membership admin`, or `Member.`
 
 ## Add a temporary member
 
@@ -121,7 +119,7 @@ Learn more about the [difference between guests and members →](https://www.not
 
 Remember that guests can be added to individual pages, not to an entire workspace. To share a page with a guest:
 
-1. Go to Share at the top right of the page.
+1. Go to `Share` at the top right of the page.
 
 2. Enter the email address of the guest you want to invite.
 
@@ -147,7 +145,7 @@ Once the guest submits a request to access a page, a notification will be sent t
 
 ## Request to add a guest
 
-Members of a workspace can request to add guests to it. This feature is available on Enterprise Plans only, and only workspace owners can enable or disable it.
+Members of a workspace can request to add guests to it. This feature is available on Enterprise Plans only, and only workspace owners can turn it on or off.
 
 ### Enable guest addition and guest requests
 
@@ -191,7 +189,7 @@ If you're a member:
 
 **Guest invite requests must be approved on a per page, per guest basis.&#x20;**&#x4F;nly workspace owners can view and approve guest requests. Each request will have the email of the guest, the member who requested it, the role that was requested, and the name of the page.
 
-A workspace owner can approve or reject a request to invite a guest directly from the notification they receive, or by going to by going to `Settings` → `Members` → `Guests` and finding the requests at the top. Once a workspace owner responds to a request, the member who submitted will be notified of the decision.
+A workspace owner can approve or reject a request to invite a guest directly from the notification they receive, or by going to `Settings` → `Members` → `Guests` and finding the requests at the top. Once a workspace owner responds to a request, the member who submitted will be notified of the decision.
 
 ## Turn guests into members
 
@@ -206,6 +204,14 @@ Give any guest the ability to access your entire workspace by turning them into 
 4. Once they become a member, you can find them in your member list and change their role.
 
 On non-Enterprise Plans, we’ll also suggest some guests who might benefit from becoming members in your workspace. To see who these guests are, go to `Settings` → `Members` → `Suggestions`. You can select `Upgrade` to turn someone into a workspace member.
+
+### Review guests who use your company's email
+
+Coworkers who sign in with your company's email address should be members, not guests.
+
+People who use your company's email address join as members, not guests, even if you share a single page with them. Guests are for people outside your company. If a coworker on your company domain still has guest access, add them as a member.
+
+If this applies to your workspace, you'll be asked to upgrade any company-email guests as members, or remove them. If this applies to your workspace, you'll be asked to upgrade these guests as members to enable access, or remove them.
 
 ## Remove a user
 
