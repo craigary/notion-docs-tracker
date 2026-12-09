@@ -13,16 +13,16 @@ coverImage: "https://images.ctfassets.net/spoqsaf9291f/2HM5BPlsww5fF5gJDpI71B/94
 5 help:notion-ai-connector-for-linear
 6 help:notion-ai-connector-for-microsoft-teams
 7 help:notion-ai-connectors-for-slack
-8 help:notion-mail-ai-connector
-9 help:microsoft-outlook-ai-connector
-10 help:connect-sharepoint-and-onedrive-to-notion-agents
-11 help:salesforce-ai-connector
-12 help:notion-ai-connector-for-gmail
+8 help:connect-sharepoint-and-onedrive-to-notion-agents
+9 help:salesforce-ai-connector
+10 help:notion-ai-connector-for-gmail
+11 help:fix-slack-permission-errors-in-notion-ai
+12 help:notion-calendar-ai-connector
 13 help:box-ai-connector
-14 help:google-calendar-ai-connector
-15 help:fix-slack-permission-errors-in-notion-ai
-16 help:notion-calendar-ai-connector
-17 help:asana-ai-connector
+14 help:microsoft-outlook-ai-connector
+15 help:asana-ai-connector
+16 help:google-calendar-ai-connector
+17 help:notion-mail-ai-connector
 
 ## Video
 

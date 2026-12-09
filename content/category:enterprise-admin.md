@@ -15,23 +15,23 @@ coverImage: "https://images.ctfassets.net/spoqsaf9291f/2lKwICICVv9jnFRGGEPZC6/da
 7 help:admin-content-search
 8 help:transfer-content-deprovisioned-user
 9 help:audit-log
-10 help:add-security-and-compliance-integrations
-11 help:workspace-analytics
-12 help:enterprise-connection-settings
-13 help:managed-users-dashboard
+10 help:workspace-analytics
+11 help:add-security-and-compliance-integrations
+12 help:managed-users-dashboard
+13 help:enterprise-connection-settings
 14 help:custom-data-retention-settings
 15 help:deploy-notion-for-macos
 16 help:remove-a-workspace-from-your-organization-or-contract
-17 help:legal-holds
-18 help:organization-level-controls
-19 help:set-up-microsoft-intune-with-notion-ios-and-android
-20 help:manage-teamspaces
-21 help:ip-address-restrictions
-22 help:mfa-enforcement
-23 help:network-control
-24 help:download-analytics-reports-with-the-admin-api-beta
-25 help:deploy-notion-for-windows
-26 help:admin-apis-for-enterprise-organizations
+17 help:admin-apis-for-enterprise-organizations
+18 help:mfa-enforcement
+19 help:legal-holds
+20 help:set-up-microsoft-intune-with-notion-ios-and-android
+21 help:deploy-notion-for-windows
+22 help:ip-address-restrictions
+23 help:download-analytics-reports-with-the-admin-api-beta
+24 help:manage-teamspaces
+25 help:organization-level-controls
+26 help:network-control
 
 ## Guides
 

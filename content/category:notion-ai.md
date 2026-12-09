@@ -7,28 +7,28 @@ coverImage: "https://images.ctfassets.net/spoqsaf9291f/7j6zHBFAMtPgTdqjZQq46w/c7
 ---
 
 1 help:notion-ai-faqs
-2 help:notion-agent
-3 help:autofill
+2 help:autofill
+3 help:notion-agent
 4 help:enterprise-search
 5 help:notion-mcp
-6 help:set-up-enterprise-managed-connections-for-notion-mcp
-7 help:turn-on-web-browser-for-notion-agent
-8 help:connect-mcp-servers-to-your-notion-agent
-9 help:connect-atlassian-to-notion-ai
-10 help:choose-how-notion-agent-asks-for-your-approval
-11 help:create-and-edit-images-with-notion-ai
-12 help:instructions-for-notion-agent
-13 help:connect-your-agents-to-google-drive
-14 help:slack-enterprise-grid-ai-connector
-15 help:set-up-the-snowflake-mcp-for-notion
-16 help:manage-your-inbox-with-notion-agent
-17 help:use-your-chatgpt-plan-with-notion-agent
-18 help:view-your-notion-agent-memories
+6 help:create-and-manage-skills
+7 help:notion-ai-settings-overview
+8 help:manage-ai-models-and-member-credit-spend
+9 help:set-up-enterprise-managed-connections-for-notion-mcp
+10 help:turn-on-web-browser-for-notion-agent
+11 help:connect-mcp-servers-to-your-notion-agent
+12 help:connect-atlassian-to-notion-ai
+13 help:choose-how-notion-agent-asks-for-your-approval
+14 help:connect-your-agents-to-google-drive
+15 help:slack-enterprise-grid-ai-connector
+16 help:set-up-the-snowflake-mcp-for-notion
+17 help:manage-your-inbox-with-notion-agent
+18 help:use-your-chatgpt-plan-with-notion-agent
 19 help:use-notion-pages-in-chatgpt
-20 help:set-a-routine-for-notion-agent
-21 help:create-and-manage-skills
-22 help:notion-ai-settings-overview
-23 help:manage-ai-models-and-member-credit-spend
+20 help:create-and-edit-images-with-notion-ai
+21 help:instructions-for-notion-agent
+22 help:view-your-notion-agent-memories
+23 help:set-a-routine-for-notion-agent
 
 ## Video
 
