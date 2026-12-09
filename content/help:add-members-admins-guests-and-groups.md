@@ -1,7 +1,7 @@
 ---
 title: "Manage members & guests"
 emoji: null
-description: "Subtitle: It's easy to work with others in Notion. Add members to collaborate with you in your workspace, or invite guests to view, comment on, or edit specific pages."
+description: "Subtitle: It's easy to work with others in Notion. Add members to collaborate with you in your workspace, or invite guests external to your company to view, comment on, or edit specific pages."
 url: "https://www.notion.com/help/add-members-admins-guests-and-groups"
 key: "help:add-members-admins-guests-and-groups"
 coverImage: "https://img.youtube.com/vi/2DNoq4dmmh8/maxresdefault.jpg"
@@ -33,7 +33,7 @@ To add a member using their email:
 
 3. Select `Add members` and type the email address of the person you want to add. If you don't have invite access, you will instead have the option to request to add a member.
 
-4. Select whether to add them as a `Workspace owner`, `Membership admin`, or `Member` from the dropdown, then press `Invite`.
+4. Depending on your plan, you can select whether to add them as a `Workspace owner`, `Membership admin`, `Member`, or `Restricted member`.
 
 5. They'll receive an email with a link to sign in and join your workspace.
 
@@ -41,15 +41,19 @@ To add a member using their email:
 
 To add a member via a link:
 
-1. Go to `Settings` → `People` or `Members` (depending on your plan).
+1. Navigate to the Notion workspace you'd like to update.
 
-2. Go to the `Members` tab.
+2. Select your workspace name in the workspace switcher, then select `Settings`.
 
-3. Select `Copy link` to copy the secret link to your clipboard, and share with anyone you’d like to invite to work with you.
+3. Go to `Settings` → `People` or `Members` (depending on your plan).
 
-4. When an invited user clicks on the secret link, they'll be able to join your workspace automatically as a paid member, without you having to add their email address manually.
+4. Go to the `Members` tab.
 
-5. If you don’t want to be able to invite people to your workspace with a link, turn off the toggle next to `Invite link`.
+5. Select `Copy link` to copy the secret link to your clipboard, and share with anyone you’d like to invite to work with you.
+
+6. When an invited user clicks on the secret link, they'll be able to join your workspace automatically as a paid member, without you having to add their email address manually.
+
+7. If you don’t want to be able to invite people to your workspace with a link, turn off the toggle next to `Invite link`.
 
 ### With an allowed domain
 
@@ -71,7 +75,7 @@ To change a member's role in the workspace:
 
 2. Go to the `Members` tab.
 
-3. Select the dropdown for a member’s role, then select `Workspace owner`, `Membership admin`, or `Member.`
+3. Select the dropdown for a member’s role, then select `Workspace owner`, `Membership admin`, `Member`, or `Restricted member`.
 
 ## Add a temporary member
 
@@ -207,11 +211,19 @@ On non-Enterprise Plans, we’ll also suggest some guests who might benefit from
 
 ### Review guests who use your company's email
 
-Coworkers who sign in with your company's email address should be members, not guests.
+People with the same email domain as your company will be added as members, and not guests. You may choose whether those members have full access to the workspace as a `Member` or a specific portion as a `Restricted member`.
 
-People who use your company's email address join as members, not guests, even if you share a single page with them. Guests are for people outside your company. If a coworker on your company domain still has guest access, add them as a member.
+In some cases, coworkers may still show up as a guest and encounter a restricted experience until they are added as a member. If this applies to your workspace, you'll be asked to upgrade these guests as members to enable access, or remove them.
 
-If this applies to your workspace, you'll be asked to upgrade any company-email guests as members, or remove them. If this applies to your workspace, you'll be asked to upgrade these guests as members to enable access, or remove them.
+1. Go to `Settings` → `People` or `Members` (depending on your plan).
+
+2. Go to the `Guests` tab.
+
+3. Check the box next to the guests you want to upgrade or remove.
+
+   1. Select `Upgrade {#} guest(s) to member` to upgrade.
+
+4. Open the dropdown for a guest's pages or select ••• next to a guest, then select `Remove` or `Remove from workspace`.
 
 ## Remove a user
 

@@ -13,11 +13,13 @@ Notion uses a billing model that charges you based on the number of seats, or li
 
 ## Members vs. guests
 
-Before you add someone to your workspace as a member, remember that **adding members to a paid Notion workspace is a billable action and will incur additional charges on your invoice**.
+Before you add someone to your workspace as a member, remember that **adding members to a paid Notion workspace is a billable action and will incur additional charges on your invoice**. Your workspace will incur additional charges if you need to purchase additional seats for those members.
 
-If you don't want to add a new member to your workspace but would like to collaborate with people via Notion, you can invite guests to specific Notion pages instead., provided you haven't met [your plan's guest limit](https://www.notion.com/pricing). Guests get access at the page level and are more limited in what they can do in a Notion workspace.
+Members are for individuals in your company or organization, as defined by email domain, or anyone who needs increased access to a workspace. Members can have access to the full workspace as a `Member`, or a portion of the workspace as a `Restricted member`.
 
-To avoid accidentally adding members to your workspace, go to the Notion page you want to invite a guest to, select `Share` at the top of that page, and after you enter their email address, hover over their email address to confirm that they’re being added as a guest before you select `Invite`.
+Guests are for people outside your company, like contractors or clients. Coworkers who use your company's email address can't be kept as guests to avoid charges. They will join as members and use a paid seat. Learn more about [who’s who in a workspace →](https://www.notion.com/help/whos-who-in-a-workspace)
+
+To avoid accidentally adding members to your workspace, go to the Notion page you want to invite a guest to, select `Share` at the top of that page, and after you enter their email address, hover over their email address to confirm that they’re being added as a guest before you select `Invite`. The exception is if they use an allowed email domain, like your company’s email address, they will be invited as a member instead. Learn more about [allowed domains →](https://www.notion.com/help/add-members-admins-guests-and-groups#with-an-allowed-domain)
 
 You’ll be asked if you’d like to upgrade the guest to a member. Select `Skip for now` to ensure that they’ll be added to that page at no cost.
 

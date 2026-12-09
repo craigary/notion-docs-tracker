@@ -45,24 +45,6 @@ Routines use the Select credits from the person who owns them. Routines always r
 
 Routines run in your Notion Agent. Custom Agents are a separate feature with their own schedules and settings.
 
-## FAQs
-
-**What happens if the routine owner runs out of Select credits?**
-
-The routine pauses, and a notice appears in the chat where it shares its work. It can run again once the owner has Select credits available.
-
-**Which credits do routines use?**
-
-The routine owner’s Select credits. Routines always run on Auto. If the owner runs out of Select credits, the routine pauses and a notice appears in the chat.
-
-**Can I share a routine with my team?**
-
-No. A routine belongs to one person and can’t be shared. For team-wide work, use a Custom Agent.
-
-**Can I use routines on mobile?**
-
-Yes. You can create a routine on mobile, and it runs there too.
-
 
 ## FAQs
 
