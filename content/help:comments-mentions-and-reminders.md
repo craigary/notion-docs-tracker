@@ -39,8 +39,6 @@ Each new top-level comment starts a separate discussion. Replies stay in that di
 
 Your existing page comments stay as they are. They appear together in one discussion, with the first comment at the top and the rest as replies.
 
-![Comments - page comment](https://images.ctfassets.net/spoqsaf9291f/4VLm9ki0LsBdRMXKlZ7pZ1/4acd101e1c82ad599ff7996b9734167a/Page_comment.png)
-
 ## See every discussion on a page
 
 Open the discussions side panel to see all discussions on a page, listed in the order they happened. You can read, reply to, or resolve a discussion from the panel without scrolling through the page.
@@ -63,11 +61,7 @@ Offer your opinion or ask a question by commenting on specific parts of a page. 
 
 * Select any text and choose `Comment` from the menu that pops up.
 
-  [](//videos.ctfassets.net/spoqsaf9291f/56eQgv5hzINGKYcQcVcQGu/d939f050786902cbb824ed6ad8c0c13a/collaboratewithpeople4.mp4)
-
 * Click the `⋮⋮` icon that appears to the left of any content block when you hover and choose `Comment` from the menu that pops up.
-
-  [](//videos.ctfassets.net/spoqsaf9291f/3lya9QCLMWJpBj3YrPvSGy/4a30b1023bbf99aa34e9cf6a66a277ed/Block_comment.mp4)
 
 * Hover over a block and select the `💬` that appears.
 
@@ -105,8 +99,6 @@ On mobile, page comments open as a list of threads, each with its own reply box.
 
 Comment threads with the most recent reply will appear at the top of the comment pane. Once you’ve opened the comment pane, we won’t re-sort it with new comments so you can keep working from your current view. If you’re working on a page with lots of active discussion, close and re-open the comment pane to see the latest comments.
 
-![Comments sidebar](https://images.ctfassets.net/spoqsaf9291f/fDcdtQsRfGIjwHteGukNP/e6160ab9aa0b8a777520573ef05e96df/Comments_sidebar.png)
-
 **Tip:** Re-open any resolved comments from the `Updates` menu at the top right of your page, or in `All Updates` under `Mentions`.
 
 ## Database comments
@@ -119,11 +111,7 @@ There are a few ways to leave a top-level comment on a database page:
 
 * If the page already has comments, you’ll see `💬` associated with it in your database. Select `💬` to read the existing comments, then add your own. You’ll also be able to do the same from the `Suggested for you` and `Trending` widgets in [Home](https://www.notion.com/help/home-and-my-tasks).
 
-  ![Comments - DB comment in home](https://images.ctfassets.net/spoqsaf9291f/15WolIGxkKCCBa19iJBwvt/e46a513fa0091da0d8e1e2d3f69bbbfa/Group_72.png)
-
   * In a timeline view, you’ll only be able to do this if you’re showing a table next to your timeline. To do this, select `>>` at the left of your timeline.
-
-    ![hc: show table in timeline view](https://images.ctfassets.net/spoqsaf9291f/1IGJveM8Lj3dnSHhSizBc0/b3184aebcfc4b4308de8550378ff29d5/Group_73.png)
 
 * In a table or list view, hover over a database page and select `⋮⋮` → `Comment` to add a comment.
 
@@ -149,11 +137,7 @@ When you want to get other people in your workspace to look at something, you ca
 
 3. Click the dropdown of any group to see a complete list of members.
 
-![Mentions - mention person](https://images.ctfassets.net/spoqsaf9291f/5lQFMTGtMy3V6ojwt8Z1Y1/0399ae7d9421c4bced6112d2af06a0bb/collaboratewithpeople3.png)
-
 * To mention someone in a database, either @-mention them in the body of a page inside the database, or add them to a `Person` property field. They'll receive the same type of notification. This is handy for assigning people things in a tasks database.
-
-![Mentions - mention person in DB](https://images.ctfassets.net/spoqsaf9291f/4BFC9v5GwG31gRyBqj19pr/e70c75e7b38fa3686dd34d77ddca96af/db_mention_a_person.png)
 
 ## Mention a page
 
@@ -161,15 +145,11 @@ To reference and add an inline link to another page inside a Notion page, type 
 
 If you change the title of a page, the new title will automatically reflect that change wherever the page is @-mentioned.
 
-[](//videos.ctfassets.net/spoqsaf9291f/2QmzV366wZigBJvrZFFGX4/87e3d5b7228d6d7c2fc8dc1b738996d0/Mention_page.mp4)
-
 **Tip**: Whenever you @-mention a page, a backlink is created automatically! [Learn more about backlinks →](https://www.notion.com/help/create-links-and-backlinks)
 
 ## Mention a date
 
 When you type `@` followed by a date (or the words **today, tomorrow,** or **yesterday**), you'll add an inline timestamp to your page. For example, typing `@1/12` automatically adds a timestamp that looks like: January 12, 2021.
-
-![Mentions- mention date](https://images.ctfassets.net/spoqsaf9291f/5n86vK72NkalqkVbi3zoAt/c50813ce8a0b9e911cf4b3fd2974c67e/Mention_date.png)
 
 **Note:** The words **today, tomorrow,** and **yesterday** turn into their corresponding numbered dates as time passes.
 
@@ -206,8 +186,6 @@ Add emoji reactions to a comment to communicate quickly with teammates! Here's h
 2. Select `🙂` at the top right of the comment.
 
 3. Choose the emoji you'd like to use as a reaction.
-
-[](//videos.ctfassets.net/spoqsaf9291f/5ZmLxqBHuA8YuknNMGfyPo/eb6ee37d32ca102bff2f2ee9de78a789/comment_reactions.mp4)
 
 
 ## FAQs

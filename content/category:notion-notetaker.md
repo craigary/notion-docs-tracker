@@ -9,10 +9,10 @@ coverImage: "https://images.ctfassets.net/spoqsaf9291f/7G4JNRFJJ1vUWQMQqZmeuf/15
 1 help:how-to-use-notion-notetaker
 2 help:set-up-notion-notetaker
 3 help:set-up-the-notion-notetaker-add-on-for-google-meet
-4 help:import-meeting-notes-from-granola
-5 help:set-up-notion-notetaker-for-zoom
-6 help:notion-notetaker-security-and-privacy
-7 help:set-up-notion-notetaker-for-google-meet-and-zoom
+4 help:set-up-notion-notetaker-for-zoom
+5 help:notion-notetaker-security-and-privacy
+6 help:set-up-notion-notetaker-for-google-meet-and-zoom
+7 help:import-meeting-notes-from-granola
 
 ## Video
 
