@@ -132,3 +132,17 @@ The public API works with custom blocks and custom pages. Support for custom vie
 ### Can guests use custom blocks?
 
 Guests can view custom blocks, but they can't create or change them.
+
+
+### Do custom blocks use Notion credits?
+
+Building or editing a custom block with Notion AI uses Notion credits. Using an external AI agent doesn’t use Notion credits, though the agent's own pricing may apply.
+
+Viewing or using a custom block doesn’t use credits. A [Worker](https://www.notion.com/help/understand-pricing-for-workers) deploys the block when you create or update it. Workers are free during the beta.
+
+
+### Where can I see usage?
+
+For Worker usage, go to `Settings` → `Access & billing` → `Notion credits` → `Workers`.
+
+For Notion AI usage, workspace owners can go to `Settings` → `Notion AI` → `Usage`.

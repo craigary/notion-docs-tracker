@@ -23,9 +23,9 @@ To connect Google Drive to Notion AI:
 
 The Google Drive AI Connector supports all Google Drive file types, including Google Docs, Slides, Sheets, and uploaded files like PDF, .docx, .pptx, .xlsx, and .csv. Uploaded files larger than 10 MB aren't supported.
 
-1. Go to `Settings` → `Notion AI`.
+1. Go to `Settings` → `Connections`, <!-- -->then select `Manage workspace AI connectors`.
 
-2. Select `+` next to `Google Drive`.
+2. Find `Google Drive`, then select it to start connecting.
 
    ![hc: google drive connector entry point](https://images.ctfassets.net/spoqsaf9291f/7ffcaR0NLarMtpPwqZfc8h/07f46a0a0e5220bb1e8c926026e0ee19/Help_Center_Updates_for_AI_Connectors.jpg)
 

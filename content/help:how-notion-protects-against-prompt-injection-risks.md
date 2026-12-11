@@ -1,5 +1,5 @@
 ---
-title: "How Notion 3.0 protects against prompt injection risks"
+title: "How Notion protects against prompt injection risks"
 emoji: null
 description: "Learn about how we protect against prompt injection risks."
 url: "https://www.notion.com/help/how-notion-protects-against-prompt-injection-risks"
@@ -60,7 +60,7 @@ We take a comprehensive approach to security: preventing attacks and minimizing 
 
 * **Extra checks when agents complete tasks autonomously**
 
-  * Workspace admin controls require permission before agents in the workspace visit websites or connect to third party tools.
+  * Workspace owners can require agents to ask for permission before visiting any website (**Require confirmation for web requests**) and can control who is allowed to connect custom MCP servers and other third-party tools.
 
   * Custom Agent owners have full control over everything their custom agent can access.
 
@@ -68,7 +68,7 @@ We take a comprehensive approach to security: preventing attacks and minimizing 
 
 * **Visibility**
 
-  * Complete audit logs of everything your agent does.
+  * Audit logs (Enterprise plan) that record key agent activity, including agent runs, tool calls, web pages viewed, and changes to agent permissions and connections.
 
 ## Protecting your workspace from abuse
 
@@ -76,7 +76,7 @@ Like email protection against phishing, our security measures work effectively i
 
 #### Choosing the right model
 
-When working with Notion AI, you may use the model picker to control the model that you work with. If you hover over the model, you’ll see details like the speed, intelligence, and cost. Smaller models are generally faster and cheaper to work with, but we’ve applied a warning that they “may be more vulnerable to prompt injection”.
+When working with Notion AI, you may use the model picker to control the model that you work with. If you hover over the model, you’ll see details like the speed, intelligence, and cost. Smaller models are generally faster and cheaper to work with, but <!-- -->we show a warning on smaller models: Be cautious when working with untrusted data, as smaller models may be more susceptible to prompt injection.
 
 While Notion maintains security controls that help protect against prompt injection, your model choice also plays a role. AI models vary in size in terms of parameters (the internal, trainable numerical values that shape how the models operate). The more parameters a model has, the better it tends to perform on complex tasks, including distinguishing legitimate instructions from malicious ones. Smaller models tend to be more susceptible to following adversarial instructions, increasing the risk that they perform unintended actions when processing external content.
 
@@ -96,7 +96,7 @@ To connect external applications safely:
 
 * **Enable human confirmation for non-read-only tools.** For background or triggered workflows, start with the most restrictive settings and review tool-call results to confirm actions match expectations.
 
-* **Only add external MCP servers you trust**, and get admin approval if you're not an admin.
+* **Only add external MCP servers you trust.&#x20;**&#x42;y default, only workspace owners can add custom MCP servers, so ask a workspace owner to approve a server if you can't add it yourself.
 
 ## Best practices for workspace security
 
@@ -108,7 +108,9 @@ To connect external applications safely:
 
 * Restrict access to sensitive information.
 
-Notion has multiple safeguards against prompt injection attacks with Notion 3.0 and the introduction of the Notion AI Agent, including improved detection systems, stricter link handling, and customizable admin controls to keep your workspace secure as AI agents take on more responsibilities.
+* Choose when [Notion Agent asks for your approval](https://www.notion.com/help/choose-how-notion-agent-asks-for-your-approval) before it changes content or uses a connected tool.
+
+Notion has multiple safeguards against prompt injection for Notion Agent and Custom Agents, including detection systems, stricter link handling, and admin controls that help keep your workspace secure as agents take on more work.
 
 We continuously improve our security as new threats emerge. Our commitment remains unwavering: making Notion the safest place for your work, even as AI takes on more of your tasks.
 

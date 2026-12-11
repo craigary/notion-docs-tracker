@@ -169,9 +169,9 @@ To remove a member or guest from a workspace, a workspace owner or a membership 
 
 **Note:**
 
-* When you remove a member from a workspace, that person will instantly lose access to the workspace, and pages from the `Private` section of their left sidebar will be hidden from view. If you invite that member back to the workspace, their private pages will be unhidden.
+* When you remove a member from a workspace, that person will instantly lose access to the workspace, and pages from the `Private` section of their left sidebar will be hidden from view. If you invite that member back to the workspace, their private pages will be unhidden. When you add that member back using the same account, their private pages are unhidden automatically. There is no time limit for this.
 
-* If a user has left and rejoined a workspace within the last 30 days, their private pages, shared pages, group membership, and teamspace membership will be restored upon rejoining the workspace.
+* If the person rejoins within 30 days, a workspace owner can also restore the pages that were shared with them, their group membership, and their teamspace membership. <!-- -->See [Transfer content from a deprovisioned user →](https://www.notion.com/help/transfer-content-deprovisioned-user)
 
 **Learn more**
 

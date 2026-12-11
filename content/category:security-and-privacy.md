@@ -16,9 +16,9 @@ coverImage: "https://images.ctfassets.net/spoqsaf9291f/3YdwMwZLM4TOOtw3zhRapu/92
 8 help:security-incident-involving-a-third-party-ai-vendor
 9 help:how-to-protect-yourself-from-malvertising
 10 help:data-residency
-11 help:how-notion-protects-against-prompt-injection-risks
-12 help:dormant-account-policy
-13 help:shared-responsibilities-model
+11 help:dormant-account-policy
+12 help:shared-responsibilities-model
+13 help:how-notion-protects-against-prompt-injection-risks
 
 ## Guides
 

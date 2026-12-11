@@ -29,23 +29,23 @@ Make sure you're setting up the Slack AI connector in Notion. Setup won't work i
 
 To connect your Slack workspace to Notion AI:
 
-1. Go to `Settings` → `Notion AI`.
+1. Go to `Settings` → `Connections`, then select `Manage workspace AI connectors`.
 
-2. Select `+` next to `Slack`.
+2. Find `Slack` in the list, then select it to start connecting.
 
-   ![hc: notion ai slack connector entry point](https://images.ctfassets.net/spoqsaf9291f/7N2PMC7UueZIl4wU4axGqM/aa74311c69214de6029b13f51155f644/Help_Center_Updates_AI_Connectors_Settings_V2.jpg)
+![hc: notion ai slack connector entry point](https://images.ctfassets.net/spoqsaf9291f/7N2PMC7UueZIl4wU4axGqM/aa74311c69214de6029b13f51155f644/Help_Center_Updates_AI_Connectors_Settings_V2.jpg)
 
-3. You'll be taken to Slack to start the connection. Make sure you're in the right Slack workspace before continuing the setup. **Don't close Notion during the setup process!**
+3\. You'll be taken to Slack to start the connection. Make sure you're in the right Slack workspace before continuing the setup. **Don't close Notion during the setup process!**
 
-   ![hc: notion ai connector set up in slack](https://images.ctfassets.net/spoqsaf9291f/2pxvevkde57cZHRFdnOcbJ/bef67dcdcb3f9c0218127794b25a051c/Help_Existing_AI_Connectors.png)
+![hc: notion ai connector set up in slack](https://images.ctfassets.net/spoqsaf9291f/2pxvevkde57cZHRFdnOcbJ/bef67dcdcb3f9c0218127794b25a051c/Help_Existing_AI_Connectors.png)
 
-4. **If you’re a Slack workspace owner**, you’ll be able to select the Slack workspace and channels you want to connect. You can select `All public channels` or specific public channels. You also have the option to include public channels created in the future. This won’t include public channels containing external users, like Slack Connect channels.
+4\. If you’re a Slack workspace owner, you’ll be able to select the Slack workspace and channels you want to connect. You can select `All public channels` or specific public channels. You also have the option to include public channels created in the future. This won’t include public channels containing external users, like Slack Connect channels.
 
-   * **If you’re not a Slack workspace owner**, you can request this connection. Your Slack workspace owner or approved Slack members will be notified. **Make sure you’re requesting the connection for the right Notion workspace!**
+* **If you’re not a Slack workspace owner**, you can request this connection. Your Slack workspace owner or approved Slack members will be notified. **Make sure you’re requesting the connection for the right Notion workspace!**
 
-5. Once Notion AI has joined those public channels, depending on how your Slack owner has set up your [workspace settings](https://slack.com/help/articles/115002695043-Manage-join-and-leave-messages-), a message will be sent in those public channels to say Notion AI has joined them and will join all future public channels. **This message won’t show up in Slack channels with external users.**
+5\. Once Notion AI has joined those public channels, depending on how your Slack owner has set up your [workspace settings](https://slack.com/help/articles/115002695043-Manage-join-and-leave-messages-), a message will be sent in those public channels to say Notion AI has joined them and will join all future public channels. **This message won’t show up in Slack channels with external users.**
 
-   * Additionally, individual members of a Notion workspace where the Slack AI Connector has been set up can connect private channels and direct messages to Notion. Each user can only see what they have access to in Slack!
+* Additionally, individual members of a Notion workspace where the Slack AI Connector has been set up can connect private channels and direct messages to Notion. Each user can only see what they have access to in Slack!
 
 Once the connection is set up, it will be able to find messages going back a year from when the setup is complete. For example, if you connect Slack with Notion AI on June 1, 2024, Notion AI will be able to find information from messages in Slack sent on June 1, 2023 and later.
 

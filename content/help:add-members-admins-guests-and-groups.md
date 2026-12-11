@@ -243,9 +243,9 @@ To remove a member or guest from a workspace, a workspace owner or a membership 
 
 **Note:**
 
-* When you remove a member from a workspace, that person will instantly lose access to the workspace, and pages from the `Private` section of their left sidebar will be hidden from view. If you invite that member back to the workspace, their private pages will be unhidden.
+* When you remove a member from a workspace, that person will instantly lose access to the workspace, and pages from the `Private` section of their left sidebar will be hidden from view. If you invite that member back to the workspace, their private pages will be unhidden. When you add that member back using the same account, their private pages are unhidden automatically. There is no time limit for this.
 
-* If a user has left and rejoined a workspace within the last 30 days, their private pages, shared pages, group membership, and teamspace membership will be restored upon rejoining the workspace.
+* If the person rejoins within 30 days, a workspace owner can also restore the pages that were shared with them, their group membership, and their teamspace membership. <!-- -->See [Transfer content from a deprovisioned user →](https://www.notion.com/help/transfer-content-deprovisioned-user)
 
 
 ## FAQs
@@ -254,7 +254,7 @@ To remove a member or guest from a workspace, a workspace owner or a membership 
 
 Guest limits vary by plan. See the guest limit for your plan on [our pricing page →](https://www.notion.com/pricing)
 
-People who use one of your organization's email domains are added as paid members, not guests, whether you're above or below your plan's guest limit. These domains include an [allowed email domain](https://www.notion.com/help/workspace-settings#allowed-email-domains), an email domain that matches the workspace owner's domain, or one of your workspace's [verified domains](https://www.notion.com/help/domain-management#domain-verification). To add someone as a guest, use an email address outside these domains, like a contractor's or client's own email.
+People who use one of your organization's email domains are added as paid members, not guests, whether you're above or below your plan's guest limit. These domains include an [allowed email domain](https://www.notion.com/help/workspace-settings#allowed-email-domains), an email domain that matches the workspace owner's domain, or one of your workspace's [verified domains](https://www.notion.com/help/domain-management#domain-verification). To add someone as a guest, use an email address outside these domains.
 
 
 ### I clicked the Join or create workspace button, but it will only let me create a workspace. How do I join a workspace?

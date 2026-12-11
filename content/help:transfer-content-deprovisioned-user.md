@@ -88,8 +88,14 @@ To use this API, Enterprise Plan workspace owners can:
 
 ## Restore a user's content and access
 
-If a user has left and rejoined a workspace within the last 30 days, workspace owners will be able to restore their private pages, shared pages, group membership, and teamspace membership.
+When you add a removed member back to the workspace using the same account, they automatically get access to their own private pages again. There's no time limit for this, and a workspace owner doesn't need to do anything extra.
 
-To do this, simply go to `Settings` → `People` or `Members` (depending on your plan) and add a member back to your workspace. Once they’re readded, select the arrow next to their name in the same settings to restore their access and content.
+The 30-day window applies only to restoring extra access. If the person rejoins within 30 days, a workspace owner can also restore the pages that were shared with them, their group membership, and their teamspace membership.
 
-![hc: restore user's content and access](https://images.ctfassets.net/spoqsaf9291f/6TbvNKuv6fAnhJ2yGOlPMq/edd01cd49e71be1523ab54434b194e74/Reference_Visuals_Group_172.png)
+To restore that extra access:
+
+1. Go to `Settings` → `People` or `Members` (depending on your plan) and add the member back to your workspace.
+
+2. Once they're added back, select the arrow next to their name in the same settings to restore their shared pages, groups, and teamspaces.
+
+**Note**: Only members can be restored this way. If someone was added back as a guest, or isn't back in the workspace yet, you won't see the restore option next to their name.

@@ -257,8 +257,6 @@ Yes. Workers are part of the broader Notion credits system. However, Worker acti
 Each scheduled sync run counts as a Worker run. A sync that runs every minute runs 1,440 times per day, while a sync that runs daily runs once per day. More runs mean more credit usage.
 
 
-### Where can I see Worker credit usage?
+### Where can I see Worker usage?
 
-You can see Worker credit usage in the [CLI](https://www.notion.com/help/www.notion.com/help/use-notion-from-your-terminal-with-notion-cli).
-
-Admins and Worker creators can also view usage directly in the Notion credits dashboard. Go to `Settings` → `Access & billing` → `Notion credits` and select the **Workers** tab.
+For Worker usage, go to `Settings` → `Access & billing` → `Notion credits` → `Workers`.

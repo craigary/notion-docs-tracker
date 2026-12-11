@@ -43,19 +43,19 @@ You can search your connected apps via Notion AI Connectors in the following pla
 
 * Depending on how much content is in your connected app, it can take <!-- -->up to 36 hours <!-- -->for Notion AI connectors to ingest.
 
-Go to `Settings` → `Notion AI` to manage all of your Notion AI Connectors in one place. From here, you can:
+Go to `Settings` → `Connections` <!-- -->to manage your Notion AI Connectors.<!-- --> <!-- -->Select `Browse AI connectors` to see which apps are available. Workspace owners can also select `Manage workspace AI connectors` to manage apps for the whole workspace. From there, you can:
 
-* See what apps you’ve already connected.
+* See which apps you've already connected.
 
-* Select `⚙️` next to an existing connector to make adjustments to the connection or to disconnect.
+* Select a connected app to update its settings or disconnect it.
 
-* Select `+` next to an app you haven’t yet set up to connect it.
+* Select an app you haven't connected to start setup.
 
 AI Connectors are installed for the workspace and is unrelated to the workspace owner that installed it.
 
 If the workspace owner who setup the connection leaves, the AI connector will continue to work as is.
 
-The disconnection only happens if a workspace owner intentionally uninstalls it on the 3rd party app or `Disconnects` the AI connector in the `Notion AI` settings.
+The connection stays active unless a workspace owner uninstalls the app from the third-party service or disconnects the AI connector in `Settings` → `Connections`.
 
 The only exception is Google Drive where Notion will automatically find another workspace owner with the correct permissions to re-establish the connection.
 
