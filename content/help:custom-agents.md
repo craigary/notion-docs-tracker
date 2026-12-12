@@ -1,7 +1,7 @@
 ---
 title: "What are Custom Agents?"
 emoji: null
-description: "With Custom Agents, you build shared workflows that automate recurring work for your team — running exactly how you need them, behind the scenes."
+description: "With Custom Agents, you build shared workflows that automate recurring work for your team. They run exactly how you need them, behind the scenes."
 url: "https://www.notion.com/help/custom-agents"
 key: "help:custom-agents"
 coverImage: "https://img.youtube.com/vi/ojAvnSdsc1I/maxresdefault.jpg"
@@ -37,9 +37,9 @@ Set them up once to handle repetitive tasks like weekly reports or triaging feed
 
 #### Use your existing docs & databases as context
 
-Custom Agents are built directly into Notion. Agents use your existing docs and databases as context and connect across Slack, increasing productivity. With Custom Agents, you can:
+Custom Agents are built directly into Notion. They use your existing docs and databases as context and connect across Slack, increasing productivity. With Custom Agents, you can:
 
-* `@mention` Agents in Notion pages, database properties, and comments.
+* `@mention` agents in Notion pages, database properties, and comments.
 
 * Attach them to database events (for example, when a page is created or updated).
 
@@ -61,9 +61,9 @@ This unlocks automated workflows like regular reports, triage queues, and knowle
 
 Agents act only on the pages, databases, and external apps you explicitly grant access to. They never have full workspace access by default, reducing risk.
 
-* Control who can edit, run, or interact with each Agent.
+* Control who can edit, run, or interact with each agent.
 
-* View activity logs to see what an Agent did and when.
+* View activity logs to see what an agent did and when.
 
 * Use Version history to review or restore past configurations.
 
@@ -91,7 +91,7 @@ You can build a Custom Agent from multiple locations. The primary entry point is
 
 * **Create with AI chat**
 
-  * In the chat, describe what you want the Agent to do using natural language.
+  * In the chat, describe what you want the agent to do using natural language.
 
   * Review the draft instructions, triggers, and access that Notion AI generates and iterate.
 
@@ -111,13 +111,13 @@ You can build a Custom Agent from multiple locations. The primary entry point is
 
   * Start from an empty instructions field or chat with you.
 
-  * Craft your instructions manually, following best practices for clear, concrete instructions. Define what the Agent should do, how it should behave, and what work it should handle.
+  * Craft your instructions manually, following best practices for clear, concrete instructions. Define what the agent should do, how it should behave, and what work it should handle.
 
   * Set triggers, access, your AI model until they match your workflow.
 
   * Save.
 
-To create clear instructions for your Agent, start with the job and outcome you want. Then add concrete steps, inputs, and outputs. Use examples when you have them.
+To create clear instructions for your agent, start with the job and outcome you want. Then add concrete steps, inputs, and outputs. Use examples when you have them.
 
 **Tip**: Use our [Custom Agent templates](https://www.notion.com/custom-agent-templates) as a starting point.
 
@@ -127,7 +127,7 @@ Triggers determine when your agent runs. You can combine multiple trigger types 
 
 #### Automate workflows with recurring, time-based schedules
 
-Use recurring schedules to run Agents on a cadence.
+Use recurring schedules to run agents on a cadence.
 
 1. Open your Custom Agent's `Settings`.
 
@@ -135,7 +135,7 @@ Use recurring schedules to run Agents on a cadence.
 
 3. Add a `Recurring` trigger.
 
-4. Choose when you want the Agent to run:
+4. Choose when you want the agent to run:
 
    * Select a frequency (every day, week, month, or year).
 
@@ -201,7 +201,7 @@ You can reduce noise in high-traffic channels by specifying keywords or phrases 
 
 **To add a Slack trigger:**
 
-1. Connect Slack to your Agent during setup if you have not already.
+1. Connect Slack to your agent during setup if you have not already.
 
 2. In `Triggers`, add a `Slack` trigger.
 
@@ -233,17 +233,17 @@ Note:
 
 ## Connect Notion, web, & external apps
 
-Custom Agents only use content you explicitly grant them access to for their work. You configure this in each Agent's access settings.
+Custom Agents only use content you explicitly grant them access to for their work. You configure this in each agent's access settings.
 
 #### Give a Custom Agent access to content in your workspace
 
-To control what an Agent can see in Notion:
+To control what an agent can see in Notion:
 
 1. Open the Custom Agent's `Settings`.
 
 2. Go to the `Tools and access` section.
 
-3. Add specific pages or databases the Agent should use as context:
+3. Add specific pages or databases the agent should use as context:
 
    * Add focused pages and databases for targeted workflows (for example, "Customer tickets," "Bugs," "Incidents").
 
@@ -257,13 +257,13 @@ Linking to Notion pages in your **Instructions** doesn’t add them to the conne
 
 Agents can optionally browse the web when needed. Use web access when your workflow depends on external information. Keep it off for strictly internal workflows or when you want stricter control over sources. To control web access:
 
-1. Open `Settings` for your Agent.
+1. Open `Settings` for your agent.
 
 2. Find the `Web access `toggle.
 
-3. Turn web access `on `to let the Agent retrieve information from the internet.
+3. Turn web access `on `to let the agent retrieve information from the internet.
 
-4. Turn web access `off` to restrict the Agent to Notion and configured apps only.
+4. Turn web access `off` to restrict the agent to Notion and configured apps only.
 
 ### Give Custom Agents access to Slack
 
@@ -331,7 +331,7 @@ Results depend on how you set things up. The way you split the work, the models 
 
 Custom Agents can run on different large language models. This lets you balance speed, cost, and quality. You can adjust the model over time if your workflow changes or you see different performance needs.
 
-Supported models include Claude Fable 5 (Business and Enterprise plans only), Claude Sonnet 5, the newest GPT models, Gemini, and Grok. Auto is the recommended default. Your admin may also limit which models Custom Agents can use. Models your workspace owner has restricted appear under `Restricted models` in the model menu and can't be selected. These model limits are an Enterprise feature. Paid Business workspaces that already set them up keep access. Models from providers your workspace has turned off don't appear.
+Supported models include Claude Fable 5 (Business and Enterprise plans only), Claude Sonnet 5.5, the newest GPT models, Gemini, and Grok. Auto is the recommended default. Your admin may also limit which models Custom Agents can use. Models your workspace owner has restricted appear under `Restricted models` in the model menu and can't be selected. These model limits are an Enterprise feature. Paid Business workspaces that already set them up keep access. Models from providers your workspace has turned off don't appear.
 
 Claude Fable 5 works best for things like in-depth research, complex writing, and tasks that involve lots of steps. Before anyone in your workspace can use it, an owner needs to turn it on. This is because Anthropic handles data from this model a bit differently from other models (see below). If you'd like access, ask your workspace owner to turn it on for Custom Agents in `Settings` → `Notion AI` → `Controls`.
 
@@ -387,7 +387,7 @@ Custom Agents behave like Notion pages when it comes to sharing with others in y
 
 ### Share agents with your team
 
-When shared, Agents can appear in the sidebar under an Agents section, in search results, and in any workspace area that lists or references agents.
+When shared, agents can appear in the sidebar under an Agents section, in search results, and in any workspace area that lists or references agents.
 
 **To share an agent:**
 
@@ -401,11 +401,11 @@ When shared, Agents can appear in the sidebar under an Agents section, in search
 
 Agents use a simplified set of permission levels:
 
-* `Full Access`**&#x20;**&#x55;sers with `Full Access` permissions to an Agent can configure instructions, triggers, access, and models, view and manage activity logs, and run or interact with the Agent.
+* `Full Access`**&#x20;**&#x55;sers with `Full Access` permissions to an agent can configure instructions, triggers, access, and models, view and manage activity logs, and run or interact with the agent.
 
-* `Can Edit`**&#x20;**&#x55;sers with `Can Edit` permissions to an Agent can modify instructions and configuration and review activity.
+* `Can Edit`**&#x20;**&#x55;sers with `Can Edit` permissions to an agent can modify instructions and configuration and review activity.
 
-* `Can View and Interact`**&#x20;**&#x55;sers with `Can View and Interact `permissions to an Agent ca&#x6E;**&#x20;**&#x72;un the agent and chat with it and view the Settings page (Triggers, Instructions, Tools & Access) in read-only mode. They cannot edit or share the Agent.
+* `Can View and Interact`**&#x20;**&#x55;sers with `Can View and Interact `permissions to an agent ca&#x6E;**&#x20;**&#x72;un the agent and chat with it and view the Settings page (Triggers, Instructions, Tools & Access) in read-only mode. They cannot edit or share the agent.
 
 Users without access may still trigger or interact with agents configured to respond to events like Slack messages in accessible channels.
 

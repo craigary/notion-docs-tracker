@@ -15,11 +15,11 @@ coverImage: "https://images.ctfassets.net/spoqsaf9291f/4ChxFzgUCcD4paR3D7rLSO/fe
 7 help:suggested-edits
 8 help:page-analytics
 9 help:intro-to-teamspaces
-10 help:people-profiles
-11 help:create-and-manage-groups
-12 help:whos-who-in-a-workspace
-13 help:people-directory
-14 help:database-property-access
+10 help:create-and-manage-groups
+11 help:database-property-access
+12 help:people-directory
+13 help:whos-who-in-a-workspace
+14 help:people-profiles
 
 ## Video
 

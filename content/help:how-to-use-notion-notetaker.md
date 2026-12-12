@@ -79,6 +79,8 @@ To take meeting notes inside a page you're already in, type `/meet` anywhere on 
 
 * Once the meeting is over and you want to stop transcribing, select `Stop`. The AI summary will automatically start generating. Note that at least one minute of recorded audio is required to generate a summary.
 
+* Anyone with edit access to a meeting note can stop or pause its transcription, even if someone else started it. If you try to stop or pause someone else’s transcription, Notion asks you to confirm. Select `Stop transcription` or `Pause transcription` to continue, or select `Cancel` to keep the transcription running. You won’t be asked to confirm when you stop your own transcription, when the transcription is already paused, or when it’s being recorded on a phone.
+
 * If you’d like to resume your recording, click the slider icon at the top of the meeting notes block → `Resume transcription`.
 
 If you’re using a meeting platform, Notion can detect when you’ve left the call and automatically stop transcription. You can also select `Stop` when you’re done. The AI summary will automatically start generating. At least one minute of recorded audio is required to generate a summary. To detect when a call ends, Notion uses meeting-app presence and various audio signals, such as whether audio is active (note: we don't use the audio or video content itself).
@@ -153,13 +155,13 @@ In addition to built-in instructions, you can create custom instructions to defi
 
 **Sharing and privacy for custom summaries**
 
-Custom summary instructions are **private by default** — only you can see and use them.
+Custom summary instructions are **private by default**. Only you can see and use them.
 
 If a meeting note uses private custom instructions, users who have access to the meeting block will still see the same summary. However, the Instructions setting will show their own default instructions instead.
 
 **Shared custom instructions**
 
-Custom summary instructions are private by default. If someone shares an instructions page with you and you have access to view it, you can open the page — but it **won’t automatically appear** as an option in your meeting notes Instructions dropdown until you add it.
+Custom summary instructions are private by default. If someone shares an instructions page with you and you have access to view it, you can open the page, but it **won’t automatically appear** as an option in your meeting notes Instructions dropdown until you add it.
 
 To add a shared instructions page in your own meetings:
 
@@ -173,7 +175,7 @@ If you don’t have access to the selected instructions page, your Instructions 
 
 ### Set default summary instructions
 
-You can set any summary instructions — including custom ones — as your default so it's applied automatically to all new meetings.
+You can set any summary instructions, including custom ones, as your default so it's applied automatically to all new meetings.
 
 1. Go to `Instructions` at the bottom of the meeting notes block.
 
@@ -284,6 +286,8 @@ To do so, go to `Settings` → `Meeting notes` and toggle on `Auto-share with in
 * Meeting notes created from Notion calendar entry points (Meetings tab, desktop notifications, calendar header) will be automatically shared with meeting participants who are members of your workspace.
 
 * Participants will receive access to view and edit the meeting notes.
+
+* Because participants can edit the note, they can also stop or pause its transcription. If someone else started the transcription, Notion asks them to confirm first.
 
 * You can still manually adjust sharing settings after creation.
 
@@ -544,7 +548,7 @@ Yes. Both the transcript and notes are taken into account when creating the summ
 
 ### What is the minimum meeting time required in order for Notion Notetaker to work?
 
-Notion Notetaker requires at least 300 transcribed characters—roughly one minute of spoken content—to generate a summary.
+Notion Notetaker requires at least 300 transcribed characters <!-- -->(roughly one minute of spoken content) <!-- -->to generate a summary.
 
 
 ### How do I ensure all parties have provided consent?

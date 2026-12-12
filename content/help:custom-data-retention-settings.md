@@ -93,6 +93,8 @@ To set the timeline for deletion:
 
 5. Once you’re done, select `Save`. After you save, chats with no activity in the chosen period start being deleted the next day.
 
+**Note:&#x20;**&#x49;n limited cases, a cached copy of a deleted inactive AI chat may remain on a mobile device if the device’s cleanup process does not run. The chat isn’t available in Notion, but could be retrieved from the device. To remove the cached copy, delete the app or clear its storage in your device settings.
+
 ## Use content search
 
 Enterprise workspace owners can use [Content search](https://www.notion.com/help/admin-content-search) to find pages and databases in Trash or Deleted (which have left Trash but are still within your retention period).

@@ -9,127 +9,95 @@ category: "Notion AI"
 categoryKey: "category:notion-ai"
 ---
 
+You can Notion AI to create a database, update an existing one, or fill database properties with info from your pages.
+
 ## Create a database with Notion AI
 
-You can create a database in just seconds using [Notion AI](https://www.notion.com/help/notion-ai-faqs).
+Describe the database you want and ask [Notion AI](https://www.notion.com/help/notion-ai-faqs) to build it.
 
-* Creating a database with Notion AI is free on the Business or Enterprise plans.
+* Notion AI is included on the Business and Enterprise plans, subject to usage allowances for certain features.
 
-* To keep Notion AI fast and reliable, Business and Enterprise plans include a usage allowance for certain Notion AI features.
+* On Free and Plus plans without the AI add-on, you can try Notion AI with a limited number of complimentary responses. To continue after you’ve used them, upgrade to Business or Enterprise.
 
-* If you are not on those plans, Notion AI will use credits from your workspace, including [any complimentary credits](https://www.notion.com/help/complimentary-ai-responses) you may have available.
+### Create a database from a page
 
-### From a page
+1. Create a page and select `Database` under **Get started with**. You can also open an existing page and enter `/database`.
 
-To create a database with Notion AI in an existing page:
+2. In the **Describe what you want to build** box, describe your database. For example, ask for a customer feedback tracker with priority levels, a status, and an assignee.
 
-1. Create a new page and under `Get started with`, select `Table`. You can also open an existing page and use the slash command `/database`.
+3. Notion AI will open in a chat panel and build your database.
 
-2. Select `Build with AI` in the menu that appears.
+4. To make changes, continue chatting with Notion AI. For example, ask it to add a property or a view.
 
-3. Give Notion AI details about the database you want. For example, you could ask it to make you a customer feedback tracker with priority levels, a status, and an assignee.
+If you don’t see **Describe what you want to build**, check that Notion AI is turned on for your workspace. The AI prompt in the `/database` menu isn’t available on phones.
 
-4. You’ll get a preview of your database as well as some options for features to add or remove. You can also prompt Notion AI to make specific changes.
+### Create a database from Notion AI chat
 
-5. Once your database looks good, select `Continue`.
+Open Notion AI and describe the database you want. For example, ask: “Create a customer feedback tracker with priority levels, a status, and an assignee.”
 
-6. Choose how you prefer to visualize your database items and select `Done`.
+Notion AI can create databases, edit existing databases, and add pages to them. It can also create forms, charts, and database page templates, but it can’t create database automations. You can move an AI-created database to another page in your workspace.
 
-### From Home
+## Fill database properties with AI
 
-To create a database with Notion AI from `Home`:
-
-1. In `Home`, toggle to `Build` mode in the Notion AI widget.
-
-2. Give Notion AI details about the database you want. For example, you could ask it to make you a customer feedback tracker with priority levels, a status, and an assignee.
-
-3. You’ll get a preview of your database as well as some options for features to add or remove. You can also prompt Notion AI to make specific changes.
-
-4. Once your database looks good, select `Continue`.
-
-5. Choose how you prefer to visualize your database items and select `Done`.
-
-**Note:**
-
-* Notion AI can create new databases but can’t edit existing databases.
-
-* Notion AI can’t create pages in your database, [database automations](https://www.notion.com/help/database-automations), [forms](https://www.notion.com/help/forms), [charts](https://www.notion.com/help/charts), or [database page templates](https://www.notion.com/help/database-templates).
-
-* Databases created with `Build` mode in `Home` will be added to your workspace as a new page. If you want to use Notion AI to build a database in a specific page, navigate to that page and create a new database with Notion AI in that page. You can also move your database created by AI to another page in your workspace.
-
-## Autofill
-
-Using a database to store a large collection of meeting notes, tasks, or projects? Try using [Notion AI](https://www.notion.com/help/notion-ai-faqs) on a database property to generate summaries, extract action items, and more.
+Use AI Autofill to generate information for database properties. For example, you can summarize page content, extract action items, or categorize entries.
 
 [](//videos.ctfassets.net/spoqsaf9291f/1tYJhmTsxFkIFx4JxBjaUU/025d04e69e69f1af54e46d5a905b3282/ai_autofill_marketing-75.mp4)
 
-Autofill has two options:
+There are two options:
 
-* **Basic Autofill&#x20;**&#x69;s best for simple fills, like summaries, tagging, and translation. Basic Autofill is included in Business and Enterprise plans.
+* **Basic Autofill** works best for straightforward tasks based on a page’s content, such as summaries, tagging, and translation. It’s included in Business and Enterprise plans, with limited availability on Free and Plus plans.
 
-* **Custom Agent Autofill** is best for more complex work like using web or workspace search and handling multi-step instructions. Custom Agent Autofill uses [Notion credits](https://www.notion.com/help/custom-agent-pricing) based on the work needed to complete each task.
+* **Custom Agent Autofill** handles more complex instructions and can search the web or your workspace. It uses Notion credits based on the work needed for each task.
 
-## Basic Autofill
+## Set up Basic Autofill
 
-Basic Autofill is designed for quick, straightforward fills. It works best when the answer can be generated from the content of the page.
+Basic Autofill uses the content of the specific database page. It doesn’t search the web or other pages in your workspace. It works with text, select, and multi-select properties.
 
-Common examples:
+For example, you can use it to:
 
-* Create summaries of page content
+* Summarize page content.
 
-* Extract key info from a page (like names, dates, or action items)
+* Extract names, dates, or action items.
 
-* Translate content into another language
+* Translate content.
 
-* Tag or categorize entries using select or multi-select options
+* Tag or categorize entries using select or multi-select options.
 
-**How to set up Basic Autofill**
+To set up Basic Autofill:
 
-1. In your database, hover over the property you want to fill and click the property name.
+1. In your database, hover over the property you want to fill and select its name.
 
-2. Select **`AI Autofill`****&#x20;**(or **`Set up AI Autofill`**).
+2. Select `AI Autofill` → `Basic`.
 
-3. Select **`Basic`**.
+3. Write instructions, such as “Summarize this page in one sentence.”
 
-4. Choose what you want Autofill to do (for example:
+4. Choose when Autofill runs: `On page creation`, `On page update`, or both.
 
-   **Summary**, **Translate**, **Key info**, or **Custom autofill**).
+5. Select `Publish changes`.
 
-5. Choose when it should run (for example, manually, on page create, or on page edits) and save.
+6. To fill existing pages immediately, select `Run AI Autofill now`.
 
-Basic Autofill does not browse the web. It uses the content in the specific row or page (not across all your Notion pages).
+## Set up Custom Agent Autofill
 
-## Custom Agent Autofill
+Custom Agent Autofill can follow multi-step instructions and use additional sources. For example, it can search your workspace for related context, search the web, or update multiple properties in one run.
 
-Custom Agent Autofill is for more advanced workflows. It can handle richer instructions and multi-step tasks.
+To use Custom Agent Autofill, your workspace needs Notion credits, and you need permission to create Custom Agents. Custom Agent Autofill isn’t available in wikis and can’t fill formula, rollup, file, button, or ID properties.
 
-Common examples:
+1. In your database, hover over the property you want to fill and select its name.
 
-* Fill properties using workspace search to find related context.
+2. Select `AI Autofill` → `Custom Agent`.
 
-* Fill properties using web searc&#x68;**&#x20;**(when enabled) and provide sources.
+3. Write instructions that describe what to fill and how. For example: “Summarize the page in two sentences. If it mentions a deadline, add it to the Due Date property. If it doesn’t, leave Due Date empty.”
 
-* Apply more complex logic like “Only fill this property if Status is In Progress.”
+4. If needed, choose sources under `Sources`, such as `Anything on the web` or `Other workspace pages`.
 
-* Update multiple properties in one run based on the same set of instructions.
+5. Choose when the agent runs: `On page creation`, `On page update`, or `Recurring`.
 
-**How to set up Custom Agent Autofill**
+6. Select `Publish changes`.
 
-1. In your database, hover over the property you want to fill and click the property name.
+7. To run the agent immediately, select `Run agent`.
 
-2. Select **`AI Autofill`****&#x20;**(or **`Set up AI Autofill`**).
-
-3. Select **Custom Agent**.
-
-4. Write clear instructions for what you want filled and how.
-
-   * Example: “Summarize the page in 2 sentences. If the page mentions a deadline, extract it into the Due Date property. If no deadline is mentioned, leave Due Date empty.”
-
-5. If your workflow needs it, enable workspace search or web search in the agent settings.
-
-6. Choose when it should run (manual, on page create, on page edits, or schedule) and save.
-
-If you only want to fill blank cells, add: “Only fill this property if it is empty.”
+To fill only blank cells, include “Only fill this property if it is empty” in your instructions.
 
 **Learn more**
 
@@ -142,18 +110,14 @@ If you only want to fill blank cells, add: “Only fill this property if it is e
 
 ## FAQs
 
-### Can Autofill read information on the internet?
+### Can Autofill read info on the internet?
 
-Basic Autofill does not read information on the web. Custom Agent Autofill can use web search (when enabled), or workspace search.
+Basic Autofill doesn’t search the web. Custom Agent Autofill can search the web or your workspace when you select those sources.
 
 
 ### Does Autofill use Notion credits?
 
-Autofill has two options: Basic and Custom Agent.
-
-* **Basic Autofill&#x20;**&#x69;s included on Business and Enterprise plans, and does not use Notion credits.
-
-* **Custom Agent Autofill&#x20;**&#x75;ses Notion credits because it runs with Custom Agent capabilities (like using richer context and more advanced reasoning).
+Basic Autofill is included in Business and Enterprise plans and doesn’t use Notion credits. Custom Agent Autofill uses Notion credits based on the work it performs.
 
 
 ### How do I know if Notion AI’s responses are accurate?
@@ -173,4 +137,4 @@ First, make sure AI Autofill is turned on for the property. If it still doesn’
 
 ### Why isn’t Autofill pulling info from the web (or other pages)?
 
-Basic Autofill only uses content in the specific row or page (not across all your Notion pages). If you need web search or workspace search, switch to Custom Agent Autofill (and enable search in the agent settings).
+Basic Autofill only uses content from the specific database page. To search the web or other workspace pages, switch to Custom Agent Autofill and choose the sources under `Sources`.
