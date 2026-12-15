@@ -59,11 +59,24 @@ To use SCIM with Notion:
 
 ### Generate your SCIM API token
 
-Only Enterprise Plan [organization owners](https://www.notion.com/help/organization-level-controls#who-can-apply-organization-level-controls) can generate and view SCIM API tokens. To create a SCIM API token:
+There are two places to create a SCIM API token. The one you use depends on how your workspace is set up.
+
+**Create a token in organization settings**
+
+Only Enterprise Plan [organization owners](https://www.notion.com/help/organization-level-controls#who-can-apply-organization-level-controls) can generate and view SCIM API tokens in organization settings. To create a SCIM API token:
 
 1. Open the workspace switcher and select `Manage organization`. You may need to `Set up organization` first if you haven’t already. Learn more [here →](https://www.notion.com/help/organization-level-controls)
 
 2. In the `General` tab of your organization level controls, select `>` next to `SCIM provisioning`.
+
+3. Copy an existing token, or select `Add token` to create a new one.
+
+**Create a token in workspace settings**
+
+Some workspaces manage SCIM in workspace settings. If you see a SCIM section in `Settings` → `Identity`, create your token there:
+
+1\. Go to `Settings` → `Identity`.\
+2\. In the SCIM section, select `Add token` to create a token.
 
 **Note:&#x20;**&#x46;or each workspace you want to manage via SCIM, you must generate a separate SCIM API token.
 
@@ -142,7 +155,7 @@ The table below outlines the mapping between SCIM user attributes and Notion use
 | costCenter          | Cost Center                                                                                                                               | `urn:ietf:params:scim:schemas:extension:``enterprise``:2.0:User` |
 | organization        | Organization                                                                                                                              | `urn:ietf:params:scim:schemas:extension:``enterprise``:2.0:User` |
 | employeeNumber      | Employee Number                                                                                                                           | `urn:ietf:params:scim:schemas:extension:``enterprise``:2.0:User` |
-| role                | Notion workspace role ("owner" \| "membership\_admin" \| "member")                                                                        | `urn:ietf:params:scim:schemas:extension:``notion``:2.0:Use`      |
+| role                | Notion workspace role ("owner" \| "membership\_admin" \| "member" <!-- -->\| "restricted\_member"<!-- -->)                                | `urn:ietf:params:scim:schemas:extension:``notion``:2.0:Use`      |
 
 **Note:** Notion stores one phone number per user. If multiple `phoneNumbers` entries are provided, Notion stores the entry marked `primary: true;` if no entry is marked `primary`, Notion stores the first entry that has a value. The entry's type (for example mobile or work) is stored and returned in GET responses. Additional entries are not stored.
 
@@ -204,7 +217,7 @@ The table below outlines the mapping between SCIM user attributes and Notion use
 
 **Note:** You can assign workspace levels to `Users` using the `role` attribute, which is an extension of the existing User schema. The format is:
 
-`"urn:ietf:params:scim:schemas:extension:notion:2.0:User": { role: string // "owner" | "membership_admin" | "member" }`
+`"urn:ietf:params:scim:schemas:extension:notion:2.0:User": { role: string // "owner" | "membership_admin" | "member" `| "restricted\_member"`}`
 
 ## Groups
 

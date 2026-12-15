@@ -7,7 +7,7 @@ coverImage: "https://images.ctfassets.net/spoqsaf9291f/1wsKnG5rc0BX935bQDIrbv/b0
 ---
 
 1 help:use-claude-agents-in-notion
-2 help:connect-cursor-to-notion
+2 help:connect-grok-build-to-notion
 
 ## Guides
 

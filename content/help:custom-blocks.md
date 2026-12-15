@@ -143,6 +143,6 @@ Viewing or using a custom block doesn’t use credits. A [Worker](https://www.no
 
 ### Where can I see usage?
 
-For Worker usage, go to `Settings` → `Access & billing` → `Notion credits` → `Workers`.
+For Worker usage, go to `Settings` → `Notion AI` → `Me` → `My Workers`.
 
-For Notion AI usage, workspace owners can go to `Settings` → `Notion AI` → `Usage`.
+For Notion AI usage, workspace owners can go to `Settings` → `Notion AI` → `Usage` → `Workers`.

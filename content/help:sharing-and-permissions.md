@@ -21,8 +21,6 @@ Select `Share` at the top of any page to:
 
 * Open the `Publish` tab to share a page to the web. Learn more about [publishing a Notion site →](https://www.notion.com/help/public-pages-and-web-publishing)
 
-![Sharing & permissions - share menu](https://images.ctfassets.net/spoqsaf9291f/23AarIKXH9Leog04ZjSPie/402c55b221810b5f4e393a9cc33bbc59/share_menu__1_.png)
-
 ## Share a page with others
 
 Sometimes you'll want to share a page with only select members of your workspace — like a meeting doc for 1:1s with your manager, or notes for a small project team. To share a page with specific people:
@@ -223,6 +221,30 @@ When you create a subpage inside of a page, that subpage will take on the permis
 
 Teamspace owners can set default permissions for content in their teamspace. This will apply to every new page created in the teamspace, and if you want to change them, you’ll have to make changes at the page level.
 
+## Unlink a page's share settings from its parent
+
+By default, a page stays linked to the page or teamspace it lives in. Sharing changes you make to the parent page also apply to the pages inside it.
+
+If you change the access a page gets from its parent page or teamspace, Notion unlinks that page. An unlinked page keeps its own share settings. It stops picking up sharing changes from its parent.
+
+To give a page its own share settings:
+
+1. Open the page and select `Share` at the top.
+
+2. Open the dropdown next to a person, group, or teamspace that gets access from the parent page or teamspace. Hover over their permission level to see where their access comes from.
+
+3. Select a different permission level.
+
+4. In the window that appears, select `Change and unlink`. To keep the page linked to its parent, select `Cancel`.
+
+Once a page is unlinked:
+
+* You'll see a message at the top of the `Share` menu. It says the page's share settings are unlinked from its parent page or from the teamspace default.
+
+* Sharing changes on the parent page or teamspace no longer apply to this page. For example, if you invite a teammate to the parent page later, they won't get access to the unlinked page. To give them access, share the unlinked page with them directly.
+
+* Admins can still restore share settings on an unlinked page.
+
 ## Permission overrides
 
 Notion respects the **broadest level of access** given to a user. For example, let's say you give Member A `Can view` permissions to a page. Then you give everyone in your workspace `Full access`, Member A will also get full access because they are a member of your workspace.
@@ -269,7 +291,7 @@ If you have view or comment access to a page and want edit access:
 
 3. Select `Request edit access`.
 
-This request will go to the page creator, who can accept or ignore it. You’ll be notified once your request has been accepted — try refreshing the page if you’re not able to edit it.
+This request will go to the page creator, who can accept or ignore it. You’ll be notified once your request has been accepted. Try refreshing the page if you’re not able to edit it.
 
 ## Enterprise security settings
 
@@ -304,3 +326,8 @@ You may have the `Disable Export` setting enabled in the `Security` tab of `Sett
 ### Can I limit access to different parts of a database? Can I make it so that some people can see certain database pages, but not others?
 
 You can assign specific permissions to people who are tagged in a person property or created by property in your database. Learn about database page-level access [here →](https://www.notion.com/help/sharing-and-permissions#database-page-level-access)
+
+
+### Why does my page say its share settings are unlinked?
+
+Someone changed the access this page was getting from its parent page or teamspace. The page now has its own share settings, and sharing changes on the parent no longer apply to it. [Learn more about inherited permissions →](https://www.notion.com/help/sharing-and-permissions#inherited-permissions)

@@ -31,7 +31,7 @@ Start by configuring Notion to support provisioning with Azure AD. To do this:
 
 1. Go to notion.com/settings/organization.
 
-2. Go to the `General` tab and select `SCIM provisioning`.
+2. Go to the `General` tab and select `SCIM provisioning`. If you don't see SCIM provisioning, go to `Settings` → `Identity` in your workspace instead. Learn where to [create a SCIM API token →](https://www.notion.com/help/provision-users-and-groups-with-scim)
 
 3. Copy an existing token or select `Add token` to create a new token.
 
@@ -107,7 +107,7 @@ To configure user provisioning in Notion:
 
 1. Go to notion.com/settings/organization.
 
-2. Go to the `General` tab and select `SCIM provisioning`.
+2. Go to the `General` tab and select `SCIM provisioning`. If you don't see `SCIM provisioning`, go to `Settings` → `Identity` in your workspace instead. Learn where to [create a SCIM API token →](https://www.notion.com/help/provision-users-and-groups-with-scim)
 
 3. Copy an existing token or select `Add token` to create a new token.
 
@@ -153,7 +153,7 @@ To configure user provisioning in Notion:
 
    * The `Identity Provider Details` is a field in which you need to provide either an IdP URL or IdP metadata XML.
 
-5. Go to the `General` tab and select `SCIM provisioning`.
+5. Go to the `General` tab and select `SCIM provisioning`. If you don't see `SCIM provisioning`, go to `Settings` → `Identity` in your workspace instead. Learn where to [create a SCIM API token →](https://www.notion.com/help/provision-users-and-groups-with-scim)
 
 6. Copy an existing token or select `Add token` to create a new token.
 
@@ -201,7 +201,7 @@ To configure user provisioning in Notion:
 
 1. Go to notion.com/settings/organization.
 
-2. Go to the `General` tab.
+2. Go to the `General` tab. If you don't see `SCIM provisioning`, go to `Settings` → `Identity` in your workspace instead. Learn where to [create a SCIM API token →](https://www.notion.com/help/provision-users-and-groups-with-scim)
 
 3. Toggle on `Enable SAML SSO`. The SAML SSO configuration modal will automatically appear and prompt you to complete the setup.
 

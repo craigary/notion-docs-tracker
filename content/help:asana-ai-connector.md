@@ -1,7 +1,7 @@
 ---
 title: "Asana AI Connector"
 emoji: null
-description: "Connect Notion AI with your Asana workspace to seamlessly bring in information from your teams, projects, and tasks."
+description: "Connect Notion AI with your Asana workspace to seamlessly bring in info from your teams, projects, and tasks."
 url: "https://www.notion.com/help/asana-ai-connector"
 key: "help:asana-ai-connector"
 coverImage: null
@@ -23,13 +23,13 @@ categoryKey: "category:notion-ai-connectors"
 
 To connect Asana to your Notion workspace:
 
-In Notion, open [Notion AI](https://www.notion.com/help/notion-ai-faqs) at the bottom of your screen and click on `All sources` → `Connect apps`. This will direct you to `Settings` → `Notion AI.` Click `+` under `Asana `and follow the onboarding steps. **Don't close Notion during the setup process!**
+In Notion, open [Notion AI](https://www.notion.com/help/notion-ai-faqs) and select My sources → Connect apps. This opens Settings → Notion AI → AI connectors. Under Asana, click + and follow the setup steps. Keep Notion open during setup.
 
 You can select from two modes to connect Asana:
 
-1. **Enterprise Account&#x20;**&#x65;nables access for all `Asana Enterprise users`
+1. **Enterprise Account&#x20;**&#x67;ives access to<!-- --> all `Asana Enterprise users`
 
-   * For Enterprise account types, admins must provide an API token to establish their connection. To generate the token, login into your [Asana admin portal](https://app.asana.com/admin/), Navigate to `Apps` → `Service accounts` and add a new service token. Name the new token to “Notion AI” and set permissions to **Full permissions.**
+   * For Enterprise account types, admins must provide an API token to establish their connection. To generate the token, <!-- -->log in to<!-- --> your [Asana admin portal](https://app.asana.com/admin/), <!-- -->navigate<!-- --> to `Apps` → `Service accounts` and add a new service token. Name the new token to “Notion AI” and set permissions to **Full permissions.**
 
    * Once the token is generated, copy the token and paste it into the input box in Notion and continue.
 
@@ -39,7 +39,7 @@ You can select from two modes to connect Asana:
 
 2. **All other account** which includes Personal, Starter and Advanced accounts
 
-   * For other accounts, you'll be redirected to a page in Asana, which will ask you to grant access to to the connection. Click “Allow”.
+   * For other accounts, you'll be redirected to a page in Asana, which will ask you to grant access <!-- -->to the connection<!-- -->. Click “Allow”.
 
    * Once the installation is complete, return to Notion.
 
@@ -64,7 +64,7 @@ Yes. Notion AI strictly follows existing permissions as outlined in our [Notion 
 
 ### Is a Service account mandatory for Enterprise customers?
 
-No, but recommended. This allows Notion AI to access to read private tasks that a user creates that are not linked to any project.
+No, but recommended. This allows Notion AI to read private tasks that a user creates that are not linked to any project.
 
 
 ### I don’t have an Asana Enterprise account, can I still connect?
@@ -107,24 +107,24 @@ New projects and tasks created in Asana will be available in Notion AI searches 
 
 ### Can I limit the scope of my search to only Notion?
 
-Yes! In Notion AI, click `Find in` to toggle between `Everything you can access`, `Notion`, and `Asana`.
+Yes. In Notion AI chat, open `My sources` and select `Notion` to search only your Notion content.
 
 
 ### Who can access Notion content using Notion AI?
 
-You must be both an Asan user and a Notion workspace member to use this integration. Notion AI automatically maps Asana members to their corresponding Notion accounts by email address. The system syncs permission changes every hour
+You must be both an Asana user and a Notion workspace member to use this integration. Notion AI automatically maps Asana members to their corresponding Notion accounts by email address. The system syncs permission changes every hour
 
 
-### How does Notion store or reference my asana data in its systems?
+### How does Notion store or reference my Asana data in its systems?
 
 Projects and tasks are stored as embeddings using vector databases like Turbopuffer. These embeddings allow for efficient searches and comparisons across different pieces of text to provide accurate and relevant responses to your questions.
 
 These have been thoroughly vetted by our Security team as well as by an external auditor to obtain their SOC2 Type II certification. See [this article](https://www.notion.com/help/notion-ai-security-practices) for more information.
 
 
-### Can I add connect multiple Asana workspaces to my Notion?
+### Can I connect multiple Asana workspaces to my Notion?
 
-Not at this time. The workspace admin will only be able to connect one Asana workspace to one Notion workspace.
+No. The workspace admin will only be able to connect one Asana workspace to one Notion workspace.
 
 
 ### How can I disconnect my Asana from Notion?

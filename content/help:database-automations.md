@@ -9,276 +9,256 @@ category: "Automations"
 categoryKey: "category:automations"
 ---
 
-Database automations are sequences of actions that happen any time a specific change to a database occurs. Automations consist of both triggers (the events that initiate the automation) and actions (the effect of the automation). Database automations are meant to help save you time and simplify your work, and can be very basic or more complex depending on your needs.
+Database automations take actions when something changes in a database. For example, an automation can assign a task when its status changes or send a Slack notification when someone adds a page.
 
-Database automations can be used for many things, including:
+Each automation has a trigger, which starts the automation, and one or more actions, which determine what happens next.
 
-* Assigning a task to a specific person when its status changes.
+Keep in mind:
 
-* Sending a Slack notification to a channel when a page is added to a database.
+* Automations can’t act on pages with restricted access. You can check and change page access in the share menu.
 
-**Note:**
+* Database automations can’t be triggered by other automations. For example, a recurring template or an automation that creates a page won’t trigger another database automation.
 
-* **Automations won’t take action on any pages whose access is restricted.** You can check and change page access in the [share menu](https://www.notion.com/help/sharing-and-permissions#share-menu).
-
-* **Database automations can't be triggered by other automations.&#x20;**[Button actions](https://www.notion.com/help/buttons), however, can trigger database automations. For example:
-
-  * A recurring template automation will not trigger a database automation.
-
-  * A database automation creating a page in another database will not trigger a database automation.
-
-  * A user clicking a button that creates a page will trigger a database automation.
+* Button actions can trigger database automations. For example, a button that creates a page can trigger an automation.
 
 ## Who can use database automations?
 
-* Database automations are available on **paid plans** on **all platforms**.
+* Database automations are available on paid plans across all platforms.
 
-* Database automations can be created, edited, or deleted by **paid plan users who have full access to the database**.
+* Workspace members with full access to a database can create, edit, and delete its automations.
 
-* However, [Slack automations](https://www.notion.com/help/slack#get-notifications-in-slack) can only be edited by the automation **creator**.
+* Guests can’t create database automations.
 
-* Free Plan users can create **Slack notification** automations, but no other kinds of automations.
+* Free Plan users can’t create database automations, including Slack notification automations.
 
-* Free Plan users can use existing automations in **templates**, but they won't be able to edit them.
+* Free Plan users can turn existing template automations on or off, but can’t add or change their actions. Slack notification, Send mail, and Send webhook actions won’t run on the Free Plan.
 
 ## Create a database automation
 
-To create a database automation:
+1. At the top of your database, select<!-- --> `⚡` → `New automation`.
 
-1. Click `⚡` at the top of a database → `New automation`.
+2\. Give your automation a name, if you’d like.
 
-2. Give your database automation a name if you’d like.
+3\. Select `New trigger` and choose a trigger. To add more triggers, select `Add trigger`.
 
-3. Select `New trigger` to create a trigger. Then select `Add trigger` to create more triggers. Learn more about the types of triggers [below →](https://www.notion.com/help/database-automations#database-automation-triggers)
+4\. Select `New action` and choose an action. To add more actions, select `Add action`.
 
-4. Select `New action` to create an action. Then select `Add action` to create more actions. Learn more about the types of actions [below →](https://www.notion.com/help/database-automations#database-automation-actions)
+5\. Select `Create`.
 
-5. Select `Create`.
+You can also add a button property to your database to take actions when you select the button.
 
 Did you know you can also add a button property to your database? With the click of a button, actions can be taken on your database on your behalf. [Learn more here →](https://www.notion.com/help/database-buttons)
 
 ## Database automation triggers
 
-Automations can have one trigger or multiple triggers. When you set up an automation, you can decide whether the automation will take place `When any of these occur` or `When all of these occur`.
+A trigger is the event that starts an automation. An automation can have one or more triggers.
 
-**Note:** If you have multiple `is edited` triggers that must **all** occur for your automation to take place, those triggers need to happen within a small window of about three seconds. If they don’t, your automation may not be triggered properly. To avoid this, you can:
+For multiple triggers, choose whether the automation runs `When any triggers occur` or `When all triggers occur`. Select `any` or `all` in the trigger header to switch between these options.
 
-* Create separate automations for each trigger.
+If you choose `all` and use multiple `is edited` triggers, the edits must happen within about three seconds of each other. Otherwise, the automation might not run. To avoid this, you can:
 
-* Use a more specific trigger than `is edited`, like `is set to` or `contains`.
+* Create a separate automation for each trigger.
+
+* Choose a more specific trigger, such as `is set to` or `contains`.
 
 You can choose from three types of triggers:
 
-* `Page added` means your automation will be triggered when a new page is added to your database.
+* **`Page added`****:** Runs when a new page is added to the database.
 
-* `Property edited` means your automation will be triggered when a specific property from your database is edited. For name, person, number, text, select, and relation properties, you can choose what kinds of edits made to that property will trigger an automation. For example, you might have a list of contacts in a Notion database and set up an automation where the trigger is a phone number starting with the numbers 732, and the action is that person’s state being set to New Jersey.
+* **`A property`** or **`Any property edited`**: Runs when a specific property or any property in the database is edited. Choose a property from the `Property` section of the trigger menu. For name, person, number, text, select, and relation properties, you can choose which kinds of edits trigger the automation. For example, you could set a contact’s state to New Jersey when their phone number starts with 732.
 
-* `Every {frequency}` means your automation will be recurring. The trigger will happen repeatedly based on the frequency you set. You can set your automation to repeat every day, week, month, and so on. You can also set a time that the automation will be triggered, the date that the automation trigger will begin and end, and the timezone.
+* **`Every…`****:** Runs on a schedule you set, such as daily, weekly, or monthly. You can also choose a time, start and end dates, and time zone.
 
-  **Note:** The `Every {frequency}` trigger works with all automation actions except for `Edit property`.
+The `Every…` trigger works with all actions except `Edit property`. You can’t combine a recurring trigger with another type of trigger.
 
-You can have more than one condition for your trigger so that two or more things must be true for the automation to occur. Note that a recurring trigger (like one that you set to repeat every week, month, etc.) can’t be paired with another type of trigger.
+You can also add multiple conditions to a trigger so that more than one condition must be true for the automation to run.
 
 ## Database automation actions
 
-**Note:** If you’d like your automation to add or edit pages and databases, make sure that you have permission to edit those pages and databases. Additionally, make sure edited pages are available are not `Private` or `Shared`. Otherwise, your automation won’t work.
+An automation can take one or more actions. To add or edit pages with an automation, make sure you have permission to edit the relevant pages and databases. Pages being edited must not be in `Private` or `Shared`.
 
-Automations can take one action or multiple actions. You can choose from a variety of actions:
+Choose from these actions:
 
-* `Edit property` will edit the properties of pages in the database you are currently in. For multi-select, people, and relation properties, you can add or remove individual values instead of adding or removing all values at once. For example, you might have a task database where if the task name contains the word “blog”, your name is added to the people property, even if there are other people already assigned to that task.
+* **`Edit property`****:** Edits properties of the page that triggered the automation. For multi-select, people, and relation properties, you can add or remove individual values without replacing all values. For example, an automation can add your name to a task’s people property while keeping other assignees.
 
-* `Add page to` will add a page to a database of your choosing, and edit the properties of that page.
+* **`Add page to…`****:** Adds a page to a database you choose and edits its properties.
 
-* `Edit pages in` will edit pages and properties in a database of your choosing.
+* **`Edit pages in…`****:** Edits pages and properties in a database you choose.
 
-* `Send notification to` will send a notification to specific people in your Notion workspace. Your recipient can be up to 20 people in your workspace, or people who are associated with a certain People property in your database. Add a message that you want to go along with the notification.
+* **`Archive pages…`****:** Archives the pages you specify in a database. This action is available on the Business and Enterprise Plans.
 
-* `Send mail to` will send an email from your Gmail account to one or more recipients. Learn more about this below.
+* **`Send notification to…`****:** Sends a message to up to 20 people in your workspace, or to people associated with a people property in your database.
 
-* `Send webhook` will send an HTTP POST requests to the specified URL. Learn more in [this article →](https://www.notion.com/help/webhook-actions)
+* **`Send mail…`****:** Sends an email from your Gmail account to one or more recipients.
 
-* `Send Slack notification to` will send a custom notification to the Slack channel you want. This feature is only available on the Plus, Business, and Enterprise Plans. Learn more [here →](https://www.notion.com/help/slack#slack-automation-actions)
+* **`Send webhook`****:** Sends an HTTP POST request to a specified URL.
 
-* `Define variables` will allow you to create a custom variable using mentions and formulas. You can then use this variable in other database automation actions. Learn more about this below.
+* **`Send Slack notification to…`****:** Sends a custom notification to a Slack channel. You can add one Slack notification action per database automation.
 
-Get more inspiration for using database workflows in [this guide →](https://www.notion.com/help/guides/Create-streamlined-project-management-workflow-using-database-automations)
+* **`Define variables`****:** Creates a custom variable using mentions and formulas. You can use the variable in other actions in the automation.
 
-### Send mail to
+### Send mail
 
-**Note:**
+The `Send mail…` action sends an email from your Gmail account when an automation is triggered.
 
-* You need a Gmail account to use this automation.
+Before you start:
 
-* Once someone has linked their Gmail account to an automation, only they will be able to edit the automation. Others will only be able to use the automation.
+* You need a Gmail account.
 
-* Emails sent using this automation may take up to two minutes to arrive in your recipient’s inbox.
+* Only the person who linked the Gmail account can edit the linked mail action.
 
-* Be mindful of Gmail’s limits for how many recipients a message can have, or how many emails you can send in a day.
+* Emails may take up to two minutes to arrive.
 
-The `Send mail to` action for a database automation will send an email **from your Gmail account** to one or more email addresses when a trigger occurs. This is helpful if you want to send an email to someone to remind them to complete their past-due task, or to update your team on the status of all of your open projects.
+* Gmail limits the number of recipients per message and the number of emails you can send in a day.
 
-To set up an automation to send an email:
+To set up an email action:
 
-1. Click `⚡` at the top of a database, then select `New automation` or an existing automation.
+1. At the top of your database, select `⚡` → `New automation`, or open an existing automation.
 
-2. Select `New action` or `Add action` → `Send mail to…`.
+2. Select `New action` or `Add action` → `Send mail…`.
 
-3. If your Notion account is already tied to a Gmail account, you’ll see your email address next to `Send mail from`. If you want to use another Gmail account for this automation, click on your email address → `Add Gmail Account`.
+3. Check the account next to `Send mail from`. To use another Gmail account, select your email address → `Add Gmail Account`.
 
-4. You can set up various parts of your email:
+4. Set up your email:
 
-   * `To`: This could be a person property (like `Whoever triggered` or `Page creator`), a person in your workspace, or a specific email address. This email address can be external — it doesn’t have to belong to someone in your workspace or your organization.
+   * **`To`****:** Choose a person property, a workspace member, or an email address. The address can be outside your workspace or organization.
 
-     * Select `CC/BCC` next to the `To` field to optionally CC or BCC other people.
+   * **`CC/BCC`****:** Add optional CC or BCC recipients.
 
-   * `Subject`: Enter a subject for your email. Select `@` in the `Subject` field if you want your subject to contain a property from your trigger page, a time or date, a person or group in your workspace, or a link to a page in your workspace. Select `∑` in the `Subject` field if you want to create a formula for your subject.
+   * **`Subject`****:** Enter a subject. Select `@` to add a mention or trigger-page property, or `∑` to add a formula.
 
-   * `Message`: Enter a message for your email. Select `@` in the `Message` field if you want your message to contain a property from your trigger page, a time or date, a person or group in your workspace, or a link to a page in your workspace. Select `∑` in the `Message` field if you want to create a formula for your message.
+   * **`Message`****:** Enter a message. Select `@` to add a mention or trigger-page property, or `∑` to add a formula.
 
-   * `Send with display name`: This optional display name will appear next to your email when your recipient receives it. Select `@` in the display name field if you want your display name to contain a property from your trigger page, a time or date, a person or group in your workspace, or a link to a page in your workspace. Select `∑` in the display name field if you want to create a formula for your display name.
+   * **`Send with display name`****:** Add an opti
+
+     onal display name. You can use `@` to add a mention or trigger-page property, or `∑` to add a formula.
 
      ![hc: display name for gmail automation](https://images.ctfassets.net/spoqsaf9291f/QudfXyEND9ZCYOnERZ7zB/f665b5cfc16160b39ba81b2680ca03a6/Reference_Visuals_Group_122__2_.png)
 
-   * `Send replies to`: If you want replies to your email to be sent to someone other than the email address you used to send it, you can use this optional setting to send the reply to a person property, or a person in your workspace.
+   * **`Send replies to`****:** Optionally, choose a person property or workspace member to receive replies instead of the sending address.
 
 ### Define variables
 
-You can define a custom variable with mentions and formulas. You can then use this variable in other database automation actions. To define a variable:
+You can create a custom variable using mentions and formulas, then use it in other actions in the same automation.
 
-1. Click `⚡` at the top of a database, then select `New automation` or an existing automation.
+1. At the top of your database, select `⚡` → `New automation`, or open an existing automation.
 
 2. Select `New action` or `Add action` → `Define variables`.
 
-3. Click on `Variable 1` to give the variable a name, edit the formula, or duplicate it. You can also select `Add variable`.
+3. Select `Variable 1` to name, edit, or duplicate the variable. To add another variable,select `Add variable`.
 
-4. Select `@` or `∑` in the variable field to define your variables.
+4. Select `@` or `∑` in the variable field to define it.
 
-5. You can use these variables in additional automation actions.
+5. Use the variable in another action in your automation.
 
-Let’s look at an example of when and how you’d create a custom variable. Let’s say you want to set an automation where when a parent task is marked as complete, all of its sub-tasks are automatically marked as complete.
+For example, you can use a variable to mark all sub-items complete when a parent task is marked complete:
 
-1. Click `⚡` at the top of a database, then select `New automation` or an existing automation.
+1. At the top of your database, select `⚡` → `New automation`, or open an existing automation.
 
-2. Select the trigger as `Status set to Complete`.
+2. Set the trigger to `Status set to Complete`.
 
 3. Select `New action` or `Add action` → `Define variables`.
 
-4. Select `∑` in the field below `Variable 1`.
+4. Select `∑` below `Variable 1`.
 
-5. In the window that opens, select `Trigger page` in the list of properties to the left.
+5. In the formula window, select `Trigger page` from the list of properties.
 
-6. Put a period right after `Trigger page` in your formula, so that your formula reads `Trigger page.`. Once you do this, you’ll see the trigger page’s properties in the list of properties to the left.
+6. Add a period after `Trigger page` so the formula reads `Trigger page.`. The trigger page’s properties will appear in the list.
 
-7. Select `Sub-item`. Your formula should now read `Trigger page.Sub-item`.
+7. Select `Sub-item`. The formula will read `Trigger page.Sub-item`.
 
-8. `Save` your formula. Now, your custom variable is defined as the sub-items of the page that triggers your automation, or in other words, the page that is marked as complete.
+8. Select `Save`. The variable now refers to the sub-items of the page that triggers the automation.
 
-9. Now, in your database automation settings, select `Add action`.
+9. In the automation settings, select `Add action` → `Edit pages in…`.
 
-10. Select `Edit pages in...`.
+10. Open `Select database` and select `Variable 1`.
 
-11. Open the `Select database` dropdown and select `Variable 1`. This means that the automation will edit pages associated with variable 1, or in other words, sub-items associated with the page that is marked as complete.
+11. Open `Edit a property` and select `Status`.
 
-12. Open the `Edit a property` dropdown and select `Status`.
+12. Open `Select` and select `Complete`.
 
-13. Open the `Select` dropdown and select `Complete`.
+13. Select `Save`.
 
-14. Select `Save`.
+When you mark a parent task complete, the automation will also mark its sub-items complete.
 
-The next time you mark a parent item that has sub-items as complete, you should see all of the sub-items’ statuses change to complete too!
+## Use mentions & formulas in actions
 
-## Mentions and formulas in database automation actions
+You can use mentions and formulas in database automation actions, but not in triggers. For example, you can:
 
-**Note:**
+* Add a date to the name of a new database page.
 
-* At this time, mentions and formulas can only be used in database automation **actions**, not triggers.
+* Send a notification that mentions a page.
 
-* Formulas can’t be used when sending Slack notifications.
+* Calculate how long a resolved ticket took to complete and include the result in a message.
 
-You can use mentions and formulas in your database automation actions to make your automations work better for you. For example:
+To add a mention or formula:
 
-* You might want to mention the date in the name of a new page created in your database.
+1. At the top of your database, select `⚡` → `New automation`, or open an existing automation.
 
-* You might want to set up a database automation to send a notification to someone that mentions a specific page.
+2. Select `New action` or `Add action`, then choose an action.
 
-* You might want to automatically send a message to someone when a ticket has been resolved, and use a formula in that message that calculates the time it took to complete the ticket.
+3. In an action field, select `@` to add a mention or trigger-page property. Select `∑` to add a formula.
 
-To include a mention or formula in a database automation action:
+4. Select `Save`.
 
-1. Select the slider icon at the top of a database → `Automations`.
+## Troubleshoot database automation errors
 
-2. Select `New action` or `Add action`. Find the action you want and select it.
+If an automation has errors while you’re creating or editing it, you’ll see information about what needs to be fixed. You won’t be able to save it until you make the required corrections.
 
-3. As you set up the automation action, select `@` in the field if you want to mention a date, person, page, or a property from the trigger page in your database. Select `∑` in the field if you want to create a formula.
+An automation that previously worked may pause if it encounters an error. Notion sends notifications for some errors, such as a missing database or property, or an invalid Gmail or Slack connection. You may not receive a notification for other errors, including formula or webhook issues.
 
-4. Select `Save` when you’re done.
+To fix and resume a paused automation:
 
-Notion AI can help create and edit formulas, as well as answer questions about formulas. Learn more [here →](https://www.notion.com/help/formulas#create-and-edit-formulas-with-Notion-AI)
+1. Open the notification, if you received one, and fix the automation.
 
-## Database automation errors
+2. Open the database and select `⚡` at the top.
 
-To make sure your automation is working properly, we’ll help you understand where your automation is invalid.
+3. Hover over the automation and select `•••`.
 
-* If your automation runs into any errors **while you’re setting it up**:
+4. Turn on `Active`.
 
-  * You’ll see information about where and what those errors are as you’re building or editing the automation.
+Other things to check:
 
-  * You won’t be able to save the automation until you make the required corrections.
+* **Empty fields in date calculations:** An automation may fail if a formula such as
 
-- If your automation has **worked before but runs into an error**, the automation will be paused.
+  `dateAdd` uses an empty or undefined field. Create a filtered view that includes only pages where the field isn’t empty, then set the automation to run on that view.
 
-  * We’ll notify you about errors in certain cases, including when a database or database property that your automation is updating is missing, or a third-party connection like Gmail or Slack is no longer valid or needs to be authenticated.
-
-  * In other cases, including when formulas don’t execute properly or there are issues with webhooks, you may not be notified.
-
-- You can click on the notification to go directly to the broken automation and fix it so it can be used again. Once your automation is fixed, you’ll need to turn it on, or un-pause it, manually. To do this:
-
-  1. Open the database that your automation is tied to and select `•••` → `Automations`.
-
-  2. Hover over the automation that you’ve just fixed and select `•••`.
-
-  3. Toggle on `Active`.
-
-- Automations may fail if they attempt to perform date calculations (such as `dateAdd`) on a field that is empty or undefined when the automation runs.
-
-  * As a solution, create a filtered view that only includes items where the field is not empty, and configure the automation to run only on that view.
-
-- Automations may fail if they’re applied to a database view that filters out relevant entries. Make sure the automation runs on a view that includes all the items it needs to act on.
+* **View filters:** If the automation runs on a specific view, make sure the view includes the pages the automation needs to act on.
 
 ## Edit, pause, or delete database automations
 
-To see and manage all of the existing automations for a database:
+1. At the top of your database, select `⚡`.
 
-1. Click `⚡` at the top of a database.
+2. Hover over the automation and select `•••`.
 
-2. Hover over the automation and click **`•••`****.**
+3. Select `Edit`, `Duplicate`, or `Delete`. To pause the automation, turn off `Active`. Turn it back on to resume the automation.
 
-3. Select `Edit`, `Pause`, or `Delete`.
+Editing a Slack notification action requires edit access to the connected Slack account. For a personal connection, that’s the person who connected it.
 
 
 ## FAQs
 
-### How frequently is the database scanned for “changes” in properties?
+### How frequently does Notion check for property changes?
 
-Database automations work over a three second window. For example, within this three second window, a user can remove a trigger and delete any changes, resulting in no property change to the automation.
+Database automations group page edits within a three-second window before evaluating triggers. For example, if a change is made and then reversed within that window, the automation may not see a property change.
 
 
-### Do automations work on pages in the entire database, or pages in a single database view?
+### Can an automation run on a single database view?
 
-Either one. During the creation process, you can specify if the automation should run on pages in the entire database, or in a specific view. If any filters in that view change, the automation will then apply to the adjusted list of pages.
+Yes. When you create an automation, you can choose whether it applies to the entire database or a specific view. If the view’s filters change, the automation applies to the updated set of pages.
 
 
 ### Can guests with full access to a database create automations?
 
-Unfortunately, guests can't create database automations.
+No. Guests can’t create database automations.
 
 
 ### Why isn’t my database automation triggering?
 
-If your database automation isn’t triggering, it could be because:
+Check whether:
 
-* The automation is set to be triggered by another automation. Automations can’t currently trigger other automations. Try using a different, non-automated trigger instead.
+* Another automation is expected to trigger it. Database automations can’t be triggered by other automations. Try a non-automated trigger instead.
 
-* The page no longer matches a view’s filters *after* it’s edited. Automations only run if the page still matches the view when the trigger occurs.
+* The page no longer matches the view’s filters after an edit. The page must still match the view when the trigger occurs.
 
 * The database is locked.

@@ -179,7 +179,7 @@ You can view Worker usage in the Notion credits dashboard:
 
 1. Go to `Settings` in the sidebar.
 
-2. Select `Access & billing` → `Notion credits`.
+2. Select `Notion AI` → `Me` → `My Workers`.
 
 Admins and Worker creators can see the following for each Worker:
 
@@ -259,4 +259,4 @@ Each scheduled sync run counts as a Worker run. A sync that runs every minute ru
 
 ### Where can I see Worker usage?
 
-For Worker usage, go to `Settings` → `Access & billing` → `Notion credits` → `Workers`.
+For Worker usage, go to `Settings` → `Notion AI` → `Me` → `My Workers`.

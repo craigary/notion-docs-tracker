@@ -195,9 +195,9 @@ For next steps, [refer to our instructions on how to complete domain verificatio
 
 ### Why can’t I edit my SAML SSO settings?
 
-It's possible you're<!-- --> trying to modify the verified domains or SSO configuration from a linked workspace that's already associated with another SSO configuration.\
+It's possible you're trying to modify the verified domains or SSO configuration from a linked workspace that's already associated with another SSO configuration.\
 \
-In linked workspaces, all domain management and SSO configuration settings are read-only. To modify the SSO configuration or remove this workspace from the SSO configuration, you must have access to the primary workspace. The name of the primary workspace can be found at the top of the `Identity & Provisioning`**&#x20;**&#x74;ab in your settings.
+In linked workspaces, all domain management and SSO configuration settings are read-only. To modify the SSO configuration or remove this workspace from the SSO configuration, you must have access to the primary workspace. The name of the primary workspace can be found at the top of the `Identity`**&#x20;**&#x74;ab in your settings.
 
 
 ### Why do I need to verify a domain to enable SSO?

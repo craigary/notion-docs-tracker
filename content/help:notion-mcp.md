@@ -11,7 +11,7 @@ categoryKey: "category:notion-ai"
 
 **Notion MCP (Model Context Protocol)** is a powerful way to connect your favorite AI apps directly to your Notion workspace. Think of it as a bridge that lets AI assistants like Claude, ChatGPT, and Cursor read from and write to your Notion pages in real-time.
 
-Unlike traditional integrations, MCP is designed specifically for AI agents. It's fast, context-aware, and works seamlessly with how you already use Notion. No complex setup required—just connect once and your AI apps can instantly access your workspace.
+Unlike traditional integrations, MCP is designed specifically for AI agents. It's fast, context-aware, and works seamlessly with how you already use Notion. No complex setup required. Connect once and your AI apps can instantly access your workspace.
 
 ## Use cases & inspiration
 
@@ -89,7 +89,7 @@ When using Notion MCP, keep these tips in mind:
 
 Admins on the Enterprise plan can manage which MCP clients and AI apps are allowed to connect to their Notion workspace through Notion MCP (for example Cursor, Claude, or ChatGPT).
 
-With MCP Governance enabled, Enterprise admins can:
+With MCP Governance turned on, Enterprise admins can:
 
 * Approve specific AI apps and MCP clients that can connect to Notion MCP.
 
@@ -99,9 +99,9 @@ With MCP Governance enabled, Enterprise admins can:
 
 * See which members have connected each MCP client, and disconnect them.
 
-* Turn off opening and editing Notion pages inside MCP clients such as ChatGPT, with the `Open Notion pages in MCP clients` setting. This is on by default.
+* Turn off opening and editing Notion pages inside MCP clients such as ChatGPT, with the `Open Notion pages in MCP clients` setting. This is on by default. [Learn more about using Notion pages in ChatGPT and Claude →](https://www.notion.com/help/use-notion-pages-in-chatgpt)
 
-* Set up an enterprise-managed connection so your identity provider manages connections for supported AI apps.
+* Set up an enterprise-managed connection so your identity provider manages connections for supported AI apps. [Learn more about setting up enterprise-managed connections for Notion MCP →](https://www.notion.com/help/set-up-enterprise-managed-connections-for-notion-mcp)
 
 Notion MCP continues to respect all existing Notion permissions.
 
@@ -181,7 +181,7 @@ More connections are being added regularly. Any AI app that supports the Model C
 Yes. Enterprise Admins can explicitly approve specific AI apps and MCP clients and block all others.
 
 
-### Can we enable MCP without losing control of our data?
+### Can we use MCP without losing control of our data?
 
 Yes. Only admin-approved tools can connect, and MCP does not bypass Notion permissions.
 
