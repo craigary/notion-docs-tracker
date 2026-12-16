@@ -102,3 +102,49 @@ With one exam purchase, you can take the exam up to two times. If you use both a
 ## How can I ensure a smooth, hassle‑free test‑taking experience?
 
 Talview powers our secure proctoring. For a smooth test day, see their [readiness guide](https://www.talview.com/en/test-taker-guide) for system setup, ID verification, proctoring rules, and troubleshooting.
+
+
+## FAQs
+
+### How do I obtain my certification?
+
+After you complete the required badges, add the certification to your cart and continue through checkout. All learners need to complete checkout to enroll in the certification. Some partner organizations have certification costs covered, so eligible learners may see a final price of **$0**. Otherwise, standard certification pricing applies.
+
+
+### Why do I still need to check out if my certification is covered?
+
+Checkout is required for everyone because it enrolls you in the certification. If your organization is eligible for covered certification costs and you are signed in with the correct partner email, your cart may show a final price of **$0** before you complete checkout.
+
+
+### Why does my cart show a price?
+
+Not all partner organizations have certification costs covered. If your cart shows a price, standard certification pricing may apply. Before purchasing, confirm you are signed in with your partner company email and selected the correct certification. If your organization told you the certification should be covered, contact your Notion partner manager before completing checkout.
+
+
+### Why is my badge or certificate missing?
+
+First confirm that every requirement is complete, including any required submissions. Badge or certificate issuance may take time. If it still does not appear, contact Support with your learner email and the credential you expected.
+
+
+### Can I transfer certifications to another email?
+
+Essentials Badge, Workflows Badge, Advanced Badge, AI Badge, and Admin Certification can be transferred to another email. Partner-tier certifications, including Sales Specialist, Services Specialist, and Technical Specialist certifications, cannot be transferred to another email.
+
+Transfer requests cannot be undone, so only request a transfer if you are sure you want the transferable credentials moved. Transfers also cannot be split by credential. For example, if you have badges, Admin Certification, and partner-tier certifications on one email and request a transfer to another email, the badges and Admin Certification can move to the new email, but the Sales, Services, and Technical certifications will no longer appear on either email.
+
+
+### Where can I get help with access, certification status, or course progress?
+
+Contact email protected if you need help with access, certification status, course progress, missing badges, or checkout issues. Include your learner email, company name, course or certification name, and a screenshot if possible.
+
+
+### Can I get a receipt for my certification purchase?
+
+Yes. Contact Support with the email used for purchase and the certification or path name purchased so they can help locate the receipt.
+
+
+### Where can I learn more about partner requirements?
+
+For partner program requirements, visit the [Notion Solutions Partner Program](https://www.notion.com/partners/solutions-partner-program) page or the Notion Help Center article about [becoming a Notion Solutions Partner](https://www.notion.com/help/become-a-notion-partner).
+
+For Academy badges and certifications, use [Notion Academy](https://academy.notion.com/) or the [badges and certifications Help Center article](https://www.notion.com/help/badges-and-certifications).
