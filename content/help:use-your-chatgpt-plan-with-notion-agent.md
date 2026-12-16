@@ -15,13 +15,17 @@ If your workspace is on the Business or Enterprise plan and you have a ChatGPT P
 
 Each person connects their own ChatGPT account. Before you connect, check that:
 
-* Your Notion workspace is on the Business or Enterprise plan.
+* Your Notion workspace has a paid Business or Enterprise plan. Free trials don’t qualify.
+
+* On Enterprise workspaces, owners control whether members can connect their ChatGPT plans. If `Subscription sharing` is off in `Settings` → `Notion AI` → `Controls`, the option to connect ChatGPT won't appear. Ask a workspace owner to turn it on.
 
 * You're a member of the workspace (guests can't use this).
 
 * You have a ChatGPT Plus, Pro, Business, or Go account.
 
 * You’re using [Notion Agent](https://www.notion.com/help/notion-agent). This feature doesn’t work with [Custom Agents](https://www.notion.com/help/custom-agents).
+
+* You're using Notion on the web or the desktop app. You can't connect from the Notion mobile app.
 
 ## Connect your ChatGPT account to Notion Agent
 
@@ -31,7 +35,7 @@ Connect your account in `Settings` or from the model picker.
 
 1. Go to `Settings` → `Notion AI` → `Me`.
 
-2. Under `Connected subscriptions`, select `Connect` next to ChatGPT.
+2. Under `Your credits`, select `Connect` next to ChatGPT.
 
 3. Sign in to ChatGPT and allow Notion to connect to your account.
 
@@ -65,7 +69,7 @@ You can stop using your ChatGPT plan without disconnecting your account, or disc
 
 1. Go to `Settings` → `Notion AI` → `Usage`.
 
-2. Find ChatGPT under `Connected subscriptions`.
+2. Under `Your credits`, find ChatGPT.
 
 3. To stop using ChatGPT funding, turn off `Use your ChatGPT plan`. To remove your ChatGPT account from Notion, select `Disconnect`.
 
@@ -86,7 +90,19 @@ No. You can only use your ChatGPT account with [Notion Agent](https://www.notion
 
 ### Why don't I see the option to connect to ChatGPT?
 
-Make sure your workspace is on the Business or Enterprise plan, you're using [Notion Agent](https://www.notion.com/help/notion-agent), and you have a ChatGPT Plus, Pro, or Go account.
+You'll see the option only when all of these are true:
+
+* Your workspace has a paid Business or Enterprise plan. Free trials don't qualify.
+
+* You're a member of the workspace, not a guest.
+
+* You're using [Notion Agent](https://www.notion.com/help/notion-agent) on the web or desktop app.
+
+* You have a ChatGPT Plus, Pro, Business, or Go account.
+
+* Your workspace doesn't use its own OpenAI API key for Notion AI.
+
+For Enterprise workspaces, a workspace owner must turn on `Subscription sharing` in `Settings` → `Notion AI` → `Controls` before members can connect their ChatGPT plans. If you don't see the option, ask a workspace owner to turn on `Subscription sharing`.
 
 
 ### I'm on a ChatGPT Business plan. Why can't I connect, or why did I hit a limit?

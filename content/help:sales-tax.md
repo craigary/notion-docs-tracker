@@ -61,6 +61,12 @@ When entering in your tax ID, the alphanumeric format to use is `123456-7`.
 
 When entering in your tax ID, the alphanumeric format to use is `1234567`.
 
+### Chile (VAT)
+
+Notion is required to charge Value-Added Tax (VAT) on services provided to consumers in Chile. If you're using Notion for business purposes and provide a valid Tax Identification Number found in Notion `Settings` → `Billing`, you will not be charged VAT on subsequent invoices.
+
+When entering in your tax ID, the alphanumeric format to use is `2.345.678-K`.
+
 ### EU (VAT)
 
 Notion is required to charge EU Value-added tax (VAT) on services provided to consumers in the EU. If you're using Notion for business purposes and provide a valid VAT Number found in Notion `Settings` → `Billing`, you will not be charged VAT on subsequent invoices.
@@ -107,6 +113,12 @@ When entering in your tax ID, the alphanumeric format to use is:
 | Japanese Corporate Number (\*Hōjin Bangō\*)                                                               | `1234567891234`         |
 | Japanese Registered Foreign Businesses' Registration Number (\*Tōroku Kokugai Jigyōsha no Tōroku Bangō\*) | `12345`                 |
 | Japanese Tax Registration Number (\*Tōroku Bangō\*)                                                       | `T1234567891234`        |
+
+### Kenya (VAT)
+
+Notion is required to charge Sales and Service Tax on services provided to consumers in Kenya. VAT will be applied to all invoices, including those for businesses, even if you provide a valid tax ID Number in Notion `Settings` → `Billing`.
+
+When entering in your tax ID, the alphanumeric format to use is `P000111111A`.
 
 ### Republic of Korea (VAT)
 
@@ -158,7 +170,7 @@ When entering in your tax ID, the alphanumeric format to use is `M12345678X`.
 
 ### South Africa (VAT)
 
-Notion is required to charge Value-added Tax on services provided to consumers in South Africa. If you're using Notion for business purposes and provide a valid VAT Number found in Notion `Settings` → `Billing`, you will not be charged VAT on subsequent invoices.
+Notion is required to charge Sales and Service Tax on services provided to consumers in South Africa. VAT will be applied to all invoices, including those for businesses, even if you provide a valid tax ID Number in Notion `Settings` → `Billing`.
 
 When entering in your tax ID, the alphanumeric format to use is `4123456789`.
 

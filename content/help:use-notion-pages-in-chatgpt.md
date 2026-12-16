@@ -23,9 +23,9 @@ Here's what you need:
 
 * **If your workspace requires single sign-on (SSO):&#x20;**&#x53;ign in to Notion with SSO first.
 
-On the Enterprise plan, a workspace owner can turn off the panel for everyone. <!-- -->Learn more about [workspace admin controls](https://www.notion.com/help/use-notion-pages-in-chatgpt#workspace-admin-controls-\(enterprise\)) below.
+On the Enterprise plan, a workspace owner can turn off the panel for everyone. Learn more about [workspace admin controls](https://www.notion.com/help/use-notion-pages-in-chatgpt#workspace-admin-controls-\(enterprise\)) below.
 
-## Connect Notion to ChatGPT
+## Connect Notion to ChatGPT or Claude
 
 **In ChatGPT**
 
@@ -55,9 +55,9 @@ Start a new chat. The panel uses the Notion account and workspace you connected.
 
 There are three ways to open a page:
 
-* **Ask in chat.&#x20;**&#x54;ry “Open my project planning page in Notion” or “Turn these notes into a Notion page.” The page opens beside your chat. If <!-- -->your app <!-- -->sends a link instead, ask it to open the page in the Notion panel. <!-- -->In Claude, select `Allow in this chat` the first time a page opens.
+* **Ask in chat.&#x20;**&#x54;ry “Open my project planning page in Notion” or “Turn these notes into a Notion page.” The page opens beside your chat. If your app sends a link instead, ask it to open the page in the Notion panel. In Claude, select `Allow in this chat` the first time a page opens.
 
-* **Use the sidebar.&#x20;**&#x49;<!-- -->n ChatGPT, open Notion from the ChatGPT sidebar to see your workspace. Search by title, paste a page link, or pick a recent or favorite page. In Claude, open `Interactive connectors` and select `Notion` to search, open a recent page, or start from a template. You can pin Notion to the Claude sidebar for quick access.
+* **Use the sidebar.&#x20;**&#x49;n ChatGPT, open Notion from the ChatGPT sidebar to see your workspace. Search by title, paste a page link, or pick a recent or favorite page. In Claude, open `Interactive connectors` and select `Notion` to search, open a recent page, or start from a template. You can pin Notion to the Claude sidebar for quick access.
 
 * **Start a new page.&#x20;**&#x53;elect `New page`. In an empty workspace, you can also start a blank page or database, or choose a template.
 
@@ -65,7 +65,7 @@ There are three ways to open a page:
 
 * **Make a change.&#x20;**&#x54;ype directly on the page, or ask your app to edit it. Try “Turn these action items into a Notion database with an owner and due date for each task.”
 
-* **Ask for feedback.&#x20;**&#x54;ry “Leave a comment where the plan needs more detail.” On Notion Business and Enterprise, you can also ask <!-- -->ChatGPT or Claude<!-- --> to suggest wording. The text stays the same until you or a teammate with edit access accepts the suggestion.
+* **Ask for feedback.&#x20;**&#x54;ry “Leave a comment where the plan needs more detail.” On Notion Business and Enterprise, you can also ask ChatGPT or Claude to suggest wording. The text stays the same until you or a teammate with edit access accepts the suggestion.
 
 * **Share the page.&#x20;**&#x53;elect `Copy link` at the top of the panel. Copying a link doesn't change the page's permissions. If someone needs access, select `Give access` when it appears. This opens the share menu in Notion, where you can grant access if you have permission.
 
@@ -111,7 +111,7 @@ If your workspace only allows approved AI apps, each app needs its own approval 
 
 ## Troubleshooting
 
-* **The panel won't open.&#x20;**&#x53;tart a new chat and ask your app to open a specific page in the Notion panel. <!-- -->In Claude, look for `Allow in this chat` and select it. <!-- -->Still stuck? Check that the <!-- -->connector or plugin<!-- --> is connected and your workspace allows it. Then disconnect and reconnect Notion in ChatGPT or Claude and try a new chat.
+* **The panel won't open.&#x20;**&#x53;tart a new chat and ask your app to open a specific page in the Notion panel. In Claude, look for `Allow in this chat` and select it. Still stuck? Check that the connector or plugin is connected and your workspace allows it. Then disconnect and reconnect Notion in ChatGPT or Claude and try a new chat.
 
 * **Claude sign-in fails.** If your Claude organization blocks tools that haven't been set up, you can't sign in to the panel. Ask your Claude admin to allow the Notion connector, for example by requiring approval instead of blocking it. Learn more about [enterprise-managed connections for Notion MCP](https://www.notion.com/help/set-up-enterprise-managed-connections-for-notion-mcp) →
 
