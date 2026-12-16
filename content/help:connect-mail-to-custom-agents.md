@@ -11,7 +11,7 @@ categoryKey: "category:custom-agents"
 
 Custom Agents can connect to Mail to automate email workflows. Once connected, agents can read, organize, draft, and send emails on your behalf through automated triggers or by chatting with the agent directly.
 
-Mail connections work with <!-- -->Gmail, Notion Mail, or Outlook. Using Notion Mail isn’t required to use the Mail connection.
+Mail connections work with Gmail, Notion Mail, or Outlook. Using Notion Mail isn’t required to use the Mail connection.
 
 The Mail connection for Custom Agents is available on any plan with access to Custom Agents.
 
@@ -54,7 +54,7 @@ The below actions are supported **only** if using Notion Mail:
 
 4. Grant the permissions your agent needs: **Modify inbox, Draft**, and **Send**.
 
-5. Choose if the Agent should **Require confirmation&#x20;**&#x62;efore executing an action.
+5. Choose if the agent should **Require confirmation&#x20;**&#x62;efore executing an action.
 
 6. Test the connection. If the agent’s behavior isn’t what you expect, chat with your agent to clarify instructions.
 
@@ -82,7 +82,7 @@ Add a mail-based trigger in your Custom Agent’s **`Settings`**.
 
 ## Mail permissions in Custom Agent
 
-When you connect Mail, you can choose your Agent’s permissions:
+When you connect Mail, you can choose your agent’s permissions:
 
 * **Modify inbox**: Archive, trash, apply labels, set reminders, block senders, and unsubscribe.
 
@@ -96,7 +96,7 @@ When you connect Mail, you can choose your Agent’s permissions:
 
 ## Sharing Custom Agents with Mail connections
 
-If you share a Custom Agent that’s connected to Mail, anyone who has access to that Agent can view emails in the connected inbox. A warning will be shown before taking this action.
+If you share a Custom Agent that’s connected to Mail, anyone who has access to that agent can view emails in the connected inbox. A warning will be shown before taking this action.
 
 ## Example instructions for Custom Agent
 
@@ -128,19 +128,19 @@ Draft responses to common inquiries and save them for your review before sending
 
 ## Troubleshooting
 
-If your Custom Agent encounters errors, give the run a “thumbs down” and chat with the Agent to diagnose the issue. Then try these steps:
+If your Custom Agent encounters errors, give the run a “thumbs down” and chat with the agent to diagnose the issue. Then try these steps:
 
 **Connection errors**
 
 If you can’t find Mail in Tools & Access, Mail disconnects, or your agent says it can’t access email:
 
-* Confirm your Agent is connected to the correct email account.
+* Confirm your agent is connected to the correct email account.
 
 * Verify you have permission to edit the agent (**Can edit** or **Full access**).
 
 * Disconnect and reconnect the Mail connection, then refresh Notion.
 
-* Confirm you've saved after updating any settings.
+* Confirm you've published your changes after updating any settings.
 
 **Trigger errors**
 

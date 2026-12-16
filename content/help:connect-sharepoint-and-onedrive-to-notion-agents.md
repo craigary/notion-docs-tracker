@@ -51,7 +51,7 @@ If Microsoft asks for administrator approval, contact your Microsoft administrat
 
 5. Return to your chat and ask Notion Agent to find or read a SharePoint or OneDrive file.
 
-## Connect to a Custom Agent (Coming soon)
+## Connect to a Custom Agent (coming soon)
 
 Use a Custom Agent when you want a repeatable workflow with a defined set of files. To connect:
 
@@ -59,7 +59,7 @@ Use a Custom Agent when you want a repeatable workflow with a defined set of fil
 2\. Add `SharePoint` and attach your Microsoft connection.\
 3\. Paste links to the sites, document libraries, folders or individual files the agent should use.\
 4\. Choose `Read` for each resource.\
-5\. Save the configuration and test the agent with a file inside the allowed resources.
+5\. <!-- -->Select `Publish`, then<!-- --> test the agent with a file inside the allowed resources.
 
 ## Microsoft administrator approval
 

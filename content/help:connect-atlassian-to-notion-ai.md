@@ -11,7 +11,7 @@ categoryKey: "category:notion-ai"
 
 **Jira in Notion AI is getting an upgrade**
 
-The Atlassian MCP lets Notion AI search Jira using Jira Query Language, create and update issues, and work with the rest of Atlassian. Connect your Atlassian account by **January 18, 2027** to keep using Jira in Notion AI. Each person in your workspace connects their own account.
+The Atlassian MCP lets Notion AI search Jira using Jira Query Language, create and update issues, and work with the rest of Atlassian. Connect your Atlassian account by **January 25, 2027** to keep using Jira in Notion AI. Each person in your workspace connects their own account.
 
 The Atlassian connection lets Notion AI search Jira with Jira Query Language (JQL), so it finds the right issues faster. It can also create and update Jira issues, so you can keep your work moving without leaving Notion. And it connects the rest of Atlassian, including Confluence, Bitbucket Cloud, Loom, and Compass.
 
@@ -38,7 +38,7 @@ The Atlassian connection replaces the original Jira AI Connector, which is built
 
 2. **Check your Atlassian organization settings.** If your organization limits third-party AI or app access, or uses domain or IP allowlists, an Atlassian org admin may need to allow the connection before members can sign in.
 
-3. **Tell your team to connect.** Let everyone who uses Jira in Notion AI know they can upgrade by connecting their own Atlassian account before December 31, 2026. Point them to the steps in
+3. **Tell your team to connect.** Let everyone who uses Jira in Notion AI know they can upgrade by connecting their own Atlassian account before <!-- -->January 25, 2027<!-- -->. Point them to the steps in
 
    **For everyone using Jira in Notion AI** below.
 
@@ -95,12 +95,12 @@ No. Each person upgrades by connecting Atlassian with their own Atlassian accoun
 
 ### What happens if we don't upgrade by the deadline?
 
-After December 31, 2026, the original Jira AI Connector stops returning Jira results in Notion AI. To keep working with Jira in Notion AI, connect Atlassian.
+After <!-- -->January 25, 2027<!-- -->, the original Jira AI Connector stops returning Jira results in Notion AI. To keep working with Jira in Notion AI, connect Atlassian.
 
 
 ### Can we use both connections at the same time?
 
-Yes. You can connect Atlassian while the Jira AI Connector is still running. That lets your team upgrade at its own pace before December 31, 2026.
+Yes. You can connect Atlassian while the Jira AI Connector is still running. That lets your team upgrade at its own pace before <!-- -->January 25, 2027<!-- -->.
 
 
 ### Who can see Jira content through the Atlassian connection?
@@ -125,7 +125,7 @@ Connecting apps to Notion AI is available on Business and Enterprise plans. Duri
 
 ### How do I remove the legacy Jira AI Connector?
 
-You can keep the original Jira AI Connector running alongside the Atlassian connection until December 31, 2026. Once your team has upgraded, a workspace owner can remove it:
+You can keep the original Jira AI Connector running alongside the Atlassian connection until <!-- -->January 25, 2027<!-- -->. Once your team has upgraded, a workspace owner can remove it:
 
 1. In Notion, go to `Settings` → `Notion AI`.
 

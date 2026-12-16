@@ -9,7 +9,7 @@ category: "Notion AI"
 categoryKey: "category:notion-ai"
 ---
 
-T<!-- -->o connect Slack Enterprise Grid to Notion AI, you must:
+To connect Slack Enterprise Grid to Notion AI, you must:
 
 * Be on Notion’s Enterprise Plan, with more than one member in your Notion workspace.
 
@@ -95,7 +95,7 @@ You can only connect the Slack workspaces you have access to. Connect with a Sla
 
 4. Choose which channels the agent can access, and update the triggers.
 
-5. Select `Save`.
+5. <!-- -->Select `Publish`.
 
 When it works, your agent shows as connected to the Slack workspace you picked and can respond in the channels you allowed.
 
@@ -115,7 +115,7 @@ If your Notion workspace was connected to a single Slack workspace and your team
 
 6. **Update each Custom Agent that uses Slack.&#x20;**&#x4F;pen the agent, reconnect and select the correct Slack workspace, then save its triggers again so they use the new connection.
 
-7. **Ask members to reconnect their personal Slack accounts** if they use Slack with their personal agents.
+7. **Ask members to reconnect their personal Slack accounts** if they use Slack with Notion Agent.
 
 8. **Test before rolling out.** Trigger one agent, for example by posting a keyword message in a connected channel, and confirm it reads and responds as expected.
 

@@ -95,7 +95,7 @@ You can build a Custom Agent from multiple locations. The primary entry point is
 
   * Review the draft instructions, triggers, and access that Notion AI generates and iterate.
 
-  * Save.
+  * Select `Publish`.
 
 * **Create from a template**
 
@@ -103,7 +103,7 @@ You can build a Custom Agent from multiple locations. The primary entry point is
 
   * Review the draft instructions, triggers, and access that Notion AI generates and iterate.
 
-  * Save.
+  * Select `Publish`.
 
 * **Create from scratch**
 
@@ -115,7 +115,7 @@ You can build a Custom Agent from multiple locations. The primary entry point is
 
   * Set triggers, access, your AI model until they match your workflow.
 
-  * Save.
+  * Select `Publish`.
 
 To create clear instructions for your agent, start with the job and outcome you want. Then add concrete steps, inputs, and outputs. Use examples when you have them.
 
@@ -347,7 +347,7 @@ Learn how usage is tracked in the [Notion credits dashboard](https://www.notion.
 
 3. Select a specific model if you want consistent behavior, or select Auto to let Notion choose the best model per request.
 
-4. Save.
+4. Select `Publish`.
 
 **To turn on Claude Fable 5 for your workspace (admins only):**
 
@@ -449,21 +449,25 @@ Treat configuration as a conversation. Use Custom Agent **Chat** to test, debug,
 
 ### Use the Settings tab to edit an agent
 
-1. Open the `Agent` page.
+1. Open the `agent` page.
 
 2. Go to the `Settings` tab.
 
 3. Update `Instructions`, `Triggers`, access to pages, databases, and external tools, or model selection.
 
-4. Save and publish your changes.
+4. Select `Publish` to make your changes live.
 
 5. Use the `Chat` tab and the `Activity` tab to verify that the agent behaves as expected after edits.
+
+If you have changes that aren't live yet, you'll see an `Unpublished changes` notice. If you try to leave before you publish, Notion asks if you want to `Leave without publishing`.
+
+Some settings, like triggers and instructions, save right away. These still have a `Save` button.
 
 ### Undo a change with version history
 
 To restore a previous version of your Custom Agent:
 
-1. Open the `Agent` page.
+1. Open the `agent` page.
 
 2. Access `Version history`.
 
@@ -627,9 +631,9 @@ To use Slack with Custom Agents:
 3. Approve access and configure which channels the agent can read or write to.
 
 
-### The Agent showed "Working on it..." in Slack, but never replied. Why?
+### The agent showed "Working on it..." in Slack, but never replied. Why?
 
-The “Working on it…” typing indicator appears as soon as a Custom Agent is triggered. Sometime the Agent will decide not to reply (based on instructions), or may time out before it can send a message. If this happens, the typing indicator will disappear automatically.
+The “Working on it…” typing indicator appears as soon as a Custom Agent is triggered. Sometime the agent will decide not to reply (based on instructions), or may time out before it can send a message. If this happens, the typing indicator will disappear automatically.
 
 If you want to avoid this, you can always turn off the typing indicator in the Slack trigger’s settings, or update the agent’s instructions so it’s more likely to respond to the situations you care about.
 
