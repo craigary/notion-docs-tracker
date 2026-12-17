@@ -25,10 +25,26 @@ Deleting a workspace doesn't cancel a subscription immediately. It's canceled at
 
 ## Delete a workspace
 
+To keep your workspace safe, Notion emails you a verification code before you can delete it. Before you start, check that you can open the inbox for the email address on your Notion account.
+
 To delete a workspace:
 
 1. Go to `Settings` in your sidebar.
 
 2. Under `Workspace`, select `General`.
 
-3. Scroll down to `Danger zone` and select `Delete entire workspace`. You'll be asked to type the name of your workspace to confirm you want to proceed.
+3. Scroll down to `Danger zone` and select `Delete entire workspace`. If your workspace is on a paid plan, you'll be asked to confirm a downgrade first.
+
+4. Check your email for a verification code from Notion, then enter the code.
+
+5. Type the name of your workspace to confirm you want to delete it, then select `Permanently delete workspace`.
+
+## Good to know
+
+* Each code works for 10 minutes. If your code has expired or the email hasn't arrived, check your spam folder. Then select `Resend verification code`.
+
+* If you make a typo, you can fix the code and try again. You don't need to start over.
+
+* You can't skip this step. Your workspace can only be deleted after you enter a valid code.
+
+* Lost access to that email address? [Learn how to update the email on your account →](https://www.notion.com/help/cant-log-in)

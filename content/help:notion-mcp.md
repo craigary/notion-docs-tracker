@@ -101,11 +101,13 @@ With MCP Governance turned on, Enterprise admins can:
 
 * Turn off opening and editing Notion pages inside MCP clients such as ChatGPT, with the `Open Notion pages in MCP clients` setting. This is on by default. [Learn more about using Notion pages in ChatGPT and Claude →](https://www.notion.com/help/use-notion-pages-in-chatgpt)
 
-* Set up an enterprise-managed connection so your identity provider manages connections for supported AI apps. [Learn more about setting up enterprise-managed connections for Notion MCP →](https://www.notion.com/help/set-up-enterprise-managed-connections-for-notion-mcp)
+* Set up <!-- -->auto-connect so members don't have to approve supported AI apps themselves. Auto-connect is also available on the Business plan.
 
 Notion MCP continues to respect all existing Notion permissions.
 
-On the Enterprise plan, you can manage how supported AI apps such as Claude connect to Notion using enterprise-managed connections. An admin sets up the connection once for the whole team, so members don't need to approve it themselves. You can set this up with your own identity provider, such as Okta, or by trusting Claude to confirm who's on your team, so any single sign-on provider works. Learn more about [setting up enterprise-managed connections for Notion MCP →](https://www.notion.com/help/set-up-enterprise-managed-connections-for-notion-mcp)
+On the <!-- -->Business or Enterprise<!-- --> plan, you can manage how supported AI apps such as Claude <!-- -->and ChatGPT <!-- -->connect to Notion using <!-- -->auto-connect<!-- -->. An admin sets up the connection once for the whole team, so members don't need to approve it themselves. You can set this up with your own identity provider, such as Okta, or by trusting Claude <!-- -->or ChatGPT<!-- --> to confirm who's on your team, so any single sign-on provider works. Learn more about [setting up auto-connect for Notion MCP →](https://www.notion.com/help/set-up-auto-connect-for-notion-mcp)
+
+Using the Notion plugin in ChatGPT? A ChatGPT admin turns on enterprise-managed authorization for the plugin, then a Notion workspace owner saves ChatGPT's issuer URL in Notion. [Set up auto-connect for the Notion plugin in ChatGPT →](https://www.notion.com/help/set-up-auto-connect-for-notion-mcp)
 
 ## How to set up these controls
 

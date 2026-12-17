@@ -9,11 +9,13 @@ category: "Notion AI Connectors"
 categoryKey: "category:notion-ai-connectors"
 ---
 
-This connector replaces our older one. The older SharePoint and OneDrive connector no longer works. To keep using SharePoint and OneDrive with Notion AI, connect this one.
+**This connector replaces our older one**
+
+The older SharePoint and OneDrive connector no longer works. To keep using SharePoint and OneDrive with Notion AI, connect this one.
 
 Each user must connect their own Microsoft account, even if a workspace administrator has already connected the legacy connector or approved the Microsoft app. Once you connect, Notion AI uses your personal live connection.
 
-Connect your Microsoft 365 account to read SharePoint and OneDrive files in Notion AI. Ask Notion Agent to summarize documents, analyze spreadsheets, and find the files you need. Creating and editing files is coming soon.
+Connect your Microsoft 365 account to read SharePoint and OneDrive files in Notion AI. Ask Notion Agent to summarize documents, analyze spreadsheets, and find the files you need. <!-- -->You can also ask it to create and edit files.
 
 Notion Agent retrieves files through live Microsoft tools when you need them. It can access only files that your connected Microsoft account has permission to access.
 
@@ -26,6 +28,34 @@ Notion Agent retrieves files through live Microsoft tools when you need them. It
 * Your organization may require a Microsoft administrator to approve the app.
 
 Your access follows Microsoft permissions. You can access content shared directly with you or through modern groups. For details, see [Microsoft’s guide to SharePoint permissions](https://learn.microsoft.com/en-us/sharepoint/modern-experience-sharing-permissions). Classic (legacy) groups aren’t supported.
+
+## What SharePoint content is supported?
+
+Notion AI works with documents only. Other SharePoint content isn't supported.
+
+**Supported**
+
+* Documents, like Word, Excel, PowerPoint, and PDF files
+
+* Document libraries
+
+A document doesn't need to be in a SharePoint site.
+
+**Not supported**
+
+* Conversations
+
+* Notebooks (OneNote)
+
+* Site pages
+
+* Site contents
+
+* Lists
+
+* Apps
+
+* Subsites
 
 ## How do I connect SharePoint and OneDrive?
 
@@ -51,7 +81,7 @@ If Microsoft asks for administrator approval, contact your Microsoft administrat
 
 5. Return to your chat and ask Notion Agent to find or read a SharePoint or OneDrive file.
 
-## Connect to a Custom Agent (coming soon)
+## Connect to a Custom Agent
 
 Use a Custom Agent when you want a repeatable workflow with a defined set of files. To connect:
 
@@ -59,7 +89,9 @@ Use a Custom Agent when you want a repeatable workflow with a defined set of fil
 2\. Add `SharePoint` and attach your Microsoft connection.\
 3\. Paste links to the sites, document libraries, folders or individual files the agent should use.\
 4\. Choose `Read` for each resource.\
-5\. <!-- -->Select `Publish`, then<!-- --> test the agent with a file inside the allowed resources.
+5\. Select `Publish`, then test the agent with a file inside the allowed resources.
+
+A document library can take some time to show up in the list when you choose what your Custom Agent can use. If you don't see your library yet, copy its link from SharePoint and paste it in.
 
 ## Microsoft administrator approval
 
