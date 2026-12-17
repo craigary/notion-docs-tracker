@@ -23,7 +23,7 @@ Select `Share` at the top of any page to:
 
 ## Share a page with others
 
-Sometimes you'll want to share a page with only select members of your workspace — like a meeting doc for 1:1s with your manager, or notes for a small project team. To share a page with specific people:
+Sometimes you'll want to share a page with only select members of your workspace, like a meeting doc for 1:1s with your manager, or notes for a small project team. To share a page with specific people:
 
 1. Select `Share` at the top of any page.
 
@@ -103,13 +103,43 @@ Here are the different permission levels in Notion:
 
 * `Can edit content`: This permission level is only found on **database pages**. People with this level of access can create and edit pages within the database, and edit property values for those pages. However, they will not be able to change the structure of the database and its properties, views, sorts, or filters. [Learn more about databases →](https://www.notion.com/help/category/databases)
 
-* `Can create`: This permission level is only found on **database pages** and is available on Business and Enterprise plans. People with this level of access can create new pages within the database, but can’t view or edit existing pages they haven't been individually granted access to. This is useful when you want contributors to submit entries (like IT tickets, task requests, or form responses) without being able to see or modify other people's entries.
-
 * `Can comment`: Select this level of access for people who should only have the ability to comment on a page. They won’t be able to edit or share the content.
 
 * `Can view`: People with this level of access can read the content on the page, but they won’t be able to comment, edit, or share.
 
 There are also different actions that people can take in a workspace depending on their role in the workspace. Learn more about [managing members and guests →](https://www.notion.com/help/add-members-admins-guests-and-groups#who%E2%80%99s-who-in-a-workspace)
+
+### Let people create pages in a database
+
+When you share a database, you can let someone add new pages without giving them edit access. This is useful when you want people to submit entries, like IT tickets or task requests, without seeing or changing other people's entries. This is available on Business and Enterprise plans.
+
+To let someone create pages in a database:
+
+1. Select `Share` at the top of the database.
+
+2. Open the dropdown next to the name of a person or group.
+
+3. Select `Can comment`, `Can view`, or `No access`.
+
+4. Turn on **Can also create pages** under the access level you selected.
+
+Their access level will then show as one of these:
+
+* `Can comment and create`: They can view and comment on pages in the database, and create new pages.
+
+* `Can view and create`: They can view pages in the database and create new pages.
+
+* `Can only create`: They can create new pages, but they can't view or edit existing pages unless they've been given access to those pages.
+
+If you don't see **Can also create pages**, it might be because:
+
+* You selected `Full access`, `Can edit`, or `Can edit content`. These access levels already let people create pages.
+
+* You're sharing a regular page. This option only shows up when you share a database, like a table or board.
+
+* Your workspace isn't on a Business or Enterprise plan.
+
+If your workspace moves to a plan that doesn't include this option, you'll still see it for anyone who already has it. That way, you can turn it off.
 
 ### Edit access levels
 
@@ -122,6 +152,8 @@ To change someone’s permission level for a specific page:
 2. Open the dropdown next to the name of a person, group, or teamspace with whom the page has been shared.
 
 3. Select a permission level.
+
+4. If you're sharing a database and selected `Can comment`, `Can view`, or `No access`, you can also turn on **Can also create pages**. This lets the person create new pages in the database.
 
 ## Stop sharing
 
@@ -197,7 +229,7 @@ To create a linked view of a database:
 
 4. The database you select will show up as a copy of the original, which can be filtered and sorted differently without changing the original.
 
-Because Anna only has access to her tasks via page-level access rules, she won’t be able to create new pages in the database. To allow new page creation, you’ll need to create a form.
+Because Anna only has access to her tasks via page-level access rules, she won’t be able to create new pages in the database. To allow new page creation, you can give Anna `Can only create` access to the database, or create a form.
 
 **Note:** If you’re noticing that someone is able to take actions that don’t align with the permissions you set for them, note that Notion respects the broadest level of access given to a user. For example, let's say Member A is part of a person property in your database that has `Can view` permissions to a page. Later on, you give everyone in your workspace `Full access` to the database. In this case, Member A will also get full access to the database’s pages because they are a member of your workspace.
 
@@ -249,7 +281,7 @@ Once a page is unlinked:
 
 Notion respects the **broadest level of access** given to a user. For example, let's say you give Member A `Can view` permissions to a page. Then you give everyone in your workspace `Full access`, Member A will also get full access because they are a member of your workspace.
 
-Additionally, moving a shared page to the `Private` section of your sidebar will remove everyone else's access on that page. **Note:&#x20;**&#x54;his override will only apply to the parent page — the permissions granted for any subpages will remain the same.
+Additionally, moving a shared page to the `Private` section of your sidebar will remove everyone else's access on that page. **Note:&#x20;**&#x54;his override will only apply to the parent page. The permissions granted for any subpages will remain the same.
 
 If a page is set to be accessible to `Anyone with link`, note that even those that don’t have the direct link may be able to access in certain cases including the following:
 
