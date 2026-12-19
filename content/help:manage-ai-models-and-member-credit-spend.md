@@ -85,7 +85,7 @@ One thing to watch: the new provider setting might show a provider as on, even i
 
 Requiring Auto is part of model controls, so it needs the Enterprise plan. Paid Business workspaces that already set these controls up keep access.
 
-Workspace owners can require Auto for every Notion Agent chat in the workspace. While it's on, members can't pick a model for Notion Agent. The model picker shows `Auto` and explains that your workspace requires it. This setting covers Notion Agent only.
+Workspace owners can require Auto for every Notion Agent chat in the workspace. While it's on, members can't pick a model for Notion Agent, <!-- -->unless they're in a group you allow<!-- -->. The model picker shows `Auto` and explains that your workspace requires it. This setting covers Notion Agent only.
 
 To require Auto for Notion Agent:
 
@@ -98,6 +98,26 @@ To require Auto for Notion Agent:
 4. Read the confirmation, then confirm. It explains that any chat already using another model switches to Auto, and that Custom Agents, Notion Notetaker, and Translate aren't affected.
 
 Requiring Auto doesn't change which models Auto can use. Auto still draws from the providers your workspace allows. The list of models members can choose isn't the same as the models Auto picks from.
+
+### Let specific groups choose a model
+
+When you require Auto, you can allow specific groups to choose a model. People in those groups can choose from the models your workspace allows. Everyone else stays on Auto.
+
+1. In your sidebar, go to `Settings` → `Notion AI` → `Controls`.
+
+2. Make sure **Require Auto** for Notion Agent is turned on.
+
+3. Select the groups that can choose a model.
+
+4. Select `Save`.
+
+To create or edit a group, go to `Settings` → `Members` → `Groups`.
+
+Keep in mind:
+
+* If you remove a group, its members go back to Auto unless they're in another allowed group.
+
+* When someone in an allowed group chooses a model, Notion Agent uses their Select credits. High credit consumption models use Notion credits.
 
 ## Set how many Notion credits each member can spend
 
@@ -117,6 +137,28 @@ You can set a custom limit for a single member, a whole group, or an agent, so y
 
 If you don't set a default limit, your workspace can't use purchased Notion credits once members run out of their included credits. Set a default limit to give the workspace access.
 
+## Set a default credit limit for new Custom Agents
+
+Workspace owners can set a default credit limit for new Custom Agents. This helps keep an agent’s spending within your budget, even if its owner has a higher member credit limit.
+
+1. In your sidebar, go to `Settings` → `Notion AI`.
+
+2. Open the `Credits` tab.
+
+3. Set the default credit limit for new Custom Agents.
+
+4. To change the limit for one agent, find it and set a custom limit.
+
+Keep in mind:
+
+* The default agent limit is separate from the default member limit. Changing one doesn't change the other.
+
+* Each new Custom Agent starts with the default limit. You can change an individual agent's limit at any time.
+
+* When an agent reaches its limit, it pauses and its owner gets a notification. The owner can request a higher limit.
+
+[Learn more about how credits work for Custom Agents →](https://www.notion.com/help/how-ai-credits-work-for-custom-agents)
+
 ## See who’s spending credits
 
 Workspace owners can go to `Settings` → `Notion AI` → `Usage` to see how many Notion credits each member can spend.
@@ -131,7 +173,7 @@ Workspace owners can go to `Settings` → `Notion AI` → `Usage` to see how man
 
   `Restricted models` and can't be selected. If a model isn't listed at all, its provider may be turned off. Ask a workspace owner.
 
-* If your workspace requires Auto for Notion Agent, the picker shows `Auto` and you can't choose another model. Ask a workspace admin if you need to pick a model.
+* If your workspace requires Auto for Notion Agent, the picker shows `Auto` and you can't choose another model, <!-- -->unless you're in a group that's allowed to choose a model. If you need to pick a model, ask a workspace owner to add you to an allowed group.
 
 * When you choose a high credit consumption model in [Notion Agent](https://www.notion.com/help/notion-agent), it uses [Notion credits](https://www.notion.com/help/what-are-notion-credits), not your [Select credits](https://www.notion.com/help/standard-select-and-notion-credits-eligible-features).
 
@@ -194,3 +236,8 @@ A workspace owner may have restricted that model's provider for your whole works
 ### I hid a model. Why is Auto still using it?
 
 Hiding a model only stops people from picking it by hand. Auto can still use it on its own. To keep Auto from using a provider at all, restrict the provider instead.
+
+
+### Why can my teammate choose a model when I can't?
+
+Your workspace requires Auto for Notion Agent, and your teammate may be in a group that can choose a model. If you want to choose a model too, ask a workspace owner to add you to an allowed group.

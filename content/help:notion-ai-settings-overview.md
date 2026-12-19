@@ -11,7 +11,7 @@ categoryKey: "category:notion-ai"
 
 Use Notion AI settings to manage how your workspace uses [Notion Agent](https://www.notion.com/help/notion-agent) and [Custom Agents](https://www.notion.com/help/custom-agents). Manage model controls, credit balances and limits, usage, connected apps, and AI insights in one place.
 
-This article is for workspace owners on the Business or Enterprise plan. If you're a member, read [Manage your AI credits](https://www.notion.com/help/manage-your-ai-credits) instead.
+This article is for workspace owners on the Business or Enterprise plan. If you're a member, read [Manage your credits](https://www.notion.com/help/manage-your-ai-credits) instead.
 
 ## Before you start
 
@@ -37,13 +37,13 @@ See how your workspace uses credits by month, day, credit type (Standard, Select
 
 ### Controls
 
-Choose which model providers and models people can use with [Notion Agent](https://www.notion.com/help/notion-agent) and Custom Agents. Set the default model for new Custom Agents, and choose who can create agents: everyone, workspace owners only, or selected members and groups. Restricting a model provider changes the quality and efficiency of Auto. Learn more about [restricting a model provider for your workspace →](https://www.notion.com/help/manage-ai-models-and-member-credit-spend#restrict-a-model-provider-for-your-workspace)
+Choose which model providers and models people can use with [Notion Agent](https://www.notion.com/help/notion-agent) and Custom Agents. Set the default model for new Custom Agents, and choose who can create agents: everyone, workspace owners only, or selected members and groups. You can also require Auto for Notion Agent, and let specific groups keep choosing a model. Restricting a model provider changes the quality and efficiency of Auto. Learn more about [restricting a model provider for your workspace →](https://www.notion.com/help/manage-ai-models-and-member-credit-spend#restrict-a-model-provider-for-your-workspace)
 
-**Note**: Choosing which model providers and models people can use, and setting the default model, requires the Enterprise plan. Paid Business workspaces that already set up these controls keep access. Choosing who can create agents isn't part of this and is set separately.
+**Note**: Choosing which model providers and models people can use, setting the default model, <!-- -->and requiring Auto for Notion Agent <!-- -->requires the Enterprise plan. Paid Business workspaces that already set up these controls keep access. Choosing who can create agents isn't part of this and is set separately.
 
 ### Credits
 
-See each credit type's balance, reset date, and expiration date. Buy more Notion credits, and set default or custom credit limits for members, groups, and agents. You can also choose `No limit` to remove an individual limit, and choose members to help manage and review credit requests.
+See the balance, reset date, and expiration date for each credit type. Buy Notion credits and set default or custom limits for members, groups, and agents. You can also set a separate default limit for new Custom Agents. This limit doesn’t affect the default limit for members. Choose `No limit` to remove an individual limit, or choose members to help manage and review credit requests.
 
 ### Usage
 
@@ -57,12 +57,6 @@ See which apps your workspace can connect to Notion AI and which apps are alread
 
 Your own credit usage breakdown and personalization settings, plus a list of the agents you own. All members have this tab.
 
-### Insights
-
-**Insights is temporarily paused.&#x20;**&#x49;nsights help you understand how your team uses AI. This page is disabled for now, so use cases and conversation counts aren't available. Check back soon.
-
-![Insights](https://images.ctfassets.net/spoqsaf9291f/5vSoI5XWk8em4VyegvewC7/ea6e5af100da52f5777e5b1379755867/8d582bb1-0988-45b8-9b7a-1737c5c3d5c3.png)
-
 ## Review requests for more credits
 
 When a member or an agent needs more Notion credits, they can send a request instead of waiting on the default limit. Go to `Settings` → `Requests` to review, approve, or decline requests for workspace credits, Custom Agent funding, and higher limits. Learn more in [Review requests for Notion credits →](https://www.notion.com/help/review-requests-for-notion-credits)
@@ -75,9 +69,11 @@ When a member or an agent needs more Notion credits, they can send a request ins
 
 * On a mobile device, use the `Me` tab to check your own credits. Workspace-wide tabs like `Overview` and `Usage`, buying credits, and setting limits need the desktop app or a browser.
 
-**Note**: The model controls on the Controls tab (restricting models and providers and setting the default model) require the Enterprise plan. Paid Business workspaces that already set up these controls keep access.
+**Note**:
 
-**Note**: Only workspace owners can review and approve credit requests, and they can route requests to a chosen group instead of handling them alone. Learn how to [review requests for Notion credits →](https://www.notion.com/help/review-requests-for-notion-credits)
+* The model controls on the Controls tab (restricting models and providers and setting the default model) require the Enterprise plan. Paid Business workspaces that already set up these controls keep access.
+
+* Only workspace owners can review and approve credit requests, and they can route requests to a chosen group instead of handling them alone. Learn how to [review requests for Notion credits →](https://www.notion.com/help/review-requests-for-notion-credits)
 
 ## Best practices for handling credit requests
 

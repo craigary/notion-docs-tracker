@@ -13,13 +13,13 @@ coverImage: "https://images.ctfassets.net/spoqsaf9291f/2HM5BPlsww5fF5gJDpI71B/94
 5 help:synced-databases-legacy
 6 help:connected-properties
 7 help:slack
-8 help:salesforce
+8 help:connect-asana
 9 help:jira
-10 help:connect-gitlab
-11 help:sync-data-from-other-tools-to-notion
-12 help:github
-13 help:connect-asana
-14 help:microsoft-teams-notifications
+10 help:github
+11 help:microsoft-teams-notifications
+12 help:salesforce
+13 help:sync-data-from-other-tools-to-notion
+14 help:connect-gitlab
 
 ## Video
 

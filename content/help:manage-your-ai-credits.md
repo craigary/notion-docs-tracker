@@ -1,5 +1,5 @@
 ---
-title: "Manage your AI credits"
+title: "Manage your credits"
 emoji: null
 description: "Learn how the Standard and Select credit allowances included with Business and Enterprise plans work, how to track your usage, and how Notion credits can keep your team working. "
 url: "https://www.notion.com/help/manage-your-ai-credits"
@@ -78,6 +78,18 @@ You can see how much of your Standard and Select allowances you’ve used, how m
 On your mobile phone, you can open your Notion AI settings to check your own credits. Buying credits and the workspace usage dashboard aren't available in the mobile app.
 
 Notion also alerts you in Notion Agent chat when your Standard or Select credits are running low or have run out, so you have time to adjust.
+
+## See which chats used your credits
+
+To see how many credits each of your Notion Agent chats has used, open Insights:
+
+1. In your sidebar, go to the **Chats** section.
+
+2. Select `•••`, then select `Insights`.
+
+Insights shows each chat’s lifetime credit total, not just the credits it used during the billing period you selected. If you last updated a chat during that period, its total can include credits from before the period.
+
+Learn more about [seeing credit usage for your agent chats →](https://www.notion.com/help/see-credit-usage-for-your-agent-chats)
 
 ## What happens when your credits run out
 

@@ -29,7 +29,7 @@ Admins can monitor credit usage so spend stays predictable. Admins have several 
 
 * **Visibility:&#x20;**&#x54;rack usage and trends in the Notion usage page.
 
-* **Guardrails:&#x20;**&#x44;ecide who can create agents (and set limits). Set a credit limit for each member.
+* **Guardrails:&#x20;**&#x44;ecide who can create agents (and set limits). Set a credit limit for each member. <!-- -->Set a default credit limit for new Custom Agents.
 
 * **Control:&#x20;**&#x50;ause or switch off agents anytime to stop usage while you investigate or make changes. Turn high credit consumption models off for the workspace.
 
@@ -45,7 +45,9 @@ High credit consumption models which spend credits show up the same way. When a 
 
 ## 2. Set guardrails to prevent surprises
 
-Set credit limits for individual Custom Agents so they pause when they hit a threshold. In some cases, an agent may go over the limit in order to complete an ongoing task. If a task is already running when it hits the cap, we let it finish before stopping new usage.
+Set a credit limit for each Custom Agent so it pauses when it reaches the limit. If a task is already running, the agent may go over the limit to finish it before stopping new usage.
+
+You can also set a default credit limit for new Custom Agents, so each new agent starts with a limit. This default is separate from member credit limits, and you can change the limit for any agent. [Learn how to set a default credit limit for new Custom Agents →](https://www.notion.com/help/manage-ai-models-and-member-credit-spend)
 
 If you're a workspace owner on a Business or Enterprise plan, you can set a credit limit on a Custom Agent even if it isn't shared with you, including a private agent.
 

@@ -117,7 +117,7 @@ Memories are off by default for each Custom Agent. Anyone with `Can edit` or `Fu
 
 You can duplicate a Custom Agent to create a private copy you can adapt for your own workflow. The duplicate is private by default. Only you have access until you share it.
 
-When you duplicate a Custom Agent, Notion checks your own permissions — not the original agent’s — to decide what the duplicate includes:
+When you duplicate a Custom Agent, Notion checks your own permissions (n<!-- -->ot the original agent's) <!-- -->to decide what the duplicate includes:
 
 * **Resources (pages, databases):&#x20;**&#x4F;nly resources you have access to are kept. Resources you can’t access are dropped from the duplicate.
 
@@ -129,7 +129,7 @@ When you duplicate a Custom Agent, Notion checks your own permissions — not th
 
 ## Multiple users can collaborate to build and maintain a Custom Agent
 
-For integrations, Notion validates that anyone configuring the agent has access to the resource they're editing. For example, if you set up a Slack channel that only you can access, other editors can't edit or view that resource—they can only delete it or set up a new one.
+For integrations, Notion validates that anyone configuring the agent has access to the resource they're editing. For example, if you set up a Slack channel that only you can access, other editors can't edit or view that resource. They can only delete it or set up a new one.
 
 ## Guest and restricted member access
 
@@ -161,7 +161,7 @@ Owners can view credit usage, set a credit limit, and pause a Custom Agent they 
 
 On the Enterprise Plan, admins can also manage Custom Agents from their own tools using the [Admin API](https://www.notion.com/help/manage-custom-agents-with-the-admin-api). See the Admin API section below.
 
-In `Settings` → `Notion AI`, admins on Business and Enterprise plans can review and manage agent spend for the workspace. The `Overview` tab lists each agent with its owner, type, model, runs, and credits used, and you can change the model an agent uses right from that table. To set credit limits, open the `Credits` tab, where you can set a limit for one agent or a default for all of them.
+In `Settings` → `Notion AI`, admins on Business and Enterprise plans can review and manage agent spend for the workspace. The `Overview` tab lists each agent with its owner, type, model, runs, and credits used, and you can change the model an agent uses right from that table. To set credit limits, open the `Credits` tab, where you can set a limit for one agent or a default for new Custom Agents. <!-- -->The default is separate from member credit limits, and you can still change the limit for any single agent.
 
 For a tour of these tabs, see [Notion AI settings overview →](https://www.notion.com/help/notion-ai-settings-overview)
 

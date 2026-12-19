@@ -1,5 +1,5 @@
 ---
-title: "How AI credits work for Custom Agents"
+title: "How credits work for Custom Agents"
 emoji: null
 description: "Learn which type of credits a Custom Agent uses, who pays when you share one, and how workspace owners can fund an agent with Notion credits."
 url: "https://www.notion.com/help/how-ai-credits-work-for-custom-agents"
@@ -9,7 +9,7 @@ category: "Notion credits"
 categoryKey: "category:notion-credits"
 ---
 
-Business and Enterprise plans include two kinds of AI credits for each member: Standard credits and Select credits. By default, a [Custom Agent](https://www.notion.com/help/custom-agents) uses its owner’s Select credits, even when other people use it. A workspace admin can instead fund an agent with a monthly budget of [Notion credits](https://www.notion.com/help/category/notion-credits), and can set budgets and spending controls for each agent.
+Business and Enterprise plans include two kinds of credits for each member: Standard credits and Select credits. By default, a [Custom Agent](https://www.notion.com/help/custom-agents) uses its owner’s Select credits, even when other people use it. A workspace admin can instead fund an agent with a monthly budget of [Notion credits](https://www.notion.com/help/category/notion-credits), and can set budgets and spending controls for each agent. <!-- -->On the Enterprise plan, workspace owners can also set a credit source policy for all Custom Agents in their workspace.
 
 Learn more about [how Standard and Select credits work →](https://www.notion.com/help/manage-your-ai-credits)
 
@@ -24,6 +24,8 @@ Admins can also [switch an agent to draw directly from the workspace’s Notion 
 A shared Custom Agent uses the owner’s [Select credits](https://www.notion.com/help/manage-your-ai-credits) by default. The owner can set a spending cap for each agent, so one agent can’t use up all their credits.
 
 Workspace owners can also [switch an agent to draw directly from the workspace’s Notion credits](https://www.notion.com/help/how-ai-credits-work-for-custom-agents#for-admins-fund-&-control-custom-agent-spending) at any time.
+
+If your workspace has a credit source policy, it determines which credits a shared Custom Agent uses.
 
 ## What happens when a workspace has no Notion credits
 
@@ -61,7 +63,7 @@ If you own a Custom Agent, you can ask a workspace owner to fund it with Notion 
 
 Enter the monthly budget you recommend. The workspace owner will review your request and approve or deny it. The agent will use workspace credits only after a workspace owner approves the request.
 
-## For owners: fund & control Custom Agent spending
+## For workspace owners: fund & control Custom Agent spending
 
 Workspace owners can:
 
@@ -73,6 +75,10 @@ Workspace owners can:
 
 * Set a Notion credit limit for a member, which caps how many Notion credits that person’s agents can spend.
 
+* Set a default credit limit for new Custom Agents. Each new agent starts with this limit. You can raise or lower the limit for any agent.
+
+This limit is separate from member credit limits. Changing a member's limit won't change an agent's limit. When an agent reaches its limit, it pauses and its owner gets a notification. The owner can ask a workspace owner for a higher limit. [Learn how to set a default credit limit for new Custom Agents →](https://www.notion.com/help/manage-ai-models-and-member-credit-spend)
+
 If you’re a workspace owner, you can bypass a member’s credit pool and fund a Custom Agent directly with Notion credits. We recommend this path for Custom Agents your entire workspace uses:
 
 1. Open the Custom Agent.
@@ -83,12 +89,42 @@ If you’re a workspace owner, you can bypass a member’s credit pool and fund 
 
 If you're a workspace owner on a Business or Enterprise plan, you can set a credit limit and pause a Custom Agent even if it isn't shared with you, including a private agent built by someone else.
 
+## For Enterprise workspace owners: choose a credit source for Custom Agents
+
+On the Enterprise plan, workspace owners can set a credit source policy for Custom Agents. Choose a default for new agents, or require one credit source for every agent.
+
+To set a policy:
+
+1. Go to `Settings` → `Notion AI` in your sidebar.
+
+2. Open the `Credits` tab.
+
+3. Select `Agent credit limits`.
+
+4. Find **Custom Agent credit source** and choose an option:
+
+   * `No workspace policy`: Each agent's owner chooses its credit source.
+
+   * `Default to workspace budget`: New agents use the workspace budget by default, but their owners can change the source. Existing agents don't change.
+
+   * `Require workspace budget`: All agents use the workspace budget, including existing, new, and duplicated agents. Owners can't change the source.
+
+   * `Require owner's Select credits`: All agents use their owners' Select credits, including existing agents. Owners can't change the source.
+
+When a policy requires a credit source, owners can see the source in their agent's settings but can't change it.
+
+Keep in mind:
+
+* A required source also applies to existing agents. If you later select `No workspace policy`, those agents stay on the source they were switched to. Their owners can then change it.
+
+* With `Require workspace budget`, agents use your workspace's Notion credits. If the workspace runs out of credits, those agents pause.
+
 
 ## FAQs
 
 ### Who pays for a Custom Agent I share with my team?
 
-You do, by default. A Custom Agent uses its owner's [Select credits](https://www.notion.com/help/manage-your-ai-credits), even when other workspace members use it. A workspace owner can switch it to run on your workspace's [Notion credits](https://www.notion.com/help/category/notion-credits) instead.
+You do, by default. A Custom Agent uses its owner's [Select credits](https://www.notion.com/help/manage-your-ai-credits), even when other workspace members use it. A workspace owner can switch it to run on your workspace's [Notion credits](https://www.notion.com/help/category/notion-credits) instead. <!-- -->On the Enterprise plan, a workspace owner can also set a credit source policy that applies to every agent.
 
 
 ### What happens when my Select credits run out?
@@ -111,3 +147,13 @@ You may have reached your [Notion credit](https://www.notion.com/help/category/n
 ### Can I set a budget for a single Custom Agent?
 
 Yes. You can set a spending cap for each agent, so one agent can't use up all your credits.
+
+
+### Why can't I change my agent's credit source?
+
+Your workspace requires one credit source for all Custom Agents. You can see the source in your agent's settings, but you can't change it. Workspace owners on the Enterprise plan manage this policy.
+
+
+### Why did my agent's credit source change?
+
+A workspace owner set a policy that requires one credit source for all Custom Agents. Existing agents switch to that source when the policy is set.
