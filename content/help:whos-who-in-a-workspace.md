@@ -1,7 +1,7 @@
 ---
-title: "Who’s who in a workspace"
+title: "Understand members vs. guests: roles & access in a workspace"
 emoji: null
-description: "Learn about the different kinds of people in a workspace."
+description: "Learn the difference between members, restricted members, guests, temporary members, and admins in a Notion workspace, and what each role can access."
 url: "https://www.notion.com/help/whos-who-in-a-workspace"
 key: "help:whos-who-in-a-workspace"
 coverImage: null
@@ -9,7 +9,7 @@ category: "Sharing & permissions"
 categoryKey: "category:sharing-and-collaboration"
 ---
 
-A Notion workspace can have several types of users or roles:
+A Notion workspace can include members, restricted members, guests, temporary members, and admins. Each role has a different level of access. These are the roles:
 
 * Members
 
@@ -25,7 +25,7 @@ A Notion workspace can have several types of users or roles:
 
 * (Enterprise Plan only) Organization owners
 
-Read on to learn more about each type of user.
+Here's what each one can do.
 
 ## Members
 
@@ -85,7 +85,7 @@ Guests are individuals **external to your company or organization** who you invi
 
 * Friends, family, or mentors that you want to have contribute to or review your work.
 
-People who use your company's email address will join as members, not guests, even if you share a single page with them. Choose the `Restricted member` role when someone needs access to only part of your workspace.
+People who use your company's email address need to be members, not guests, even if you share a single page with them. Choose the `Restricted member` role when someone needs access to only part of your workspace.
 
 Guests are for people outside your company. If a coworker on your company domain still has guest access, add them as a member. Learn how in [manage members & guests →](https://www.notion.com/help/add-members-admins-guests-and-groups)
 

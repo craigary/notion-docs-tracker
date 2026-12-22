@@ -233,7 +233,7 @@ If you're on the Business or Enterprise Plan, you can set up SAML SSO for your w
 Only Workspace owners can access these workspace settings. If you navigate to the Members tab, you'll see whether you're a guest, member, Membership admin, or Workspace owner in the workspace. Ask a Workspace owner to upgrade your membership status if necessary.
 
 
-### I'm trying to add a new domain to the Allowed Email Domains setting, but it won't let me.
+### I'm trying to add a new domain to the allowed email domains setting, but it won't let me.
 
 New allowed domains are restricted to the email domains of the members of that workspace. To add a domain that isn't available, someone with an email address from that domain will have to join the workspace.
 

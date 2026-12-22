@@ -9,7 +9,7 @@ category: "Custom Agents"
 categoryKey: "category:custom-agents"
 ---
 
-MCP (Model Context Protocol) connections let your Custom Agent securely connect to external apps. With MCP connections, your agent can read information and take actions using pre-configured connections with apps like Linear, Ramp, Figma, and more—or connect to any app by setting up custom MCP connections.
+MCP (Model Context Protocol) connections let your Custom Agent securely connect to external apps. With MCP connections, your agent can read information and take actions using pre-configured connections with apps like Linear, Ramp, Figma, and more. You can connect to any app by setting up custom MCP connections.
 
 **Note:** MCP connections are available on Business and Enterprise plans only.
 
@@ -79,7 +79,7 @@ You can connect to the following apps without any additional configuration:
 
 1. Open your Custom Agent's `Settings`.
 
-2. Go to `Tools & Access`.
+2. Go to `Tools & access`.
 
 3. Click `Add connection` → `Add`.
 
@@ -129,7 +129,7 @@ To add a custom MCP to a Custom Agent:
 
 1. Open your Custom Agent’s `Settings`.
 
-2. Go to `Tools & Access`.
+2. Go to `Tools & access`.
 
 3. Click `Add connection` → `Custom MCP server`.
 
@@ -155,7 +155,7 @@ Some OAuth servers don't support [dynamic client registration (DCR)](https://mod
 
 ## Managing available tools
 
-You can decide how a Custom Agent should use an MCP connection in your agent’s `Settings` under `Tools & Access`. Expand the MCP connection entry to see available tools and determine how they run. Tools can be enabled or disabled using the adjacent toggle.
+You can decide how a Custom Agent should use an MCP connection in your agent’s `Settings` under `Tools & access`. Expand the MCP connection entry to see available tools and determine how they run. Tools can be enabled or disabled using the adjacent toggle.
 
 Read and write tools
 
@@ -175,7 +175,7 @@ Run automatically or always ask
 
 1. Open your agent’s `Settings`.
 
-2. Go to `Tools & Access`.
+2. Go to `Tools & access`.
 
 3. Find the MCP connection and click `Disconnect`.
 
@@ -183,15 +183,15 @@ Run automatically or always ask
 
 5. Always test your agent after making changes. You can reconnect at any time by authenticating again.
 
-**Note:** If you remove a connection, the agent can no longer access that service and scheduled runs that depend on that server may fail. <!-- -->Your agent’s workflows might break as soon as you disconnect. You can reconnect at any time by authenticating again.
+**Note:** If you remove a connection, the agent can no longer access that service and scheduled runs that depend on that server may fail. Your agent’s workflows might break as soon as you disconnect. You can reconnect at any time by authenticating again.
 
 ## Permissions and security for MCP connections
 
 MCP connections respect the user permission levels set on your Custom Agent. Here’s what each permission level can do with MCP-connected tools.
 
-## Full Access & Can Edit permissions
+## Full access & Can edit permissions
 
-Users with Full Access and Can Edit permissions to a Custom Agent can:
+Users with Full access and Can edit permissions to a Custom Agent can:
 
 * Add new MCP connections to the Custom Agent.
 
@@ -203,11 +203,13 @@ Users with Full Access and Can Edit permissions to a Custom Agent can:
 
 * Reconnect or update the MCP server credentials.
 
-And for MCP connections they set up, users with Full Access and Can Edit permissions can:
+And for MCP connections they set up, users with Full access and Can edit permissions can:
 
 * Configure which tools are enabled or disabled and change tool execution settings (run automatically vs. always ask)
 
-**Note:** Once an MCP connection is established, only the person who authenticates the MCP connection can configure and update tool settings - even if others have Full Access or Can Edit permissions to the Custom Agent. The agent uses that person’s credentials and permissions when accessing the external service.
+HC: Once an MCP connection is established, only the person who authenticates the MCP connection can configure and update tool settings
+
+**Note:** Once an MCP connection is established, only the person who authenticates the MCP connection can configure and update tool settings, even if others have Full access or Can edit permissions to the Custom Agent. The agent uses that person’s credentials and permissions when accessing the external service.
 
 ## Can view & interact
 

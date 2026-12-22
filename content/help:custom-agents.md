@@ -401,11 +401,11 @@ When shared, agents can appear in the sidebar under an Agents section, in search
 
 Agents use a simplified set of permission levels:
 
-* `Full Access`**&#x20;**&#x55;sers with `Full Access` permissions to an agent can configure instructions, triggers, access, and models, view and manage activity logs, and run or interact with the agent.
+* `Full access`**&#x20;**&#x55;sers with `Full access` permissions to an agent can configure instructions, triggers, access, and models, view and manage activity logs, and run or interact with the agent.
 
-* `Can Edit`**&#x20;**&#x55;sers with `Can Edit` permissions to an agent can modify instructions and configuration and review activity.
+* `Can edit`**&#x20;**&#x55;sers with `Can Edit` permissions to an agent can modify instructions and configuration and review activity.
 
-* `Can View and Interact`**&#x20;**&#x55;sers with `Can View and Interact `permissions to an agent ca&#x6E;**&#x20;**&#x72;un the agent and chat with it and view the Settings page (Triggers, Instructions, Tools & Access) in read-only mode. They cannot edit or share the agent.
+* `Can view and interact`**&#x20;**&#x55;sers with `Can View and Interact `permissions to an agent ca&#x6E;**&#x20;**&#x72;un the agent and chat with it and view the Settings page (Triggers, Instructions, Tools & Access) in read-only mode. They cannot edit or share the agent.
 
 Users without access may still trigger or interact with agents configured to respond to events like Slack messages in accessible channels.
 
@@ -437,13 +437,13 @@ Once your Custom Agent is built, it will appear in the sidebar. Every Custom Age
 
    * Useful for testing new instructions, asking the agent to run one-off tasks, and iterating on behavior.
 
-2. `Activity` A log of every agent run visible for users with `Full Access`.
+2. `Activity` A log of every agent run visible for users with `Full access`.
 
    * Logs include what triggered the run, actions taken, and any errors or failures.
 
 3. `Settings` The control center for the agent.
 
-   * The Settings panel includes Agent `Instructions`, `Triggers`, access permissions, and model selection.
+   * The Settings panel includes agent `Instructions`, `Triggers`, access permissions, and model selection.
 
 Treat configuration as a conversation. Use Custom Agent **Chat** to test, debug, and iterate on your instructions. Ask the agent to run one-off tasks, provide context on errors, and test different scenarios.
 
@@ -648,7 +648,7 @@ If you want to avoid this, you can always turn off the typing indicator in the S
 
 * For each agent:
 
-  * The creator decides who can access it and at what level (`Full access`, `Can edit`, `Can interact`).
+  * The creator decides who can access it and at what level (`Full access`, `Can edit`, `Can view and interact`).
 
   * In Slack, anyone in a channel can see messages posted by that channel's agents.
 

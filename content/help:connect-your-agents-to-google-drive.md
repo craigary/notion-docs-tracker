@@ -69,7 +69,7 @@ Your Google account is now connected to Notion. You can add Google Drive to any 
 
 5. Select `Publish`.
 
-Once you’re connected, you can choose exactly what your agent can access. In the agent’s **Tools & Access** settings, pick the specific Drive files or folders you want the agent to be able to view and/or edit.
+Once you’re connected, you can choose exactly what your agent can access. In the agent’s **Tools & access** settings, pick the specific Drive files or folders you want the agent to be able to view and/or edit. Choose **Read & write** for any file or folder you want the agent to edit.
 
 To ensure the highest quality, mention Google Drive in your Custom Agent’s instructions or in your prompt to Notion Agent when you want it to search or update Drive files.
 

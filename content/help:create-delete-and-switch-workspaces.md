@@ -113,7 +113,7 @@ When you move top-level pages, all their sub-pages go with them. They'll appear 
 
 ### I clicked the Join or create workspace button, but it will only let me create a workspace. How do I join a workspace?
 
-You can only join a workspace via the `Join or create workspace` button if that workspace has the `Allowed Email Domains` setting enabled to allow users with your email domain join the workspace automatically.
+You can only join a workspace via the `Join or create workspace` button if that workspace has the `Allowed email domains` setting enabled to allow users with your email domain join the workspace automatically.
 
 Otherwise, you'll need to ask an admin from the workspace to send you an invite.
 

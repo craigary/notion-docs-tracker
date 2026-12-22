@@ -25,7 +25,7 @@ Custom Agents have two types of permissions that work together:
 
 2. **Who can access the agent:&#x20;**&#x54;he people you share the agent with and what they can do with it.
 
-**Note:&#x20;**&#x43;ustom Agents have their own permissions. When you share a Custom Agent, you're giving your team access to everything the agent can see. Agent users can retrieve information from resources they lack access to, or make edits if the agent has read and write permissions to those resources.
+**Note:&#x20;**&#x43;ustom Agents have their own permissions. When you share a Custom Agent, you're giving your team access to everything the agent can see. Agent users can retrieve information from resources they lack access to, or make edits if the agent has read and write permissions to those resources. For connected apps like Slack or Google Drive, that's the `Read & write` access option.
 
 Learn how to monitor Custom Agents usage with the [Notion credits dashboard](https://www.notion.com/help/notion-credits-dashboard).
 
@@ -43,7 +43,7 @@ This empowers department leads to make informed decisions faster. They can ask B
 
 ## What your Custom Agent can access
 
-When you create a Custom Agent, you explicitly choose what it can access in the **Tools and Access** settings. Custom Agents can access:
+When you create a Custom Agent, you explicitly choose what it can access in the **Tools and access** settings. Custom Agents can access:
 
 * **Notion pages and databases&#x20;**- Select specific pages or databases.
 
@@ -63,9 +63,9 @@ This also includes database row permissions. A Custom Agent responds using *the 
 
 * To grant **view access&#x20;**&#x74;o a Notion resource, you must have at least view access on that resource.
 
-* To grant any **greater level of access&#x20;**&#x62;eyond view, you must have **Full Access&#x20;**&#x74;o share that resource.
+* To grant any **greater level of access&#x20;**&#x62;eyond view, you must have **Full access&#x20;**&#x74;o share that resource.
 
-**Note:&#x20;**&#x47;ive agents access to only the specific resources they need for their job. Avoid granting workspace-wide access. There isn’t a way to grant higher than “Can View” to all pages in a workspace.
+**Note:&#x20;**&#x47;ive agents access to only the specific resources they need for their job. Avoid granting workspace-wide access. There isn’t a way to grant higher than “Can view” to all pages in a workspace.
 
 ## Who can access your Custom Agent and its resources
 
@@ -117,7 +117,7 @@ Memories are off by default for each Custom Agent. Anyone with `Can edit` or `Fu
 
 You can duplicate a Custom Agent to create a private copy you can adapt for your own workflow. The duplicate is private by default. Only you have access until you share it.
 
-When you duplicate a Custom Agent, Notion checks your own permissions (n<!-- -->ot the original agent's) <!-- -->to decide what the duplicate includes:
+When you duplicate a Custom Agent, Notion checks your own permissions, not the original agent's, to decide what the duplicate includes:
 
 * **Resources (pages, databases):&#x20;**&#x4F;nly resources you have access to are kept. Resources you can’t access are dropped from the duplicate.
 
@@ -125,7 +125,7 @@ When you duplicate a Custom Agent, Notion checks your own permissions (n<!-- -->
 
 * **Tools like Slack:** Not carried over automatically. You’ll need to re-authenticate any third-party connections on the duplicate.
 
-* **Instructions:** Cloned as a new page. References to pages you can’t access appear as no-access chips and are not added to the duplicate’s Tools and Access.
+* **Instructions:** Cloned as a new page. References to pages you can’t access appear as no-access chips and are not added to the duplicate’s Tools and access.
 
 ## Multiple users can collaborate to build and maintain a Custom Agent
 
@@ -149,7 +149,7 @@ For integrations, Notion validates that anyone configuring the agent has access 
 
 * Ask questions and receive answers based on what the agent can access.
 
-**Note:&#x20;**&#x42;efore sharing widely, review what resources your agent accesses in Tools and Access and consider whether everyone you’re sharing with should see that information.
+**Note:&#x20;**&#x42;efore sharing widely, review what resources your agent accesses in Tools and access and consider whether everyone you’re sharing with should see that information.
 
 ## Workspace admin controls
 
@@ -161,7 +161,7 @@ Owners can view credit usage, set a credit limit, and pause a Custom Agent they 
 
 On the Enterprise Plan, admins can also manage Custom Agents from their own tools using the [Admin API](https://www.notion.com/help/manage-custom-agents-with-the-admin-api). See the Admin API section below.
 
-In `Settings` → `Notion AI`, admins on Business and Enterprise plans can review and manage agent spend for the workspace. The `Overview` tab lists each agent with its owner, type, model, runs, and credits used, and you can change the model an agent uses right from that table. To set credit limits, open the `Credits` tab, where you can set a limit for one agent or a default for new Custom Agents. <!-- -->The default is separate from member credit limits, and you can still change the limit for any single agent.
+In `Settings` → `Notion AI`, admins on Business and Enterprise plans can review and manage agent spend for the workspace. The `Overview` tab lists each agent with its owner, type, model, runs, and credits used, and you can change the model an agent uses right from that table. To set credit limits, open the `Credits` tab, where you can set a limit for one agent or a default for new Custom Agents. The default is separate from member credit limits, and you can still change the limit for any single agent.
 
 For a tour of these tabs, see [Notion AI settings overview →](https://www.notion.com/help/notion-ai-settings-overview)
 
@@ -264,7 +264,7 @@ The Admin API is helpful when you manage many agents or want to bring usage data
 
 ### What's the difference between Custom Agents and Notion AI?
 
-**Notion AI** acts as you—it respects your personal permissions and only sees what you can see.
+**Notion AI** acts as you. It respects your personal permissions and only sees what you can see.
 
 **Custom Agents** act as specialized team members with their own permissions. They have access to specific resources you grant them, and anyone who uses the agent can benefit from that access.
 
@@ -296,9 +296,9 @@ To view an agent's settings, open the Custom Agent page, go to the **Settings** 
 
 ### What if I accidentally give an agent too much access?
 
-You can remove resources from an agent's **Tools and Access** settings at any time. The changes take effect immediately.
+You can remove resources from an agent's **Tools and access** settings at any time. The changes take effect immediately.
 
-**If you own a page or database:** Remove the agent from that resource directly through the share menu—even if you don't have access to the agent itself.
+**If you own a page or database:** Remove the agent from that resource directly through the share menu, even if you don't have access to the agent itself.
 
 **If you're an Enterprise workspace owner:** Use the Agent Directory to modify any agent's permissions, even if you didn't create it.
 

@@ -15,7 +15,7 @@ The older SharePoint and OneDrive connector no longer works. To keep using Share
 
 Each user must connect their own Microsoft account, even if a workspace administrator has already connected the legacy connector or approved the Microsoft app. Once you connect, Notion AI uses your personal live connection.
 
-Connect your Microsoft 365 account to read SharePoint and OneDrive files in Notion AI. Ask Notion Agent to summarize documents, analyze spreadsheets, and find the files you need. <!-- -->You can also ask it to create and edit files.
+Connect your Microsoft 365 account to read SharePoint and OneDrive files in Notion AI. Ask Notion Agent to summarize documents, analyze spreadsheets, and find the files you need. You can also ask it to create and edit files.
 
 Notion Agent retrieves files through live Microsoft tools when you need them. It can access only files that your connected Microsoft account has permission to access.
 
@@ -88,7 +88,7 @@ Use a Custom Agent when you want a repeatable workflow with a defined set of fil
 1\. Open the Custom Agent’s settings and go to `Tools & access`.\
 2\. Add `SharePoint` and attach your Microsoft connection.\
 3\. Paste links to the sites, document libraries, folders or individual files the agent should use.\
-4\. Choose `Read` for each resource.\
+4\. Choose an access level for each resource. Pick `Read & write` if the agent needs to create or edit files.\
 5\. Select `Publish`, then test the agent with a file inside the allowed resources.
 
 A document library can take some time to show up in the list when you choose what your Custom Agent can use. If you don't see your library yet, copy its link from SharePoint and paste it in.
@@ -169,12 +169,12 @@ If you have the file’s link, provide it directly to the agent. Live access doe
 
 First, check that you connected the Microsoft account that can open the file, then try providing the file’s direct link. Also check that the file type and size are supported.
 
-For a Custom Agent, make sure the file is inside a resource configured in `Tools & access` and that the attached connection can still access it. A read-only grant allows reading but not writing.
+For a Custom Agent, make sure the file is inside a resource configured in `Tools & access` and that the attached connection can still access it. A read-only grant allows reading but not writing. To let the agent create or edit files, choose `Read & write` for that resource.
 
 
 ### Can I choose which files a Custom Agent can access?
 
-Yes. Configure individual files, folders, document libraries or sites in `Tools & access`, and choose the allowed actions for each resource. These settings restrict the agent even when the connected Microsoft account has broader access.
+Yes. Configure individual files, folders, document libraries or sites in `Tools & access`, and choose an access level, like `Read & write`, for each resource. These settings restrict the agent even when the connected Microsoft account has broader access.
 
 
 ### Does a SharePoint connection give the agent more access to Notion?
