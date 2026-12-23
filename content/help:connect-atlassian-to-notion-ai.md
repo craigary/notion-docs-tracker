@@ -22,6 +22,7 @@ The Atlassian connection replaces the original Jira AI Connector, which is built
 | **Who connects**                                 | Each person connects their own Atlassian account                                        |
 | ------------------------------------------------ | --------------------------------------------------------------------------------------- |
 | **Atlassian products**                           | Jira, Confluence, Bitbucket Cloud, Loom, Compass                                        |
+| **Atlassian sites**                              | One connection can include more than one site in the same Atlassian organization        |
 | **What it can do**                               | Read, search, create, and update across Jira and the other supported Atlassian products |
 | **Permissions**                                  | Uses your Atlassian permissions                                                         |
 | **Custom Agents**                                | Supported                                                                               |
@@ -38,11 +39,13 @@ The Atlassian connection replaces the original Jira AI Connector, which is built
 
 2. **Check your Atlassian organization settings.** If your organization limits third-party AI or app access, or uses domain or IP allowlists, an Atlassian org admin may need to allow the connection before members can sign in.
 
-3. **Tell your team to connect.** Let everyone who uses Jira in Notion AI know they can upgrade by connecting their own Atlassian account before <!-- -->January 25, 2027<!-- -->. Point them to the steps in
+3. **Plan for more than one Atlassian organization**. The Atlassian connection covers one Atlassian organization. If your company uses more than one, set up a shared connection for each of the others. See Use more than one Atlassian site or organization below.
+
+4. **Tell your team to connect.** Let everyone who uses Jira in Notion AI know they can upgrade by connecting their own Atlassian account before January 25, 2027. Point them to the steps in
 
    **For everyone using Jira in Notion AI** below.
 
-4. **Check who has connected.** Go to `Settings` → `Connections` → `Atlassian` → `MCP Server` → `Connected accounts` to see which members have set up a connection.
+5. **Check who has connected.** Go to `Settings` → `Connections` → `Atlassian` → `MCP Server` → `Connected accounts` to see which members have set up a connection.
 
 **For everyone using Jira in Notion AI**
 
@@ -54,7 +57,7 @@ Connect your Atlassian account in any of these ways:
 
 * **From settings:** Go to `Settings` → `Connections`, open the `Discover` tab, find `Atlassian`, then select `Add to Notion AI`.
 
-Sign in with your Atlassian account and approve access. After you connect, Atlassian appears under `All sources` → `MCP servers` in chat.
+Sign in with your Atlassian account and approve access. If your company has more than one Atlassian site, choose each site you want Notion AI to use After you connect, Atlassian appears under `All sources` → `MCP servers` in chat.
 
 If you’re using Custom Agents, each one needs its own Atlassian connection. Open the agent's settings, select `+ Add connection`, choose **Atlassian**, then sign in.
 
@@ -71,6 +74,24 @@ If you’re using Custom Agents, each one needs its own Atlassian connection. Op
 * “Summarize the Confluence page about our Q1 launch plan and link the related Jira epics.”
 
 If Notion AI doesn’t use Atlassian when you expect it to, mention it by name, for example “Check Jira for…”.
+
+## Use more than one Atlassian site or organization
+
+Some companies have more than one Atlassian site, like separate Jira sites for different teams. Here's how that works with the Atlassian connection.
+
+### Sites in the same Atlassian organization
+
+One Atlassian connection can include more than one site, as long as the sites are in the same Atlassian organization. When you connect and approve access, choose each site you want Notion AI to use.
+
+You can only choose sites your Atlassian account can already access. Your Atlassian org admin also decides whether one connection can include more than one site.
+
+### Add a new site after you've connected
+
+New sites aren't added to your connection automatically. If your company adds a site later, reconnect Atlassian and choose the new site when you approve access. Each person who needs the new site reconnects their own account.
+
+### Sites in different Atlassian organizations
+
+The Atlassian connection covers one Atlassian organization. If your company uses more than one, we recommend that a workspace owner set up a shared custom MCP connection for each of the other organizations. That way, members can find the right connection in `Settings` → `Connections` and sign in with their own Atlassian account. [Learn how to share a custom MCP with your workspace →](https://www.notion.com/help/enterprise-connection-settings)
 
 ## Jira database sync isn’t affected
 

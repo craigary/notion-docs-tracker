@@ -11,9 +11,9 @@ coverImage: "https://images.ctfassets.net/spoqsaf9291f/7j6zHBFAMtPgTdqjZQq46w/c7
 3 help:notion-agent
 4 help:enterprise-search
 5 help:notion-mcp
-6 help:turn-on-web-browser-for-notion-agent
-7 help:connect-mcp-servers-to-your-notion-agent
-8 help:connect-atlassian-to-notion-ai
+6 help:choose-how-notion-agent-asks-for-your-approval
+7 help:turn-on-web-browser-for-notion-agent
+8 help:connect-mcp-servers-to-your-notion-agent
 9 help:set-a-routine-for-notion-agent
 10 help:create-and-manage-skills
 11 help:create-and-edit-images-with-notion-ai
@@ -24,12 +24,12 @@ coverImage: "https://images.ctfassets.net/spoqsaf9291f/7j6zHBFAMtPgTdqjZQq46w/c7
 16 help:manage-your-inbox-with-notion-agent
 17 help:use-your-chatgpt-plan-with-notion-agent
 18 help:view-your-notion-agent-memories
-19 help:notion-ai-settings-overview
+19 help:connect-atlassian-to-notion-ai
 20 help:use-notion-pages-in-chatgpt
-21 help:connect-your-agents-to-google-drive
-22 help:manage-ai-models-and-member-credit-spend
-23 help:see-credit-usage-for-your-agent-chats
-24 help:choose-how-notion-agent-asks-for-your-approval
+21 help:notion-ai-settings-overview
+22 help:connect-your-agents-to-google-drive
+23 help:manage-ai-models-and-member-credit-spend
+24 help:see-credit-usage-for-your-agent-chats
 
 ## Video
 
