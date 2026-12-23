@@ -9,7 +9,7 @@ category: "Notion credits"
 categoryKey: "category:notion-credits"
 ---
 
-Business and Enterprise plans include two kinds of credits for each member: Standard credits and Select credits. By default, a [Custom Agent](https://www.notion.com/help/custom-agents) uses its owner’s Select credits, even when other people use it. A workspace admin can instead fund an agent with a monthly budget of [Notion credits](https://www.notion.com/help/category/notion-credits), and can set budgets and spending controls for each agent. <!-- -->On the Enterprise plan, workspace owners can also set a credit source policy for all Custom Agents in their workspace.
+Business and Enterprise plans include two kinds of credits for each member: Standard credits and Select credits. By default, a [Custom Agent](https://www.notion.com/help/custom-agents) uses its owner’s Select credits, even when other people use it. A workspace admin can instead fund an agent with a monthly budget of [Notion credits](https://www.notion.com/help/category/notion-credits), and can set budgets and spending controls for each agent. On the Enterprise plan, workspace owners can also set a credit source policy for all Custom Agents in their workspace.
 
 Learn more about [how Standard and Select credits work →](https://www.notion.com/help/manage-your-ai-credits)
 
@@ -99,23 +99,21 @@ To set a policy:
 
 2. Open the `Credits` tab.
 
-3. Select `Agent credit limits`.
+3. Find `Custom Agent credit source` and choose an option:
 
-4. Find **Custom Agent credit source** and choose an option:
-
-   * `No workspace policy`: Each agent's owner chooses its credit source.
+   * `Default to owner's credits`: Each agent's owner chooses its credit source.
 
    * `Default to workspace budget`: New agents use the workspace budget by default, but their owners can change the source. Existing agents don't change.
 
    * `Require workspace budget`: All agents use the workspace budget, including existing, new, and duplicated agents. Owners can't change the source.
 
-   * `Require owner's Select credits`: All agents use their owners' Select credits, including existing agents. Owners can't change the source.
-
 When a policy requires a credit source, owners can see the source in their agent's settings but can't change it.
 
 Keep in mind:
 
-* A required source also applies to existing agents. If you later select `No workspace policy`, those agents stay on the source they were switched to. Their owners can then change it.
+* A required source also applies to existing agents. If you later choose another option, those agents stay on the source they were switched to. Their owners can then change it.
+
+* When you choose `Require workspace budget`, you'll see a pop-up asking you to confirm before the change applies.
 
 * With `Require workspace budget`, agents use your workspace's Notion credits. If the workspace runs out of credits, those agents pause.
 

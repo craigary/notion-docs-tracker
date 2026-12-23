@@ -67,7 +67,7 @@ Learn more about [custom block permissions](https://developers.notion.com/custom
 
 Choose the approach that works best for you to build a custom block:
 
-* **With Notion AI:** Describe what you want, and Notion AI will build the block for you.
+* **With Notion AI:** Describe what you want, and Notion AI will build the block for you. When it's ready, the reply includes a button to open what you built: `Open block`, `Open page`, or `Open view`.
 
 * **With a coding agent:** Use a coding agent, such as Claude Code or Codex, to build and deploy your block.
 
@@ -99,6 +99,8 @@ Custom blocks run code with access to private workspace data. Only add custom bl
 
 * Before a block loads, viewers approve the access it declares. Blocks that don’t access data can load without a prompt.
 
+* On mobile, a block you haven't approved yet shows a `Review access` button on its card.
+
 Learn more about [custom block security](https://developers.notion.com/custom-blocks/guides/security) →
 
 ## For IT & workspace owners
@@ -121,7 +123,9 @@ Custom blocks are available on Business and Enterprise plans, and your workspace
 
 ### Can I use custom blocks on mobile?
 
-You can view custom blocks on mobile, but you can't create or edit them there yet.
+You can view custom blocks on mobile and build them with Notion AI. To edit them directly, use desktop or the web.
+
+In the Notion app for iOS and Android, a custom block shows up as a card with its icon, name, and description. Tap the card to open the block full screen.
 
 
 ### Do custom blocks work with the public API?
