@@ -33,9 +33,11 @@ Members are people in your company or organization, as identified by email domai
 
 On paid plans, each member uses a paid seat. You can replace one member with another within your existing seats without changing your bill.
 
+Members can't upgrade the workspace's plan themselves, but they can ask a workspace owner to do it. [Learn how to request an upgrade →](https://www.notion.com/help/upgrade-or-downgrade-your-plan)
+
 ## Restricted members
 
-Restricted members share many capabilities with regular workspace members. They can create private pages, use Notion AI (respecting restricted members’ permissions), log in with SSO, be added to permission groups, and more. **They also affect your billing in the same way as adding a workspace member.**
+Restricted members share many capabilities with regular workspace members. They can create private pages, use Notion AI (respecting restricted members’ permissions), log in with SSO, be added to permission groups, and more. They can also ask a workspace owner to upgrade the workspace's plan. **They also affect your billing in the same way as adding a workspace member.**
 
 There are a few ways that restricted members are different from regular workspace members, including:
 
@@ -122,6 +124,8 @@ To learn how to add a temporary member, see [Add a temporary member](https://www
 ## Workspace owners
 
 Workspace owners are admins who can manage workspace settings, delete a workspace, and manage other workspace owners, admins, members, and guests. Every workspace has at least one owner. Members can be turned into workspace owners.
+
+Workspace owners also review upgrade requests from members and restricted members. Only an owner can approve a request and pay for the upgrade.
 
 ## Membership admins
 

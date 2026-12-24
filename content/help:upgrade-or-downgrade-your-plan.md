@@ -107,13 +107,21 @@ To allow workspace members to request plan upgrades and add-ons, workspace owner
 
 ### Request an upgrade or add-on
 
+Members and restricted members can ask a workspace owner to upgrade the workspace's plan. This includes workspaces on the Free Plan. Only a workspace owner can approve the request and pay for the upgrade. The plans you can request may vary by workspace.
+
+**Note**: To request an add-on, your workspace needs to be on the Plus Plan or higher. On the Free Plan, you can request a plan upgrade, but not an add-on.
+
 If you’re not a workspace owner but would like to request a plan upgrade or an add-on, you can do this by following these steps:
 
 1. In your sidebar, click `Settings` → `Upgrade plan` or `Explore plans` (depending on your plan).
 
 2. Select `Request` next to or under the plan type or add-on you’d like to request.
 
+You might also see an option to request an upgrade when you try to use something that isn't part of your plan, like Notion AI.
+
 This will notify your workspace owner, and you’ll be notified in your Notion `Inbox` when your request is approved or denied.
+
+You don't need to know who your workspace owners are. If you can't see any owners in your workspace, Notion will let the active owners know about your request.
 
 ### Approve an upgrade or add-on
 

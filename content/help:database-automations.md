@@ -25,17 +25,19 @@ Keep in mind:
 
 * Database automations are available on paid plans across all platforms.
 
-* Workspace members with full access to a database can create, edit, and delete its automations.
+* Database automations can be created, edited, or deleted by paid plan users who have full access to the database.
 
 * Guests can’t create database automations.
 
-* Free Plan users can’t create database automations, including Slack notification automations.
+* Free Plan users can't create database automations, including ones that send Slack notifications. If you try to add a `Send Slack notification` to action on the Free Plan, you'll see a prompt to upgrade your plan.
+
+* Slack automations can only be edited by the automation creator.
 
 * Free Plan users can turn existing template automations on or off, but can’t add or change their actions. Slack notification, Send mail, and Send webhook actions won’t run on the Free Plan.
 
 ## Create a database automation
 
-1. At the top of your database, select<!-- --> `⚡` → `New automation`.
+1. At the top of your database, select `⚡` → `New automation`.
 
 2\. Give your automation a name, if you’d like.
 
@@ -93,7 +95,7 @@ Choose from these actions:
 
 * **`Send webhook`****:** Sends an HTTP POST request to a specified URL.
 
-* **`Send Slack notification to…`****:** Sends a custom notification to a Slack channel. You can add one Slack notification action per database automation.
+* **`Send Slack notification to…`****:** Sends a custom notification to a Slack channel. You can add one Slack notification action per database automation. This feature is only available on paid plans.
 
 * **`Define variables`****:** Creates a custom variable using mentions and formulas. You can use the variable in other actions in the automation.
 
@@ -262,3 +264,5 @@ Check whether:
 * The page no longer matches the view’s filters after an edit. The page must still match the view when the trigger occurs.
 
 * The database is locked.
+
+* Your workspace is on the Free Plan and the automation sends a Slack notification. Slack notifications from database automations only work on paid plans.

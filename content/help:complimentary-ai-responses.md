@@ -9,7 +9,7 @@ category: "Notion AI security"
 categoryKey: "category:notion-ai-security"
 ---
 
-Everyone can try Notion AI for free. Once you've used all your <!-- -->trial usage<!-- -->, you will see a message that an upgrade to the Business or Enterprise Plan is necessary to continue using AI features. You’ll need to be a workspace owner, and on desktop, to [upgrade your plan](https://www.notion.com/help/upgrade-or-downgrade-your-plan#upgrade-your-plan).
+Everyone can try Notion AI for free. Once you've used all your trial usage, you will see a message that an upgrade to the Business or Enterprise Plan is necessary to continue using AI features. You’ll need to be a workspace owner, and on desktop, to upgrade your plan. If you're not a workspace owner, you can ask an owner to upgrade your workspace. [Learn how to request an upgrade →](https://www.notion.com/help/upgrade-or-downgrade-your-plan)
 
 ### What counts as an AI response?
 

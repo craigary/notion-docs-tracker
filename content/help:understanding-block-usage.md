@@ -17,8 +17,6 @@ In Notion, the pages you create can contain much more than plain text. Every pag
 
 Free workspaces have a limited number of blocks. To get more blocks, upgrade to a paid plan.
 
-\*People added to workspaces on a Free Plan can only join as workspace owners.
-
 **Note**: Content added through the API and connected tools (like MCP) counts toward your block limit too, even when you don't have Notion open.
 
 Once you’v&#x65;**&#x20;reached your block limit,** deleting blocks or emptying the trash will not reduce your block count.
@@ -26,6 +24,8 @@ Once you’v&#x65;**&#x20;reached your block limit,** deleting blocks or emptyin
 ## Upgrade to another plan
 
 If you're getting close to your workspace's block limit, it might be worth upgrading to a paid plan. Paid plans don’t have block limits and include additional features for teams collaborating in Notion. Visit our [pricing page](https://www.notion.com/pricing) for more details.
+
+Only workspace owners can upgrade a workspace. If you're not an owner, you can ask one to upgrade. [Learn how to request an upgrade →](https://www.notion.com/help/upgrade-or-downgrade-your-plan)
 
 
 ## FAQs
