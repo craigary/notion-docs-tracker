@@ -26,8 +26,8 @@ coverImage: "https://images.ctfassets.net/spoqsaf9291f/7j6zHBFAMtPgTdqjZQq46w/c7
 18 help:view-your-notion-agent-memories
 19 help:connect-atlassian-to-notion-ai
 20 help:use-notion-pages-in-chatgpt
-21 help:notion-ai-settings-overview
-22 help:connect-your-agents-to-google-drive
+21 help:connect-your-agents-to-google-drive
+22 help:notion-ai-settings-overview
 23 help:manage-ai-models-and-member-credit-spend
 24 help:see-credit-usage-for-your-agent-chats
 
